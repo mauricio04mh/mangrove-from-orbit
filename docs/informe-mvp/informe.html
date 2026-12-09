@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Prueba de concepto: Zapata</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+  :root {
+    --verde: #1f7a4d; --verde-claro: #e6f2eb; --arena: #f6f1e6; --azul: #2a7ab9;
+    --naranja: #e08a1e; --tinta: #1d2a24; --gris: #5b6660; --linea: #d9ded9;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: "Lato", "Noto Sans", "DejaVu Sans", sans-serif; color: var(--tinta);
+         font-size: 10.3pt; line-height: 1.45; margin: 0; background: #fff; }
+  h1, h2, h3 { line-height: 1.2; }
+  h2 { font-size: 17pt; color: var(--verde); margin: 0 0 6px; padding-top: 4px; }
+  h2 .num { display: inline-block; background: var(--verde); color: #fff; border-radius: 6px;
+            padding: 0 9px; margin-right: 8px; font-size: 14pt; }
+  h3 { font-size: 12.5pt; margin: 16px 0 4px; }
+  p { margin: 5px 0 8px; }
+  ul { margin: 4px 0 8px; padding-left: 20px; }
+  li { margin: 2px 0; }
+  figure { margin: 10px 0 12px; break-inside: avoid; }
+  figure img { display: block; border-radius: 6px; max-width: 100%; max-height: 88mm; width: auto; margin: 0 auto; }
+  figure.wide img { max-height: 100mm; }
+  figure.mid img { max-height: 60mm; }
+  figcaption { text-align: center; }
+  figcaption { font-size: 9pt; color: var(--gris); margin-top: 4px; }
+  .page { break-before: page; }
+  .avoid { break-inside: avoid; }
+  b, strong { font-weight: 700; }
+  code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.8pt; background: #f1f3f1;
+         padding: 0 3px; border-radius: 3px; }
+
+  /* Portada */
+  .cover { height: 262mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover .kicker { color: var(--verde); font-weight: 700; letter-spacing: .04em; font-size: 11pt; }
+  .cover h1 { font-size: 34pt; margin: 8px 0 6px; font-weight: 900; }
+  .cover .sub { font-size: 14pt; color: var(--gris); max-width: 150mm; }
+  .cover img { width: 100%; border-radius: 10px; display: block; }
+  .cover .imgs { display: flex; flex-direction: column; gap: 6mm; }
+  .cover .meta { font-size: 10pt; color: var(--gris); border-top: 1px solid var(--linea); padding-top: 8px; }
+
+  /* Cajas */
+  .box { border-radius: 10px; padding: 12px 16px; margin: 10px 0 14px; break-inside: avoid; }
+  .tldr { background: var(--verde-claro); border-left: 6px solid var(--verde); }
+  .tldr h3 { margin-top: 0; color: var(--verde); }
+  .nota { background: var(--arena); border-left: 6px solid var(--naranja); }
+  .nota h3 { margin-top: 0; color: #9a5a00; }
+  .ojo { background: #eef4fa; border-left: 6px solid var(--azul); }
+  .ojo h3 { margin-top: 0; color: var(--azul); }
+
+  .grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; }
+  .q { background: #fff; border-radius: 8px; padding: 8px 10px; border: 1px solid #cfe3d7; }
+  .q .t { font-weight: 700; }
+  .q .ok { color: var(--verde); font-weight: 900; margin-right: 4px; }
+
+  /* Conceptos */
+  .concepts { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px 14px; }
+  .concept { border: 1px solid var(--linea); border-radius: 8px; padding: 8px 11px; break-inside: avoid; }
+  .concept .t { font-weight: 900; color: var(--verde); }
+
+  /* Flujo */
+  .flow { display: flex; flex-direction: column; gap: 0; margin: 10px 0; }
+  .row { display: flex; align-items: stretch; gap: 0; }
+  .step { flex: 1; border-radius: 10px; padding: 9px 11px; border: 2px solid; font-size: 9.6pt;
+          break-inside: avoid; background: #fff; }
+  .step .n { font-weight: 900; font-size: 9pt; letter-spacing: .03em; }
+  .step .t { font-weight: 900; font-size: 11pt; margin: 1px 0 3px; }
+  .s-dato { border-color: var(--azul); } .s-dato .n { color: var(--azul); }
+  .s-prep { border-color: #7a6a3a; } .s-prep .n { color: #7a6a3a; }
+  .s-set { border-color: var(--verde); background: var(--verde-claro); } .s-set .n { color: var(--verde); }
+  .s-ml { border-color: var(--naranja); } .s-ml .n { color: #b86a00; }
+  .arrow-r { width: 22px; display: flex; align-items: center; justify-content: center;
+             color: var(--gris); font-size: 16pt; }
+  .arrow-d { text-align: center; color: var(--gris); font-size: 16pt; line-height: 1.1; margin: 2px 0; }
+  .legend { font-size: 8.8pt; color: var(--gris); margin-top: 4px; }
+  .legend span { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin: 0 4px 0 10px;
+                 vertical-align: -1px; }
+
+  /* Pasos */
+  .paso { display: flex; gap: 10px; align-items: baseline; margin-top: 14px; break-after: avoid; }
+  .paso .badge { flex: none; background: var(--tinta); color: #fff; border-radius: 50%; width: 24px; height: 24px;
+                 font-weight: 900; font-size: 10pt; display: flex; align-items: center; justify-content: center; }
+  .paso h3 { margin: 0; }
+
+  /* Métricas */
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 8px 0 10px; }
+  .metric { border: 1px solid var(--linea); border-radius: 8px; padding: 8px 10px; text-align: center; break-inside: avoid; }
+  .metric .v { font-size: 20pt; font-weight: 900; color: var(--verde); line-height: 1.1; }
+  .metric .l { font-weight: 700; font-size: 9.5pt; }
+  .metric .d { font-size: 8.6pt; color: var(--gris); }
+  .bar { height: 10px; background: #eceeec; border-radius: 5px; overflow: hidden; margin: 5px 0 3px; }
+  .bar > div { height: 100%; background: var(--verde); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; margin: 8px 0 12px; break-inside: avoid; }
+  th, td { text-align: left; padding: 4px 7px; border-bottom: 1px solid var(--linea); vertical-align: top; }
+  th { background: #f3f5f3; font-weight: 900; }
+  td:first-child { font-weight: 700; white-space: nowrap; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .small { font-size: 9pt; color: var(--gris); }
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="cover">
+  <div>
+    <div class="kicker">EQUIPO 5 · PROYECTO FINAL DE MACHINE LEARNING · MATCOM</div>
+    <h1>Manglares desde el espacio</h1>
+    <div class="sub">Prueba de concepto en la Ciénaga de Zapata: viabilidad de un conjunto de datos de manglar
+      para Cuba a partir de fuentes públicas</div>
+  </div>
+  <div class="imgs">
+    <img src="figs/08_cuba_gmw.png" alt="Manglar de Cuba según GMW 2020">
+    <img src="figs/03_nubes_compuesto.png" alt="Escena con nubes, máscara SCL y compuesto de mediana">
+  </div>
+  <div class="meta">Producto mínimo viable (MVP) del proyecto: experimento a escala reducida del flujo de trabajo propuesto.<br>
+    Diciembre de 2026 · Código: <code>notebooks/01_prueba_dataset_zapata.ipynb</code> ·
+    Figuras: <code>docs/informe-mvp/make_figs.py</code></div>
+</section>
+
+<!-- 0. RESUMEN -->
+<section class="page">
+  <h2>Resumen</h2>
+  <p>En la revisión del estado del arte no encontramos un conjunto de datos etiquetado de manglar para Cuba. Los
+    conjuntos públicos existentes (MANGO, MagSet-2, WaterBench) derivan sus etiquetas del mapa mundial Global Mangrove
+    Watch (GMW) y no cubren el país de forma específica. Por tanto, el primer reto del proyecto es construir ese
+    conjunto de datos a partir de los mapas disponibles y de índices de vegetación.</p>
+  <p>Antes de definir el alcance completo, realizamos una prueba de concepto en una zona acotada, la costa sur de
+    la <b>Ciénaga de Zapata</b>, para comprobar que el procedimiento es viable de principio a fin.</p>
+
+  <div class="box tldr">
+    <h3>Preguntas de la prueba y resultados</h3>
+    <div class="grid4">
+      <div class="q"><span class="ok">✓</span><span class="t">¿Los datos son accesibles?</span><br>
+        Sí. GMW se obtiene de Zenodo y Sentinel-2 de Earth Search (AWS), ambos gratuitos y sin registro.</div>
+      <div class="q"><span class="ok">✓</span><span class="t">¿GMW es coherente con las imágenes?</span><br>
+        Sí. El 96,5 % de los píxeles de manglar de GMW corresponde a vegetación densa, sin desplazamiento.</div>
+      <div class="q"><span class="ok">✓</span><span class="t">¿Hay ejemplos suficientes?</span><br>
+        Sí. La zona aporta 76 parches con manglar; la extrapolación a Cuba es de unos 2.900.</div>
+      <div class="q"><span class="ok">✓</span><span class="t">¿Un modelo aprende de estas etiquetas?</span><br>
+        Sí. Un Random Forest recupera el 97 % del manglar en una región no vista, con exceso de falsos positivos.</div>
+    </div>
+  </div>
+
+  <p><b>Conclusión.</b> El procedimiento es viable. Aplicado al resto de las costas cubanas, permite construir el
+    conjunto de datos nacional y producir un <b>mapa completo de los manglares del país</b>. El aporte central del
+    proyecto será evaluar ese mapa contra una referencia independiente, y no únicamente contra GMW, que es la fuente
+    de las etiquetas de entrenamiento.</p>
+
+  <div class="box nota">
+    <h3>Estructura del documento</h3>
+    <ul>
+      <li><b>Sección 1.</b> Conceptos de teledetección necesarios para el resto del documento.</li>
+      <li><b>Sección 2.</b> Flujo de trabajo de la prueba.</li>
+      <li><b>Sección 3.</b> Descripción de cada paso, con resultados intermedios.</li>
+      <li><b>Sección 4.</b> Resultados del modelo.</li>
+      <li><b>Sección 5.</b> Conclusiones y limitaciones.</li>
+      <li><b>Sección 6.</b> Alcance propuesto para el proyecto completo.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 1. CONCEPTOS -->
+<section class="page">
+  <h2><span class="num">1</span>Conceptos básicos</h2>
+
+  <div class="concepts">
+    <div class="concept"><div class="t">Imagen de satélite</div>
+      Usamos <b>Sentinel-2</b>, misión del programa europeo Copernicus formada por dos satélites, con revisita de unos
+      5 días sobre un mismo punto. Sus datos son de acceso libre.</div>
+    <div class="concept"><div class="t">Resolución espacial</div>
+      Cada píxel representa un área de 10 × 10 m en el terreno en las bandas visibles y de infrarrojo cercano, y de
+      20 × 20 m en las de infrarrojo de onda corta.</div>
+    <div class="concept"><div class="t">Bandas</div>
+      Además del rojo, verde y azul, Sentinel-2 registra longitudes de onda no visibles: <b>infrarrojo cercano
+      (NIR)</b> e <b>infrarrojo de onda corta (SWIR)</b>. Cada intervalo es una banda.</div>
+    <div class="concept"><div class="t">Reflectancia</div>
+      Fracción de la radiación incidente que refleja la superficie en cada banda, con valores entre 0 y 1. Es el
+      valor que almacena cada píxel.</div>
+    <div class="concept"><div class="t">Etiqueta</div>
+      Valor que el modelo debe aprender a predecir. En este caso, si cada píxel es manglar (1) o no (0).</div>
+    <div class="concept"><div class="t">Global Mangrove Watch (GMW)</div>
+      Mapa mundial de extensión de manglar, público, a unos 10 m, para el año 2020. Lo usamos como etiqueta. Es a su
+      vez el resultado de un clasificador, por lo que contiene errores.</div>
+  </div>
+
+  <h3>Información espectral</h3>
+  <p>La Figura 1 muestra una misma ventana de 5 × 5 km de la costa de Zapata en tres combinaciones de bandas. En
+    color natural, el manglar y otras formaciones boscosas son difíciles de distinguir. En el infrarrojo cercano, la
+    vegetación presenta alta reflectancia y el agua es prácticamente negra.</p>
+  <figure class="mid"><img src="figs/01_bandas.png" alt="Bandas">
+    <figcaption>Figura 1. Compuesto Sentinel-2 de la temporada seca 2019-20 en una ventana de 5 × 5 km de la costa
+      de Zapata.</figcaption></figure>
+  <div class="box ojo">
+    <h3>Planteamiento</h3>
+    <p style="margin:0">Para cada píxel, el modelo recibe como entrada las bandas y los índices espectrales, y como
+      etiqueta la clase de GMW. Si aprende una regla que generaliza, puede aplicarse a imágenes de cualquier otra
+      zona o fecha.</p>
+  </div>
+</section>
+
+<section class="page">
+  <h3 style="margin-top:0">Firma espectral</h3>
+  <p>Cada tipo de superficie tiene un patrón característico de reflectancia a lo largo de las bandas, conocido como
+    firma espectral. La Figura 2 muestra la firma típica de tres clases en la zona de prueba. Destacan dos
+    diferencias:</p>
+  <ul>
+    <li>En el <b>infrarrojo cercano</b>, la vegetación tiene reflectancia alta y el agua casi nula.</li>
+    <li>En el <b>SWIR</b>, el manglar refleja notablemente menos que otra vegetación densa, por el mayor contenido de
+      humedad de su dosel y del suelo inundado. Esta diferencia es la principal señal para separarlo.</li>
+  </ul>
+  <figure class="mid"><img src="figs/02_firma_espectral.png" alt="Firma espectral">
+    <figcaption>Figura 2. Mediana de la reflectancia por banda para píxeles de manglar (según GMW), otra
+      vegetación densa y agua, en toda la zona de prueba.</figcaption></figure>
+
+  <h3>Índices espectrales</h3>
+  <p>Los índices combinan bandas en una expresión que resalta una propiedad de la superficie. Por ejemplo, el NDVI se
+    define como <i>(NIR − Rojo) / (NIR + Rojo)</i> y toma valores altos en vegetación vigorosa, que refleja mucho NIR
+    y absorbe el rojo.</p>
+  <table>
+    <tr><th>Índice</th><th>Propiedad que resalta</th><th>Fundamento</th></tr>
+    <tr><td>NDVI</td><td>Vegetación</td><td>Contraste entre NIR (alto) y rojo (bajo) en vegetación activa.</td></tr>
+    <tr><td>MNDWI</td><td>Agua</td><td>El agua refleja algo de verde y prácticamente nada de SWIR.</td></tr>
+    <tr><td>MVI</td><td>Manglar</td><td>Relaciona NIR, verde y SWIR, aprovechando la diferencia de la Figura 2
+      (Baloloy et al., 2020).</td></tr>
+    <tr><td>CMRI</td><td>Manglar</td><td>Diferencia entre un índice de vegetación (NDVI) y uno de agua (NDWI).</td></tr>
+  </table>
+  <figure class="mid"><img src="figs/04_indices.png" alt="Índices">
+    <figcaption>Figura 3. Índices calculados sobre la ventana de la Figura 1. El MVI toma sus valores más altos en
+      las franjas de manglar adyacentes al agua.</figcaption></figure>
+</section>
+
+<!-- 2. FLUJO -->
+<section class="page">
+  <h2><span class="num">2</span>Flujo de trabajo</h2>
+  <p>La prueba se organizó en nueve pasos, desde la obtención de los datos hasta la evaluación del modelo. Cada paso
+    se describe en la sección 3.</p>
+
+  <div class="flow">
+    <div class="row">
+      <div class="step s-dato"><div class="n">PASO 1</div><div class="t">Selección de la zona</div>
+        Costa sur de Zapata, 52 × 33 km, con alta densidad de manglar.</div>
+      <div class="arrow-r">→</div>
+      <div class="step s-dato"><div class="n">PASO 2</div><div class="t">Descarga de GMW</div>
+        Mapa de manglar 2020 desde Zenodo. Solo el tile de la zona: 0,7 MB.</div>
+      <div class="arrow-r">→</div>
+      <div class="step s-dato"><div class="n">PASO 3</div><div class="t">Búsqueda de escenas</div>
+        Sentinel-2, noviembre de 2019 a abril de 2020. Las 5 de menor nubosidad.</div>
+    </div>
+    <div class="arrow-d">↓</div>
+    <div class="row">
+      <div class="step s-prep"><div class="n">PASO 4</div><div class="t">Compuesto sin nubes</div>
+        Enmascarado de nubes y mediana de las 5 escenas.</div>
+      <div class="arrow-r">→</div>
+      <div class="step s-prep"><div class="n">PASO 5</div><div class="t">Índices espectrales</div>
+        NDVI, MNDWI, MVI y CMRI por píxel.</div>
+      <div class="arrow-r">→</div>
+      <div class="step s-prep"><div class="n">PASO 6</div><div class="t">Alineación de grillas</div>
+        GMW reproyectado a la grilla de 10 m de Sentinel-2.</div>
+    </div>
+    <div class="arrow-d">↓</div>
+    <div class="row">
+      <div class="step s-set"><div class="n">PASO 7</div><div class="t">Control de calidad</div>
+        Inspección visual, separación espectral y prueba de desplazamientos.</div>
+      <div class="arrow-r">→</div>
+      <div class="step s-set"><div class="n">PASO 8</div><div class="t">Generación de parches</div>
+        Pares imagen-etiqueta de 256 × 256 píxeles.</div>
+      <div class="arrow-r">→</div>
+      <div class="step s-ml"><div class="n">PASO 9</div><div class="t">Entrenamiento y evaluación</div>
+        Random Forest con partición espacial oeste-este.</div>
+    </div>
+  </div>
+
+  <div class="legend"><span style="background:var(--azul)"></span>obtención de datos
+    <span style="background:#7a6a3a"></span>preprocesamiento
+    <span style="background:var(--verde)"></span>construcción del conjunto de datos
+    <span style="background:var(--naranja)"></span>aprendizaje automático</div>
+
+  <div class="box nota" style="margin-top:16px">
+    <h3>Herramientas y entorno de cómputo</h3>
+    <p style="margin:0">La prueba se implementó en Python, sin Google Earth Engine ni cuentas de usuario:
+      <code>rasterio</code> para lectura y escritura de datos ráster, <code>pystac-client</code> para consultar el
+      catálogo de imágenes, <code>numpy</code> para el cálculo, <code>scikit-learn</code> para el Random Forest y
+      <code>matplotlib</code> para las figuras. Se ejecutó en una laptop con 8 núcleos y 16 GB de RAM. La primera
+      ejecución tarda unos 17 minutos, en su mayoría descarga; las siguientes, un par de minutos, porque el compuesto
+      queda almacenado.</p>
+  </div>
+</section>
+
+<!-- 3. PASO A PASO -->
+<section class="page">
+  <h2><span class="num">3</span>Descripción de los pasos</h2>
+
+  <div class="avoid">
+  <div class="paso"><div class="badge">1</div><h3>Selección de la zona de prueba</h3></div>
+  <p>Dividimos el tile de GMW que cubre la región en celdas de 0,1° (unos 10 km) y seleccionamos el área con mayor
+    densidad de manglar: la costa sur de la Ciénaga de Zapata (longitud −81,85 a −81,35; latitud 22,10 a 22,40). Con
+    1.726 km², el área es suficiente para obtener resultados representativos y cabe en la memoria de una laptop de
+    8 núcleos y 16 GB de RAM. Su ubicación aparece en la portada, sobre el mapa de Cuba.</p>
+  </div>
+  <figure class="wide"><img src="figs/06_parches_grilla.png" alt="Zona de prueba">
+    <figcaption>Figura 4. Zona de prueba (52 × 33 km) en color natural: al norte la ciénaga, al sur la Bahía de
+      Cochinos y la costa. En amarillo, los parches que contienen manglar (paso 8).</figcaption></figure>
+
+  <div class="avoid">
+  <div class="paso"><div class="badge">2</div><h3>Descarga de GMW</h3></div>
+  <p>GMW v4.0.19 se distribuye en <b>Zenodo</b> como un archivo comprimido de 180 MB con 1.647 tiles de 1° × 1°. En
+    lugar de descargarlo completo, leímos el archivo mediante peticiones HTTP por rangos de bytes y extrajimos solo el
+    tile necesario, <code>GMW_N23W082</code>, de 0,7 MB. El nombre del tile indica su esquina superior izquierda
+    (23° N, 82° O).</p>
+  </div>
+
+  <div class="avoid">
+  <div class="paso"><div class="badge">3</div><h3>Búsqueda de escenas Sentinel-2</h3></div>
+  <p>Consultamos <b>Earth Search</b>, un catálogo público alojado en AWS que no requiere registro. Restringimos la
+    búsqueda a la <b>temporada seca</b>, de noviembre de 2019 a abril de 2020, por dos motivos:</p>
+  </div>
+  <ul>
+    <li>La nubosidad es menor.</li>
+    <li>Coincide con el año de referencia de GMW (2020), por lo que imágenes y etiquetas describen el mismo estado
+      de la cobertura.</li>
+  </ul>
+  <p>La consulta devolvió 99 escenas, todas del tile MGRS <code>17QME</code>. Seleccionamos las <b>5 de menor
+    nubosidad</b>, todas por debajo del 1,1 %. Usamos la Colección 1, reprocesada de forma homogénea, para que los
+    valores sean comparables entre fechas.</p>
+
+  <div class="avoid">
+  <div class="paso"><div class="badge">4</div><h3>Compuesto de mediana sin nubes</h3></div>
+  <p>La nubosidad es frecuente en Cuba. Cada escena Sentinel-2 incluye una capa de clasificación de escena
+    (<b>SCL</b>) que identifica nubes, sombras, agua y vegetación, entre otras clases. Con ella descartamos los píxeles
+    afectados en cada fecha y calculamos, para cada píxel, la <b>mediana</b> de las observaciones restantes. El
+    resultado es una imagen sin nubes, representativa de la temporada seca.</p>
+  </div>
+  <figure><img src="figs/03_nubes_compuesto.png" alt="Nubes y compuesto">
+    <figcaption>Figura 5. Izquierda: escena individual con cerca de dos tercios de la ventana cubiertos. Centro:
+      píxeles descartados por la máscara SCL. Derecha: compuesto final. Persisten algunos restos de nube presentes en
+      varias fechas, que se reducirían al usar más escenas.</figcaption></figure>
+</section>
+
+<section>
+  <div class="avoid">
+  <div class="paso"><div class="badge">5</div><h3>Índices espectrales</h3></div>
+  <p>A partir de las seis bandas del compuesto (azul, verde, rojo, NIR, SWIR 1 y SWIR 2) calculamos NDVI, MNDWI, MVI
+    y CMRI en cada uno de los 17 millones de píxeles de la zona (Figura 3).</p>
+  </div>
+
+  <div class="avoid">
+  <div class="paso"><div class="badge">6</div><h3>Alineación de grillas</h3></div>
+  <p>GMW está en coordenadas geográficas (grados) y Sentinel-2 en proyección UTM zona 17 norte (metros). Para la
+    comparación píxel a píxel, reproyectamos GMW a la grilla de 10 m de las imágenes (<b>5.166 × 3.342 píxeles</b>)
+    con remuestreo por vecino más cercano, que conserva los valores binarios. La zona contiene <b>10.694 ha de
+    manglar</b> según GMW, el 6,2 % de su superficie.</p>
+  </div>
+
+  <div class="avoid">
+  <div class="paso"><div class="badge">7</div><h3>Control de calidad de las etiquetas</h3></div>
+  <p>Es el paso crítico de la prueba: un desplazamiento o un error sistemático en GMW invalidaría el entrenamiento.
+    Lo evaluamos con tres criterios.</p>
+  </div>
+  <p><b>Inspección visual.</b> El contorno de GMW sigue la franja de manglar costera, incluso en los sectores de
+    costa más irregular.</p>
+  <figure><img src="figs/zapata_gmw_sobre_s2.png" alt="GMW sobre Sentinel-2">
+    <figcaption>Figura 6. GMW 2020 (contorno amarillo) sobre el compuesto. A la izquierda, la zona completa; a la
+      derecha, los dos bloques de 5 × 5 km con mayor longitud de borde de manglar, donde un desajuste sería más
+      evidente.</figcaption></figure>
+  <p><b>Separación espectral.</b> La mediana del MVI es 6,6 dentro del manglar de GMW y 1,9 en la tierra
+    circundante; las dos distribuciones apenas se superponen.</p>
+  <figure class="mid"><img src="figs/05_mvi_histograma.png" alt="Histograma MVI">
+    <figcaption>Figura 7. Distribución del MVI dentro y fuera del manglar de GMW, restringida a píxeles de tierra.</figcaption></figure>
+  <p><b>Prueba de desplazamientos.</b> Desplazamos la máscara de GMW entre −3 y +3 píxeles en cada eje y medimos su
+    coincidencia con la vegetación densa (NDVI &gt; 0,6). El máximo se alcanza <b>sin desplazamiento</b>: el 96,5 % del
+    manglar de GMW cae sobre vegetación densa. Ambas fuentes están correctamente registradas.</p>
+</section>
+
+<section>
+  <div class="avoid">
+  <div class="paso"><div class="badge">8</div><h3>Generación de parches</h3></div>
+  <p>Los modelos de segmentación como la U-Net se entrenan con <b>parches</b>: recortes de imagen con su etiqueta
+    correspondiente. Dividimos la zona en parches de 256 × 256 píxeles (2,56 km de lado), el tamaño usado en MANGO.
+    Se obtienen <b>260 parches</b>, todos con datos válidos, de los cuales <b>76 contienen manglar</b> (al menos el
+    1 % de sus píxeles; en amarillo en la Figura 4).</p>
+  </div>
+  <figure><img src="figs/07_parches_ejemplos.png" alt="Ejemplos de parches">
+    <figcaption>Figura 8. Tres pares imagen-etiqueta del conjunto de datos. Arriba, la entrada del modelo; abajo, la
+      etiqueta de GMW (verde = manglar).</figcaption></figure>
+  <p><b>Extrapolación a Cuba.</b> Sumando todos los tiles del país, GMW registra unas <b>403 mil ha</b> de manglar en
+    Cuba. Con la proporción observada en Zapata, el país aportaría del orden de <b>2.900 parches con manglar</b>. La
+    cifra es orientativa, porque Zapata es más compacta que otras costas, pero indica un volumen adecuado para
+    entrenamiento. Como referencia, MANGO reúne unos 43.000 parches de 124 países.</p>
+
+  <div class="avoid">
+  <div class="paso"><div class="badge">9</div><h3>Entrenamiento y evaluación</h3></div>
+  <p>Entrenamos un <b>Random Forest</b>, un conjunto de árboles de decisión que clasifican por votación mayoritaria,
+    con 100 árboles.</p>
+  </div>
+  <ul>
+    <li><b>Variables:</b> las 6 bandas y los 4 índices de cada píxel. <b>Etiqueta:</b> GMW.</li>
+    <li><b>Partición espacial:</b> entrenamiento en la mitad oeste y evaluación en la mitad este, no vista durante el
+      entrenamiento. Una partición aleatoria colocaría píxeles vecinos, muy correlacionados, a ambos lados y
+      sobrestimaría el desempeño.</li>
+    <li><b>Muestreo:</b> 40.000 píxeles por clase para el entrenamiento, para compensar el desbalance. La evaluación
+      usa los <b>8,6 millones</b> de píxeles de la mitad este, sin balancear.</li>
+  </ul>
+</section>
+
+<!-- 4. RESULTADOS -->
+<section style="margin-top:18px">
+  <h2><span class="num">4</span>Resultados del modelo</h2>
+  <div class="metrics">
+    <div class="metric"><div class="l">Recall</div><div class="v">0,97</div>
+      <div class="bar"><div style="width:97%"></div></div>
+      <div class="d">Fracción del manglar de GMW que el modelo detecta.</div></div>
+    <div class="metric"><div class="l">Precisión</div><div class="v" style="color:var(--naranja)">0,62</div>
+      <div class="bar"><div style="width:62%;background:var(--naranja)"></div></div>
+      <div class="d">Fracción de las detecciones del modelo que GMW confirma como manglar.</div></div>
+    <div class="metric"><div class="l">F1</div><div class="v">0,76</div>
+      <div class="bar"><div style="width:76%"></div></div>
+      <div class="d">Media armónica de precisión y recall.</div></div>
+    <div class="metric"><div class="l">IoU</div><div class="v">0,61</div>
+      <div class="bar"><div style="width:61%"></div></div>
+      <div class="d">Intersección sobre unión entre el manglar predicho y el de GMW.</div></div>
+  </div>
+  <p>Como referencia, la literatura reporta IoU entre 0,62 y 0,93 para U-Net según el conjunto de datos. Para un
+    modelo base, en una primera prueba y evaluado en una región no vista, el resultado es un punto de partida
+    razonable. La variable más importante fue el <b>MVI</b>, seguida del NDVI, en concordancia con la Figura 2.</p>
+
+  <figure><img src="figs/zapata_rf_vs_gmw.png" alt="Random Forest contra GMW">
+    <figcaption>Figura 9. Mitad este de la zona, no usada en el entrenamiento. Verde: manglar según el modelo y GMW.
+      Naranja: solo según el modelo. Magenta: solo según GMW (casos muy escasos).</figcaption></figure>
+
+  <div class="box nota">
+    <h3>Discrepancias con GMW</h3>
+    <p>Los falsos positivos (naranja) se concentran en vegetación de ciénaga del interior. Con la información
+      disponible no es posible determinar si corresponden a:</p>
+    <ul>
+      <li>errores del modelo, que confunde otras formaciones de ciénaga con manglar, o</li>
+      <li>manglar omitido por GMW que el modelo sí detecta.</li>
+    </ul>
+    <p style="margin-bottom:0">Resolverlo requiere puntos de referencia verificados sobre imágenes de alta resolución.
+      Esta validación independiente es la que permite al proyecto aportar algo más que una reproducción de GMW.</p>
+  </div>
+</section>
+
+<!-- 5. CONCLUSION -->
+<section class="page">
+  <h2><span class="num">5</span>Conclusiones</h2>
+  <p>La prueba en Zapata muestra que cada etapa del procedimiento es viable:</p>
+  <ul>
+    <li>Los <b>datos son abiertos y accesibles sin registro</b>. GMW cubre toda Cuba y Sentinel-2 observa el país cada
+      5 días.</li>
+    <li><b>GMW es coherente con las imágenes</b>, por lo que puede usarse como fuente de etiquetas.</li>
+    <li>El número de <b>ejemplos es suficiente</b> para el entrenamiento, también para modelos de aprendizaje profundo.</li>
+    <li>Un <b>modelo base aprende</b> de estas etiquetas y generaliza a una región no vista.</li>
+  </ul>
+  <p>Extender el procedimiento a todo el país implica procesar más tiles de Sentinel-2 y más tiempo de descarga y
+    cómputo, pero <b>no plantea problemas metodológicos nuevos</b>. El resultado sería un <b>mapa de los manglares de
+    Cuba a 10 m</b>, con su área total y por región, y un conjunto de datos documentado y reutilizable.</p>
+  <figure><img src="figs/08_cuba_gmw.png" alt="Manglar de Cuba según GMW">
+    <figcaption>Figura 10. Manglar de Cuba según GMW 2020, unas 403 mil ha. El recuadro rojo indica la zona de
+      prueba.</figcaption></figure>
+
+  <div class="box ojo">
+    <h3>Limitaciones</h3>
+    <ul style="margin-bottom:0">
+      <li>La prueba cubre <b>una sola zona</b>, favorable por su manglar extenso y compacto. En costas de manglar de
+        franja estrecha, como el norte de Villa Clara o de Camagüey, la exactitud de GMW suele ser menor.</li>
+      <li>Todas las métricas se calculan <b>respecto a GMW</b>: miden la concordancia con ese producto, no la exactitud
+        sobre el terreno.</li>
+      <li>Solo se evaluó el Random Forest; <b>la U-Net no se ha probado</b>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. PROYECTO REAL -->
+<section class="page">
+  <h2><span class="num">6</span>Del MVP al proyecto completo</h2>
+  <p>Este experimento es una versión reducida del proyecto. La tabla resume las diferencias entre la prueba y el
+    alcance propuesto.</p>
+  <table>
+    <tr><th></th><th>MVP (realizado)</th><th>Proyecto completo (propuesto)</th></tr>
+    <tr><td>Zona</td><td>Costa sur de Zapata, 1.726 km²</td><td>Todas las costas de Cuba</td></tr>
+    <tr><td>Etiquetas</td><td>GMW 2020</td><td>Consenso entre GMW, ESA WorldCover e índices: se conservan los
+      píxeles en que coinciden y se excluyen los dudosos</td></tr>
+    <tr><td>Imágenes</td><td>Sentinel-2, 5 escenas</td><td>Sentinel-2 con más escenas y estadísticas temporales por
+      píxel, más radar Sentinel-1, que no se ve afectado por las nubes</td></tr>
+    <tr><td>Modelos</td><td>Random Forest</td><td>Random Forest y U-Net, con comparación entre ambos</td></tr>
+    <tr><td>Validación</td><td>Partición oeste-este respecto a GMW</td><td>Validación espacial por regiones de Cuba y
+      varios cientos de <b>puntos verificados manualmente</b> sobre imágenes de alta resolución</td></tr>
+    <tr><td>Resultado</td><td>Evaluación de viabilidad</td><td>Conjunto de datos documentado, mapa de manglar a 10 m,
+      área por provincia y comparación de modelos</td></tr>
+    <tr><td>Extensión</td><td>–</td><td>Aplicación del mejor modelo a otros años (por ejemplo, 2017 y 2025) para
+      estimar el cambio reciente</td></tr>
+  </table>
+
+  <h3>Líneas de trabajo</h3>
+  <div class="two">
+    <div class="concept"><div class="t">Etiquetas</div>
+      Descarga de GMW y ESA WorldCover para Cuba, alineación con la grilla común y construcción del consenso con
+      los índices.</div>
+    <div class="concept"><div class="t">Imágenes</div>
+      Extensión de la descarga y del compuesto de Sentinel-2 (y Sentinel-1) a todos los tiles de la costa
+      cubana.</div>
+    <div class="concept"><div class="t">Conjunto de datos</div>
+      Integración de imágenes y etiquetas, generación de parches, definición de regiones de entrenamiento y prueba,
+      y documentación.</div>
+    <div class="concept"><div class="t">Random Forest</div>
+      Generalización del modelo de la prueba, ajuste del umbral de decisión y producción del mapa nacional.</div>
+    <div class="concept"><div class="t">U-Net</div>
+      Entrenamiento de la red sobre los parches y comparación con el Random Forest.</div>
+    <div class="concept"><div class="t">Validación</div>
+      Verificación manual de puntos de referencia y evaluación de GMW, el Random Forest y la U-Net frente a ellos.</div>
+  </div>
+
+  <h3>Próximos pasos</h3>
+  <ul>
+    <li>Repetir la prueba en una <b>costa de manglar de franja estrecha</b>, para comprobar la coherencia de GMW donde
+      suele ser menos exacto.</li>
+    <li>Definir con los tutores el alcance definitivo, en particular si se incluye el análisis de cambio temporal.</li>
+    <li>Distribuir las seis líneas de trabajo entre los miembros del equipo.</li>
+  </ul>
+
+  <p class="small" style="margin-top:18px; border-top:1px solid var(--linea); padding-top:8px">
+    <b>Fuentes de datos.</b> Global Mangrove Watch v4.0.19, extensión 2020 (Zenodo, registro 12756047, licencia
+    CC BY 4.0). Sentinel-2 L2A, Colección 1, vía Earth Search de Element 84 en AWS (Copernicus, ESA). MVI: Baloloy
+    et al. (2020). Datos de MANGO y rangos de IoU tomados de <code>docs/state-of-the-art.md</code>. El código que
+    reproduce las cifras está en <code>notebooks/01_prueba_dataset_zapata.ipynb</code> y
+    <code>docs/informe-mvp/make_figs.py</code>.</p>
+</section>
+
+</body>
+</html>

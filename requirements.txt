@@ -1,0 +1,9 @@
+numpy
+rasterio
+pyproj
+pystac-client
+scikit-learn
+matplotlib
+nbformat
+nbclient
+ipykernel
