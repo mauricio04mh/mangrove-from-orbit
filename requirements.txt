@@ -2,6 +2,7 @@ numpy
 rasterio
 pyproj
 pystac-client
+fiona
 scikit-learn
 matplotlib
 nbformat

@@ -1,0 +1,17 @@
+zone,split,blocks,buffer_blocks,gmw_2020_ha,worldcover_ha,agree_ha,iou,ignore_pct,gmw41_2018_ha,gmw41_2020_ha,gmw41_2025_ha
+Guanahacabibes y oeste de Pinar del Río,train,18,0,30233,33668,29584,0.862,13.8,30490,30395,29387
+Sur de Pinar del Río,test,10,1,14037,17504,13701,0.768,23.2,14098,14173,12605
+Norte de Pinar del Río y Artemisa,train,4,0,4534,5457,4441,0.800,20.0,4455,4399,4142
+Sur de Artemisa y Mayabeque,train,9,0,12516,13566,11849,0.832,16.8,12823,12856,12752
+Isla de la Juventud y cayos de los Canarreos,val,13,0,18262,22493,17870,0.781,21.9,17834,18028,17016
+Ciénaga de Zapata y ensenada de la Broa,train,17,0,29747,30066,25622,0.749,25.1,30947,30997,30748
+Norte de Matanzas y oeste de Villa Clara,train,12,0,18418,23457,18206,0.769,23.1,18231,18891,19638
+Norte de Villa Clara y Sancti Spíritus,test,23,3,42495,50199,41967,0.827,17.3,40200,40683,41347
+Sur de Sancti Spíritus y Ciego de Ávila,train,8,0,11602,15566,11452,0.729,27.1,11626,11651,11168
+Norte de Sancti Spíritus y Ciego de Ávila,train,17,0,33501,37549,31039,0.776,22.4,29501,28903,30169
+Jardines de la Reina,train,2,0,2460,2811,2436,0.860,14.0,2331,2326,2233
+Sur de Camagüey,train,19,0,37226,45665,37002,0.806,19.4,37972,37678,36208
+Norte de Camagüey y Las Tunas,val,12,0,15604,18510,14196,0.713,28.7,15771,15517,15447
+Golfo de Guacanayabo y delta del Cauto,test,8,0,18107,22444,17087,0.728,27.2,18162,17489,17289
+Norte de Holguín,train,6,0,7688,9092,7331,0.776,22.4,7793,7667,7209
+Total,,178,4,296430,348046,283783,0.787,21.3,292233,291655,287356

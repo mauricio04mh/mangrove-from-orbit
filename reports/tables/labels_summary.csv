@@ -1,0 +1,11 @@
+metric,value
+cuba_gmw_2020_ha,423314
+candidate_blocks,3432
+selected_blocks,178
+selected_km2,18665
+selected_gmw_2020_ha,296430
+selected_share,0.700
+train_blocks,112
+val_blocks,25
+test_blocks,37
+buffer_blocks,4
