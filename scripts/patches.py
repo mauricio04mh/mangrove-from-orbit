@@ -1,6 +1,7 @@
 """Patches.
 
-Cuts every block into 16 patches of 256 x 256 pixels (2.56 km a side) and writes
+Cuts each block with model inputs (mangrove.dataset.input_blocks: core70 and test; --all: every
+block) into 16 patches of 256 x 256 pixels (2.56 km a side) and writes
 data/processed/patches/patches.csv, one row per patch: its block and upper-left pixel in it (row,
 col), the block's split, zone and core70 flag, a type, and the share of the patch that is usable,
 mangrove, ignored, water... Nothing is copied: mangrove.dataset.read_patch() reads a patch from the
@@ -17,11 +18,12 @@ Patches without any usable pixel are left out.
 
 Also writes reports/tables/patches_by_split.csv, and reports/tables/band_stats.csv with the mean and
 standard deviation of each band over the usable pixels of the train blocks, to normalise the inputs.
-Run after scripts/esa_composites.py:
+Run after scripts/esa_composites.py, with --all if it ran with --all:
     python scripts/patches.py
 """
 import csv
 import os
+import sys
 from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
@@ -29,7 +31,7 @@ import rasterio
 from rasterio.enums import Resampling
 
 from mangrove import paths
-from mangrove.dataset import BANDS, PATCH, load_blocks, read
+from mangrove.dataset import BANDS, PATCH, input_blocks, read
 from mangrove.grid import BLOCK, read_on_block
 
 MIN_SHARE = 0.01  # of a patch, for the mangrove and doubtful types
@@ -108,7 +110,7 @@ def write_csv(path, rows):
 
 
 def main():
-    blocks = load_blocks()
+    blocks = input_blocks("--all" in sys.argv[1:])
     print(f"Patches of {len(blocks)} blocks", flush=True)
     with ProcessPoolExecutor(WORKERS) as pool:
         results = list(pool.map(patches_of, blocks, chunksize=4))

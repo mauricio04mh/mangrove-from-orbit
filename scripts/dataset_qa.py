@@ -1,7 +1,8 @@
 """Checks on the dataset before training.
 
+Checks the blocks with model inputs (mangrove.dataset.input_blocks: core70 and test; --all: every block).
 Writes reports/tables/dataset_qa.csv (check, status, detail) and ends with an error if a check fails.
-Run after scripts/patches.py:
+Run after scripts/patches.py, with --all if it ran with --all:
     python scripts/dataset_qa.py
 """
 import csv
@@ -15,7 +16,7 @@ import numpy as np
 import rasterio
 
 from mangrove import paths
-from mangrove.dataset import BANDS, PATCH, load_blocks, read
+from mangrove.dataset import BANDS, PATCH, input_blocks, read
 
 LAYERS = ("votes_2020", "2020", "gmw_2018", "gmw_2020", "gmw_2025")
 MANGROVE_VOTES = (3, 5, 7)  # GMW and at least one other map
@@ -63,7 +64,7 @@ def km_apart(a, b):
 
 
 def main():
-    blocks = load_blocks()
+    blocks = input_blocks("--all" in sys.argv[1:])
     print(f"Checking {len(blocks)} blocks", flush=True)
     with ProcessPoolExecutor(WORKERS) as pool:
         stats = list(pool.map(inspect, blocks, chunksize=4))
@@ -94,10 +95,10 @@ def main():
                if not RANGES[b][0] < lo[k] <= hi[k] < RANGES[b][1]]
         add("band ranges", not out, "; ".join(out) or "every band within its range: "
             + ", ".join(f"{b} {lo[k]:.2f} to {hi[k]:.2f}" for k, b in enumerate(BANDS)))
-        with open(paths.TABLES / "labels_summary.csv", encoding="utf-8") as f:
-            expected = int({r["metric"]: r["value"] for r in csv.DictReader(f)}["cuba_label_ha"])
-        add("label area", round(label1 * PIXEL_HA) == expected,
-            f"{label1 * PIXEL_HA:,.0f} ha of label 1 in the blocks; labels_summary.csv: {expected:,} ha")
+        # blocks.csv rounds each block's area as labels.py does
+        off = [s["block"] for s, r in zip(stats, blocks) if round(s["label1"] * PIXEL_HA) != int(r["label_ha"])]
+        add("label area", not off, f"{label1 * PIXEL_HA:,.0f} ha of label 1 in the {len(blocks)} blocks, "
+            f"{len(off)} blocks with an area other than label_ha in blocks.csv" + (f" (e.g. {off[0]})" if off else ""))
 
         with open(paths.PATCHES / "patches.csv", encoding="utf-8") as f:
             patches = list(csv.DictReader(f))

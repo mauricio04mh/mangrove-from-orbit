@@ -1,7 +1,8 @@
 """ESA WorldCover 2020 composites on the label blocks.
 
 ESA WorldCover published the yearly Sentinel-2 and Sentinel-1 composites that its 2020 map was made
-from (CC BY 4.0). For every block in data/processed/blocks.csv this writes
+from (CC BY 4.0). For each block with model inputs (mangrove.dataset.input_blocks: core70 and test)
+this writes
   data/processed/composites/esa_2020/<block>.tif
 with the 12 bands of mangrove.dataset.BANDS on the block's 10 m grid (bilinear), stored as int16:
   blue, green, red, nir       Sentinel-2 L2A median surface reflectance          x 10000
@@ -18,11 +19,13 @@ neighbours share. data/remote_manifest.csv pins the size and ETag of each file (
 scripts/manifest.py --check).
 
 Run from the repository root after scripts/labels.py:
-    python scripts/esa_composites.py
+    python scripts/esa_composites.py         core70 and test blocks
+    python scripts/esa_composites.py --all   every block
 Existing files are not written again, so an interrupted run goes on where it stopped.
 """
 import math
 import os
+import sys
 from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from functools import partial
@@ -33,7 +36,7 @@ from rasterio.enums import Resampling
 from rasterio.warp import reproject
 
 from mangrove import paths
-from mangrove.dataset import BANDS, NODATA, SCALES, load_blocks
+from mangrove.dataset import BANDS, NODATA, SCALES, input_blocks
 from mangrove.download import HEADERS, head
 from mangrove.grid import BLOCK
 
@@ -141,7 +144,7 @@ def write(path, array, block):
 
 
 def main():
-    blocks = [r["block"] for r in load_blocks()]
+    blocks = [r["block"] for r in input_blocks("--all" in sys.argv[1:])]
     files = remote_files(blocks)
     print(f"ESA WorldCover composites of {len(blocks)} blocks, read from {len(files)} files on AWS "
           f"({sum(f[1] for f in files.values()) / 1e9:.1f} GB, of which only the parts under the blocks)", flush=True)

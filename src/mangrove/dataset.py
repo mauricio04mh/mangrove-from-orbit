@@ -32,6 +32,14 @@ def load_blocks():
     return rows
 
 
+def input_blocks(everything=False):
+    """load_blocks() of the blocks that get model inputs: the core70 blocks, which hold 70 % of the mangrove and are
+    the team's blocks for the composites of every season, plus every test block, so that models are also tested on
+    the scattered mangrove outside core70. everything=True keeps every block."""
+    rows = load_blocks()
+    return rows if everything else [r for r in rows if r["core70"] == "1" or r["split"] == "test"]
+
+
 def read(block_id, window=None, season=SEASON, label="2020"):
     """Inputs (float32, bands x rows x cols, NaN where missing) and label layer (uint8, 255 wherever an
     input is missing) of a block, or of a window of it."""
