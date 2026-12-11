@@ -22,5 +22,5 @@ FIGURES = ROOT / "reports" / "figures"
 
 
 def label_path(layer, block_id):
-    """Label raster of one block; layer is "2020", "gmw_2018", "gmw_2020" or "gmw_2025"."""
+    """Label raster of one block; layer is "votes_2020", "2020", "gmw_2018", "gmw_2020" or "gmw_2025"."""
     return LABELS / layer / f"{block_id}.tif"

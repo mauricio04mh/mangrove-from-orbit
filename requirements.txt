@@ -3,6 +3,7 @@ rasterio
 pyproj
 pystac-client
 fiona
+shapely
 scikit-learn
 matplotlib
 nbformat
