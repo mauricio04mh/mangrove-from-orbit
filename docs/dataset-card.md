@@ -1,8 +1,9 @@
 # Ficha del dataset
 
 Datos para entrenar y evaluar la detección de manglar en Cuba en 2020: las 12 bandas de los compuestos anuales de
-ESA WorldCover sobre los 705 bloques de las etiquetas, la etiqueta de tres mapas de [labels.md](labels.md) y un
-catálogo de 11.224 parches de 256 × 256 píxeles repartidos en regiones de entrenamiento, validación y prueba.
+ESA WorldCover sobre 233 de los 705 bloques de las etiquetas (los de `core70` y todos los de prueba), la etiqueta de
+tres mapas de [labels.md](labels.md) y un catálogo de 3.725 parches de 256 × 256 píxeles repartidos en regiones de
+entrenamiento, validación y prueba. Con `--all`, los mismos scripts lo hacen para los 705 bloques.
 
 ## Motivación y uso previsto
 
@@ -38,8 +39,11 @@ Los enlaces de las etiquetas están en [labels.md](labels.md). Todo se descarga 
 resultados hechos con las entradas debe citar: «© ESA WorldCover project 2020 / Contains modified Copernicus Sentinel
 data (2020) processed by ESA WorldCover consortium».
 
-`data/raw_manifest.csv` guarda el tamaño y el SHA-256 de los 189 ficheros descargados (20,8 GB), y
-`python scripts/manifest.py --check` comprueba que los de cada uno son esos mismos.
+`data/raw_manifest.csv` guarda el tamaño y el SHA-256 de los 57 ficheros descargados (3,4 GB). Los compuestos de ESA
+no se descargan enteros, sino que se leen por partes desde AWS ([Entradas](#entradas)). Por eso
+`data/remote_manifest.csv` guarda el tamaño y el ETag de sus 132 ficheros (17,4 GB), que cambia si ESA sustituye
+alguno. `python scripts/manifest.py --check` comprueba que los ficheros de cada uno, locales y remotos, son esos
+mismos.
 
 ## Área
 
@@ -48,12 +52,22 @@ cuadrícula UTM de los tiles de Sentinel-2 que tienen algún píxel de manglar e
 Suman 73.925 km², de los que cuentan 70.739: los bloques de tiles vecinos se solapan y cada lugar cuenta en uno
 solo. Cómo se eligieron: [labels.md](labels.md).
 
+Las etiquetas cubren los 705 bloques. Las entradas, por defecto, solo 233 (`mangrove.dataset.input_blocks`):
+
+- los 175 de `core70`, que juntos tienen el 70 % del manglar de GMW. Son los bloques del equipo para los compuestos
+  de las tres temporadas, y de ellos salen todos los de entrenamiento y validación;
+- los 58 bloques de prueba que no están en `core70`. Tienen de media 221 ha de manglar, frente a 1.772 los de prueba
+  de `core70`. Sin ellos, la prueba solo vería manglar denso y no diría cómo le va a un modelo con el disperso.
+
+Los 233 bloques tienen 288.470 ha de manglar, el 74 % de la etiqueta. Sus entradas ocupan 2,8 GB y se leen 3,5 GB de
+AWS, frente a 8,5 GB y 7,5 GB con los 705.
+
 ## Etiqueta
 
 `labels/2020/<bloque>.tif`: 1 manglar (GMW y al menos otro mapa), 0 no manglar (ningún mapa) y 255 ignorar (los
-mapas discrepan, o el píxel no cuenta en el bloque). Son 390.994 ha de manglar. Al leer un bloque o un parche,
-`mangrove.dataset.read()` marca además con 255 los píxeles a los que les falta alguna entrada: el 0,003 % del
-manglar. Reglas y concordancia entre mapas: [labels.md](labels.md).
+mapas discrepan, o el píxel no cuenta en el bloque). Son 390.994 ha de manglar, 288.470 de ellas en los bloques con
+entradas. Al leer un bloque o un parche, `mangrove.dataset.read()` marca además con 255 los píxeles a los que les
+falta alguna entrada: el 0,003 % del manglar. Reglas y concordancia entre mapas: [labels.md](labels.md).
 
 ## Entradas
 
@@ -74,32 +88,37 @@ cubren todo 2020, del 1 de enero al 31 de diciembre, igual que la etiqueta.
   bastantes más que `vv` y `vh`), y remuestrear varias a la vez interpolaría a través de los huecos de una donde las
   otras tienen datos.
 - **Sin dato**: el 0,2 % de los píxeles que cuentan, casi todo agua, y el 0,003 % del manglar.
-- **Tamaño**: ~12 MB por bloque, 8,5 GB en total. Van comprimidos con deflate y en teselas de 256 × 256, una por
-  parche.
+- **Lectura**: ESA guarda los compuestos en AWS en ficheros de 1° × 1° (cuatro productos por cuadrado), como GeoTIFF
+  optimizados para la nube: cortados en teselas internas de 1024 × 1024 píxeles, de las que el servidor entrega solo
+  las que se piden. GDAL lee las que caen bajo cada bloque, y un mismo proceso hace uno tras otro los bloques con
+  centro en el mismo cuadrado de 1°, para que su caché sirva lo que comparten los vecinos. Así se leen 3,5 GB de los
+  16,4 GB de los ficheros que tocan los 233 bloques, y nada queda en `data/raw`.
+- **Tamaño**: ~12 MB por bloque, 2,8 GB los 233 bloques (8,5 GB los 705). Van comprimidos con deflate y en teselas de
+  256 × 256, una por parche.
 
 `mangrove.dataset.read(bloque)` devuelve las entradas en unidades físicas (float32, NaN donde no hay dato) y la
 etiqueta.
 
 ## Normalización
 
-Media y desviación típica de cada banda sobre los 454.624.298 píxeles utilizables de los bloques de entrenamiento,
+Media y desviación típica de cada banda sobre los 111.221.906 píxeles utilizables de los bloques de entrenamiento,
 en unidades físicas (`reports/tables/band_stats.csv`). Para normalizar: `(x − media) / desviación`. Después, los NaN
 pueden ponerse a 0, porque esos píxeles ya tienen etiqueta 255.
 
 | Banda | Media | Desviación |
 |---|---|---|
-| `blue` | 0,0644 | 0,0391 |
-| `green` | 0,0760 | 0,0415 |
-| `red` | 0,0477 | 0,0306 |
-| `nir` | 0,1330 | 0,1352 |
-| `swir16` | 0,0926 | 0,0946 |
-| `swir22` | 0,0543 | 0,0518 |
-| `ndvi_p90` | 0,2715 | 0,4339 |
-| `ndvi_p50` | 0,1598 | 0,4562 |
-| `ndvi_p10` | −0,0680 | 0,5110 |
-| `vv` | −13,7507 | 5,1301 |
-| `vh` | −23,7492 | 8,4448 |
-| `vh_vv` | −10,0665 | 3,8405 |
+| `blue` | 0,0531 | 0,0299 |
+| `green` | 0,0701 | 0,0332 |
+| `red` | 0,0455 | 0,0261 |
+| `nir` | 0,1502 | 0,1299 |
+| `swir16` | 0,0944 | 0,0884 |
+| `swir22` | 0,0521 | 0,0474 |
+| `ndvi_p90` | 0,3568 | 0,4515 |
+| `ndvi_p50` | 0,2399 | 0,4877 |
+| `ndvi_p10` | 0,0321 | 0,5435 |
+| `vv` | −12,5248 | 5,0965 |
+| `vh` | −21,2284 | 7,9540 |
+| `vh_vv` | −8,7555 | 3,5327 |
 
 ## Parches
 
@@ -134,17 +153,17 @@ fracción del parche:
 | `doubtful` | Algún mapa ve manglar en al menos el 1 %, pero la etiqueta 1 cubre menos del 1 % |
 | `hard_negative` | Ningún mapa ve manglar, y al menos el 20 % es bosque, cultivo o humedal herbáceo (clases 10, 40 y 90 de WorldCover): lo que un modelo puede confundir con manglar |
 | `coast_negative` | Ningún mapa ve manglar; al menos el 10 % es agua y el 10 %, tierra |
-| `other` | El resto. El 82 % de estos parches es agua abierta |
+| `other` | El resto. El 76 % de estos parches es agua abierta |
 
-Se dejan fuera los 56 parches sin ningún píxel utilizable.
+Se dejan fuera los 3 parches sin ningún píxel utilizable.
 
 | Región | Bloques | Parches | `mangrove` | `doubtful` | `hard_negative` | `coast_negative` | `other` | Manglar (ha) |
 |---|---|---|---|---|---|---|---|---|
-| `train` | 455 | 7.237 | 2.014 | 321 | 1.519 | 60 | 3.323 | 245.374 |
-| `val` | 123 | 1.957 | 555 | 113 | 408 | 21 | 860 | 55.719 |
+| `train` | 111 | 1.773 | 988 | 72 | 255 | 1 | 457 | 175.588 |
+| `val` | 22 | 352 | 186 | 18 | 60 | 0 | 88 | 28.183 |
 | `test` | 93 | 1.488 | 494 | 35 | 326 | 1 | 632 | 74.811 |
-| `buffer` | 34 | 542 | 156 | 26 | 85 | 9 | 266 | 15.077 |
-| Total | 705 | 11.224 | 3.219 | 495 | 2.338 | 91 | 5.081 | 390.981 |
+| `buffer` | 7 | 112 | 77 | 4 | 7 | 0 | 24 | 9.880 |
+| Total | 233 | 3.725 | 1.745 | 129 | 648 | 2 | 1.201 | 288.462 |
 
 Los tipos sirven para equilibrar el muestreo al entrenar: por ejemplo, todos los `mangrove`, `hard_negative` y
 `coast_negative`, y una parte de los `other`. En los `doubtful`, lo que algún mapa ve como manglar se ignora (255) y
@@ -155,7 +174,9 @@ el resto del parche es no manglar.
 Las regiones vienen de `blocks.csv` ([labels.md](labels.md)). Hay 15 zonas costeras: tres son de prueba, dos de
 validación y diez de entrenamiento. Los bloques de prueba o validación que tocan uno de entrenamiento pasan a
 `buffer` y no se usan, para que un modelo no se evalúe en el mismo paisaje que vio al entrenar. Así, entre el centro
-de un bloque de `val` o `test` y el de uno de `train` hay al menos 17,9 km. Cada parche está en la región de su bloque.
+de un bloque de `val` o `test` y el de uno de `train` hay al menos 20,2 km (17,9 km con los 705 bloques). Cada parche
+está en la región de su bloque. De los bloques con entradas, los de `train`, `val` y `buffer` son solo los de
+`core70`, y los de `test` son todos.
 
 ## Control de calidad
 
@@ -165,12 +186,12 @@ de un bloque de `val` o `test` y el de uno de `train` hay al menos 17,9 km. Cada
 - que la etiqueta de 2020 sigue a los votos píxel a píxel, y que las capas de GMW v4.1 cuentan los mismos píxeles;
 - que como mucho el 0,1 % del manglar no tiene entradas (es el 0,003 %);
 - que cada banda está dentro de lo que ESA puede codificar: un valor fuera indicaría un hueco leído como dato;
-- que el manglar de las etiquetas suma lo mismo que en `labels_summary.csv` (390.994 ha), y que los parches tienen
-  todo el que tiene entradas (390.981 ha);
+- que el manglar de cada bloque suma lo mismo que en `blocks.csv` (288.470 ha en los 233 bloques), y que los parches
+  tienen todo el que tiene entradas (288.462 ha);
 - que cada parche está en la región de su bloque y que ningún bloque de `val` o `test` toca uno de `train`;
 - que hay parches de manglar en `train`, `val` y `test`.
 
-El resultado está en `reports/tables/dataset_qa.csv`. Con los datos actuales, pasan todas.
+El resultado está en `reports/tables/dataset_qa.csv`. Con los datos actuales pasan todas, también con `--all`.
 
 ## Limitaciones conocidas
 
@@ -189,6 +210,11 @@ El resultado está en `reports/tables/dataset_qa.csv`. Con los datos actuales, p
   entradas.
 - **Regiones fijas.** Las zonas de prueba y validación son paisajes concretos. Acertar en ellas no garantiza acertar
   en otras costas, ni fuera de Cuba.
+- **Lo que queda fuera de los 233 bloques.** Por defecto no hay entradas para el 26 % del manglar de la etiqueta, el
+  más disperso, ni para casi toda la costa sin manglar: los parches `coast_negative` pasan de 91 con los 705 bloques
+  a 2. Un modelo entrenado así ve poca costa sin manglar, y la prueba fuera de `core70` dirá cuánto le afecta. En esos
+  bloques está además el 35 % del cambio bruto de manglar entre 2018 y 2025 según GMW v4.1 (capas `gmw_2018` y
+  `gmw_2025`). `--all` genera las entradas de los 705.
 
 ## Cómo reproducirlo
 
@@ -196,12 +222,14 @@ Desde la raíz del repositorio, con el entorno de [labels.md](labels.md):
 
 ```
 python scripts/labels.py            # bloques y etiquetas
-python scripts/esa_composites.py    # descarga 17,4 GB y escribe 8,5 GB (6 min con 8 procesos)
-python scripts/patches.py           # catálogo de parches y estadísticas de las bandas (20 s)
-python scripts/dataset_qa.py        # control de calidad (20 s)
-python scripts/manifest.py --check  # las descargas son las mismas que aquí
+python scripts/esa_composites.py    # lee 3,5 GB de AWS y escribe 2,8 GB
+python scripts/patches.py           # catálogo de parches y estadísticas de las bandas (15 s)
+python scripts/dataset_qa.py        # control de calidad (15 s)
+python scripts/manifest.py --check  # las descargas y los ficheros de ESA son los mismos que aquí
 ```
 
-En total ocupa ~29 GB: 3,2 de las etiquetas, 17,4 de los compuestos de ESA y 8,5 de los bloques. Los dos primeros
-pasos continúan donde iban si se interrumpen. `notebooks/03_dataset.ipynb` muestra los recuentos, el control de
-calidad y un parche de cada tipo.
+En total ocupa ~6,2 GB: 3,4 de las descargas para las etiquetas y 2,8 de los compuestos. Los dos primeros pasos
+continúan donde iban si se interrumpen. `esa_composites.py` tarda lo que la conexión en bajar 3,5 GB; el cálculo, con 8
+procesos, son unos 2 minutos. Con `--all` en los tres scripts del medio, el dataset cubre los 705 bloques: se leen
+7,5 GB y se escriben 8,5 GB. `notebooks/03_dataset.ipynb` muestra los recuentos, el control de calidad y un parche de
+cada tipo.
