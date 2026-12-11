@@ -24,3 +24,8 @@ FIGURES = ROOT / "reports" / "figures"
 def label_path(layer, block_id):
     """Label raster of one block; layer is "votes_2020", "2020", "gmw_2018", "gmw_2020" or "gmw_2025"."""
     return LABELS / layer / f"{block_id}.tif"
+
+
+def composite_path(season, block_id):
+    """Model inputs of one block; season is "esa_2020" (ESA WorldCover composites) or one of ours."""
+    return COMPOSITES / season / f"{block_id}.tif"
