@@ -20,8 +20,8 @@ Sirve para:
 
 No sirve, sin más trabajo, para:
 
-- medir la exactitud real de un modelo: la etiqueta sale de mapas, con sus propios errores. Hace falta una muestra
-  anotada a mano, que es otra tarea;
+- medir la exactitud real de un modelo: la etiqueta sale de mapas, con sus propios errores. Para eso está la muestra
+  anotada a mano de [validation.md](validation.md);
 - aplicar un modelo a otros años.
 
 Las dos cosas se explican en [Limitaciones conocidas](#limitaciones-conocidas).

@@ -1,0 +1,11 @@
+region,stratum,pixels,area_ha,assumed_mangrove,points
+test,three_maps,6047695,60477,0.95,37
+test,two_maps,2063732,20637,0.7,30
+test,one_map,1685091,16851,0.35,30
+test,within_300m,8718235,87182,0.05,54
+test,within_1km,12396507,123965,0.02,49
+rest,three_maps,24249540,242495,0.95,67
+rest,two_maps,9002158,90022,0.7,52
+rest,one_map,11169654,111697,0.35,68
+rest,within_300m,56580188,565802,0.05,157
+rest,within_1km,87434853,874349,0.02,156
