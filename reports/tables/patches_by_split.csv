@@ -1,0 +1,6 @@
+split,blocks,patches,mangrove,doubtful,hard_negative,coast_negative,other,mangrove_ha
+train,455,7237,2014,321,1519,60,3323,245374
+val,123,1957,555,113,408,21,860,55719
+test,93,1488,494,35,326,1,632,74811
+buffer,34,542,156,26,85,9,266,15077
+Total,705,11224,3219,495,2338,91,5081,390981
