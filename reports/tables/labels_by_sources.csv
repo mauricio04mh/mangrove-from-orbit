@@ -1,0 +1,8 @@
+maps,ha,pct_of_any_map,label
+GMW + WorldCover + HGMF,302972,55.9,1
+WorldCover,85329,15.7,ignore
+GMW + WorldCover,77097,14.2,1
+HGMF,33076,6.1,ignore
+WorldCover + HGMF,22637,4.2,ignore
+GMW + HGMF,10925,2.0,1
+GMW,10142,1.9,ignore
