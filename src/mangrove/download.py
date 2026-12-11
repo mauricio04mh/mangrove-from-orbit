@@ -80,6 +80,23 @@ def fetch(url, dest):
     return dest
 
 
+def head(url):
+    """Size in bytes and ETag of a remote file, or None if the server does not have it (404)."""
+    req = urllib.request.Request(url, method="HEAD", headers=HEADERS)
+    for attempt in range(RETRIES):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                return int(response.headers["Content-Length"]), response.headers["ETag"].strip('"')
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if e.code < 500 or attempt == RETRIES - 1:
+                raise
+        except NETWORK_ERRORS:
+            if attempt == RETRIES - 1:
+                raise
+
+
 def fetch_gunzip(url, dest):
     """Download a .gz file and keep only its decompressed content at dest."""
     if dest.exists():

@@ -10,15 +10,22 @@ with the 12 bands of mangrove.dataset.BANDS on the block's 10 m grid (bilinear),
   vv, vh, vh_vv               Sentinel-1 median gamma0 and VH/VV ratio, dB       x 100
 and -32768 where a band has no data (0.2 % of the pixels that count, almost all of them water).
 
+Nothing is downloaded whole. ESA keeps the composites on AWS as cloud-optimised GeoTIFFs of 1 degree,
+cut into internal tiles of 1024 x 1024 pixels, and the bucket serves byte ranges, so GDAL fetches only
+the internal tiles under each block and nothing is kept in data/raw. One process builds all the blocks
+centred in a 1-degree tile, one neighbour after another, and its cache serves the internal tiles that
+neighbours share. data/remote_manifest.csv pins the size and ETag of each file (python
+scripts/manifest.py --check).
+
 Run from the repository root after scripts/labels.py:
     python scripts/esa_composites.py
-Downloads ~17 GB from ESA's public bucket on AWS (four products of each 1-degree tile the blocks touch)
-and writes ~8.5 GB (6 min with 8 processes). Existing files are neither downloaded nor written again.
+Existing files are not written again, so an interrupted run goes on where it stopped.
 """
 import math
 import os
-import urllib.error
-from concurrent.futures import ProcessPoolExecutor
+from collections import defaultdict
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from functools import partial
 
 import numpy as np
 import rasterio
@@ -27,7 +34,7 @@ from rasterio.warp import reproject
 
 from mangrove import paths
 from mangrove.dataset import BANDS, NODATA, SCALES, load_blocks
-from mangrove.download import fetch
+from mangrove.download import HEADERS, head
 from mangrove.grid import BLOCK
 
 URL = "https://esa-worldcover-s{sensor}.s3.eu-central-1.amazonaws.com/{folder}/2020/{lat}/{name}"
@@ -36,7 +43,13 @@ PRODUCTS = {"S2RGBNIR": (2, "rgbnir", ("red", "green", "blue", "nir")),
             "SWIR": (2, "swir", ("swir16", "swir22")),
             "NDVI": (2, "ndvi", ("ndvi_p90", "ndvi_p50", "ndvi_p10")),
             "S1VVVHratio": (1, "vvvhratio", ("vv", "vh", "vh_vv"))}
-RAW = paths.RAW / "esa_composites"
+GDAL_ENV = {"GDAL_DISABLE_READDIR_ON_OPEN": "EMPTY_DIR",  # open a file without listing the bucket
+            "CPL_VSIL_CURL_ALLOWED_EXTENSIONS": ".tif",
+            # One range after another, through a cache big enough for what the next blocks of a group share
+            # (parallel ranges skip the cache: 5.4 GB read for the 233 core70 and test blocks instead of 3.5)
+            "GDAL_HTTP_MULTIRANGE": "SERIAL", "CPL_VSIL_CURL_CACHE_SIZE": str(128 << 20),
+            "GDAL_HTTP_USERAGENT": HEADERS["User-Agent"],
+            "GDAL_HTTP_MAX_RETRY": "5", "GDAL_HTTP_RETRY_DELAY": "2"}
 WORKERS = min(8, os.cpu_count() or 1)
 
 
@@ -51,39 +64,63 @@ def file_name(tile, product):
     return f"ESA_WorldCover_10m_2020_v100_{tile}_{product}.tif"
 
 
-def download(tile):
-    """The four products of a tile. ESA has no tile where there is only sea."""
-    for product, (sensor, folder, _) in PRODUCTS.items():
-        name = file_name(tile, product)
-        try:
-            fetch(URL.format(sensor=sensor, folder=folder, lat=tile[:3], name=name), RAW / name)
-        except urllib.error.HTTPError as e:
-            if e.code != 404:
-                raise
+def url(tile, product):
+    sensor, folder, _ = PRODUCTS[product]
+    return URL.format(sensor=sensor, folder=folder, lat=tile[:3], name=file_name(tile, product))
 
 
-def composite(block):
+def remote_files(blocks):
+    """{(tile, product): (url, bytes, etag)} of the files of the tiles the blocks touch. ESA has no tile where
+    there is only sea."""
+    keys = sorted({(tile, product) for b in blocks for tile in tiles_of(b) for product in PRODUCTS})
+    with ThreadPoolExecutor(8) as pool:
+        found = list(pool.map(lambda key: head(url(*key)), keys))
+    return {key: (url(*key), *f) for key, f in zip(keys, found) if f}
+
+
+def groups_of(blocks):
+    """Blocks by the 1-degree tile of their centre, largest group first, each group in rows of 0.1 degrees from
+    north to south and from west to east."""
+    def place(block):
+        lon, lat = block.center_lonlat()
+        return math.floor(lon), math.floor(lat), -round(lat, 1), lon
+
+    groups = defaultdict(list)
+    for block in sorted(blocks, key=place):
+        groups[place(block)[:2]].append(block)
+    return sorted(groups.values(), key=len, reverse=True)
+
+
+def build(group, files):
+    for block in group:
+        composite(block, files)
+    return len(group)
+
+
+def composite(block, files):
     path = paths.composite_path("esa_2020", block.id)
     if path.exists():
         return
     out = np.full((len(BANDS), BLOCK, BLOCK), NODATA, "int16")
-    for tile in tiles_of(block):
-        for product, (_, _, names) in PRODUCTS.items():
-            if not (RAW / file_name(tile, product)).exists():
-                continue
-            with rasterio.open(RAW / file_name(tile, product)) as src:
-                for k, name in enumerate(names):
-                    # Band by band: each band has its own gaps (vh_vv many more than vv and vh), and a warp of
-                    # several bands would interpolate across the gaps of one band where the others have data.
-                    nodata = src.nodatavals[k]
-                    data = np.full((BLOCK, BLOCK), nodata, src.dtypes[k])
-                    reproject(rasterio.band(src, k + 1), data, src_nodata=nodata, dst_nodata=nodata,
-                              dst_crs=block.crs, dst_transform=block.transform(), resampling=Resampling.bilinear)
-                    # ESA's no-data code lies outside the valid values, so no mean of them equals it
-                    valid = data != nodata
-                    b = BANDS.index(name)
-                    value = data[valid] * src.scales[k] + src.offsets[k]
-                    out[b][valid] = np.clip(np.round(value / SCALES[b]), -32767, 32767)
+    with rasterio.Env(**GDAL_ENV):
+        for tile in tiles_of(block):
+            for product, (_, _, names) in PRODUCTS.items():
+                if (tile, product) not in files:
+                    continue
+                with rasterio.open("/vsicurl/" + files[tile, product][0]) as src:
+                    for k, name in enumerate(names):
+                        # Band by band: each band has its own gaps (vh_vv many more than vv and vh), and a warp of
+                        # several bands would interpolate across the gaps of one band where the others have data.
+                        # It costs no extra reads: each internal tile holds every band, and GDAL keeps it cached.
+                        nodata = src.nodatavals[k]
+                        data = np.full((BLOCK, BLOCK), nodata, src.dtypes[k])
+                        reproject(rasterio.band(src, k + 1), data, src_nodata=nodata, dst_nodata=nodata,
+                                  dst_crs=block.crs, dst_transform=block.transform(), resampling=Resampling.bilinear)
+                        # ESA's no-data code lies outside the valid values, so no mean of them equals it
+                        valid = data != nodata
+                        b = BANDS.index(name)
+                        value = data[valid] * src.scales[k] + src.offsets[k]
+                        out[b][valid] = np.clip(np.round(value / SCALES[b]), -32767, 32767)
     write(path, out, block)
 
 
@@ -105,17 +142,15 @@ def write(path, array, block):
 
 def main():
     blocks = [r["block"] for r in load_blocks()]
-    tiles = sorted({t for b in blocks for t in tiles_of(b)})
-    print(f"1/2 ESA WorldCover composites (AWS), {len(tiles)} tiles of 1 degree", flush=True)
-    for i, tile in enumerate(tiles, 1):
-        download(tile)
-        print(f"   {i}/{len(tiles)} {tile}", flush=True)
-    print(f"2/2 Composites of {len(blocks)} blocks", flush=True)
+    files = remote_files(blocks)
+    print(f"ESA WorldCover composites of {len(blocks)} blocks, read from {len(files)} files on AWS "
+          f"({sum(f[1] for f in files.values()) / 1e9:.1f} GB, of which only the parts under the blocks)", flush=True)
+    done = 0
     with ProcessPoolExecutor(WORKERS) as pool:
-        for i, _ in enumerate(pool.map(composite, blocks, chunksize=4), 1):
-            if i % max(len(blocks) // 10, 1) == 0 or i == len(blocks):
-                print(f"   blocks {i}/{len(blocks)}", flush=True)
-    size = sum(p.stat().st_size for p in (paths.COMPOSITES / "esa_2020").glob("*.tif"))
+        for n in pool.map(partial(build, files=files), groups_of(blocks)):
+            done += n
+            print(f"   blocks {done}/{len(blocks)}", flush=True)
+    size = sum(paths.composite_path("esa_2020", b.id).stat().st_size for b in blocks)
     print(f"Done: {len(blocks)} blocks, {size / 1e9:.1f} GB")
 
 
