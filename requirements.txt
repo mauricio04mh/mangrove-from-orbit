@@ -4,6 +4,7 @@ pyproj
 pystac-client
 fiona
 shapely
+scipy
 scikit-learn
 matplotlib
 nbformat
