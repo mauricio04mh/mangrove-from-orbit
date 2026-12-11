@@ -2,6 +2,7 @@ import gzip
 import http.client
 import io
 import shutil
+import urllib.error
 import urllib.request
 import zipfile
 
@@ -69,6 +70,9 @@ def fetch(url, dest):
                 with open(part, "ab" if response.status == 206 else "wb") as f:
                     shutil.copyfileobj(response, f, 1 << 20)
             break
+        except urllib.error.HTTPError as e:  # the server answered: only its own failures are worth a retry
+            if e.code < 500 or attempt == RETRIES - 1:
+                raise
         except NETWORK_ERRORS:
             if attempt == RETRIES - 1:
                 raise
