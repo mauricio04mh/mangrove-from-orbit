@@ -2,6 +2,7 @@ import gzip
 import http.client
 import io
 import shutil
+import urllib.error
 import urllib.request
 import zipfile
 
@@ -69,11 +70,31 @@ def fetch(url, dest):
                 with open(part, "ab" if response.status == 206 else "wb") as f:
                     shutil.copyfileobj(response, f, 1 << 20)
             break
+        except urllib.error.HTTPError as e:  # the server answered: only its own failures are worth a retry
+            if e.code < 500 or attempt == RETRIES - 1:
+                raise
         except NETWORK_ERRORS:
             if attempt == RETRIES - 1:
                 raise
     part.replace(dest)
     return dest
+
+
+def head(url):
+    """Size in bytes and ETag of a remote file, or None if the server does not have it (404)."""
+    req = urllib.request.Request(url, method="HEAD", headers=HEADERS)
+    for attempt in range(RETRIES):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                return int(response.headers["Content-Length"]), response.headers["ETag"].strip('"')
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if e.code < 500 or attempt == RETRIES - 1:
+                raise
+        except NETWORK_ERRORS:
+            if attempt == RETRIES - 1:
+                raise
 
 
 def fetch_gunzip(url, dest):

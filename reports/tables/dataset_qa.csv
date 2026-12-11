@@ -1,0 +1,15 @@
+check,status,detail
+files,ok,"233 blocks, 0 without some layer"
+grids,ok,"0 blocks whose layers differ in CRS, transform or size"
+label vs votes,ok,0 pixels where the 2020 label does not follow the votes
+GMW v4.1 mask,ok,0 pixels where a GMW v4.1 layer counts differently from the votes
+inputs on mangrove,ok,0.003 % of the label-1 pixels has no input data
+inputs overall,ok,"0.2 % of the counted pixels has no input data, almost all of it water"
+band ranges,ok,"every band within its range: blue 0.00 to 0.88, green 0.00 to 0.89, red 0.00 to 0.87, nir 0.00 to 0.81, swir16 0.00 to 0.76, swir22 0.00 to 0.75, ndvi_p90 -0.90 to 0.98, ndvi_p50 -0.97 to 0.97, ndvi_p10 -0.98 to 0.90, vv -34.78 to 13.00, vh -40.74 to 6.25, vh_vv -19.92 to -0.38"
+label area,ok,"288,470 ha of label 1 in the 233 blocks, 0 blocks with an area other than label_ha in blocks.csv"
+patches,ok,"3,725 patches, 0 with a split other than their block's, at most 16 per block"
+patch area,ok,"the patches hold 288,462 ha of label 1, all of it that has input data"
+split separation,ok,no val or test block touches a train block: closest centres 20.2 km apart
+train mangrove patches,ok,988
+val mangrove patches,ok,186
+test mangrove patches,ok,494
