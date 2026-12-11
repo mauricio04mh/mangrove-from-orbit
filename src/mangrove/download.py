@@ -11,6 +11,8 @@ EARTH_SEARCH = "https://earth-search.aws.element84.com/v1"
 S2_COLLECTION = "sentinel-2-c1-l2a"
 RETRIES = 5
 NETWORK_ERRORS = (OSError, http.client.HTTPException)
+# Some servers (Harvard Dataverse, for one) turn away Python's default User-Agent
+HEADERS = {"User-Agent": "open-data-fetch/0.1"}
 
 
 class HTTPRangeFile(io.RawIOBase):
@@ -18,7 +20,7 @@ class HTTPRangeFile(io.RawIOBase):
 
     def __init__(self, url):
         self.url, self.pos = url, 0
-        head = urllib.request.urlopen(urllib.request.Request(url, method="HEAD"))
+        head = urllib.request.urlopen(urllib.request.Request(url, method="HEAD", headers=HEADERS))
         self.size = int(head.headers["Content-Length"])
 
     def readable(self):
@@ -38,7 +40,7 @@ class HTTPRangeFile(io.RawIOBase):
         if self.pos >= self.size:
             return 0
         end = min(self.pos + len(buf), self.size) - 1
-        req = urllib.request.Request(self.url, headers={"Range": f"bytes={self.pos}-{end}"})
+        req = urllib.request.Request(self.url, headers={**HEADERS, "Range": f"bytes={self.pos}-{end}"})
         for attempt in range(RETRIES):
             try:
                 data = urllib.request.urlopen(req, timeout=60).read()
@@ -60,7 +62,7 @@ def fetch(url, dest):
     part = dest.with_name(dest.name + ".part")
     for attempt in range(RETRIES):
         done = part.stat().st_size if part.exists() else 0
-        req = urllib.request.Request(url, headers={"Range": f"bytes={done}-"} if done else {})
+        req = urllib.request.Request(url, headers={**HEADERS, **({"Range": f"bytes={done}-"} if done else {})})
         try:
             with urllib.request.urlopen(req, timeout=60) as response:
                 # 206 means the server sent only the missing bytes; otherwise start over
