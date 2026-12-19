@@ -1,7 +1,8 @@
 """Labels.
 
-Selects the 10 x 10 km blocks that hold ~70 % of Cuba's mangrove (GMW 2020), assigns them to
-train / val / test regions and writes, for each block:
+Selects, in each of the two study regions (Ciénaga de Zapata and the north coast of Sancti
+Spíritus and Ciego de Ávila), the 10 x 10 km blocks that hold 90 % of its mangrove (GMW 2020),
+assigns them to train / val / test zones and writes, for each block:
   data/processed/labels/2020/<block>.tif      0 no mangrove, 1 mangrove (GMW and WorldCover
                                               agree), 2 only GMW, 3 only WorldCover
   data/processed/labels/gmw_<year>/<block>.tif  GMW v4.1 for 2018, 2020 and 2025, 0/1
@@ -10,7 +11,7 @@ plus data/processed/blocks.csv and reports/tables/labels_by_zone.csv, labels_sum
 Run from the repository root with the project environment active:
     python scripts/labels.py
 Existing files are neither downloaded nor written again, so it can be re-run after an
-interruption. Downloads (free, no account): ~15 MB of GMW 2020 from Zenodo, ~0.2 GB of
+interruption. Downloads (free, no account): a few MB of GMW 2020 from Zenodo, ~0.1 GB of
 ESA WorldCover from AWS and ~0.5 GB of GMW v4.1 vectors from Zenodo.
 """
 import csv
@@ -27,8 +28,8 @@ from mangrove import paths
 from mangrove.download import fetch, fetch_gunzip, fetch_zip_members
 from mangrove.grid import BLOCK, blocks_for, read_on_block, tiles_in
 
-CUBA_BBOX = (-85.0, 19.75, -74.0, 23.4)
-SHARE = 0.70  # fraction of Cuba's mangrove kept
+CUBA_BBOX = (-85.0, 19.75, -74.0, 23.4)  # the block grid is built for all of Cuba, so ids never change
+SHARE = 0.90  # fraction of each region's mangrove kept
 PIXEL_HA = 0.01  # one 10 m pixel
 
 GMW2020_ZIP = "https://zenodo.org/records/12756047/files/gmw_mng_2020_v4019_gtiff.zip"
@@ -37,31 +38,28 @@ GMW41_YEARS = (2018, 2020, 2025)
 WORLDCOVER_URL = "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/map/{name}"
 WORLDCOVER_MANGROVE = 95
 
-# Zones west to east: (lon_min, lat_min, lon_max, lat_max)
-ZONES = {
-    "Guanahacabibes y oeste de Pinar del Río": (-85.00, 21.83, -83.62, 22.84),
-    "Sur de Pinar del Río": (-84.01, 22.01, -83.12, 22.38),
-    "Norte de Pinar del Río y Artemisa": (-83.52, 22.84, -83.12, 23.03),
-    "Sur de Artemisa y Mayabeque": (-83.12, 22.47, -82.13, 22.75),
-    "Isla de la Juventud y cayos de los Canarreos": (-83.12, 21.46, -82.03, 21.92),
-    "Ciénaga de Zapata y ensenada de la Broa": (-82.23, 22.01, -81.34, 22.75),
-    "Norte de Matanzas y oeste de Villa Clara": (-81.14, 22.94, -80.35, 23.31),
-    "Norte de Villa Clara y Sancti Spíritus": (-80.35, 22.38, -79.27, 23.12),
-    "Sur de Sancti Spíritus y Ciego de Ávila": (-79.96, 21.55, -78.87, 21.83),
-    "Jardines de la Reina": (-79.17, 20.81, -78.97, 20.99),
+# Study regions: (lon_min, lat_min, lon_max, lat_max)
+REGIONS = {
+    "Ciénaga de Zapata": (-82.25, 21.95, -80.85, 22.75),
     "Norte de Sancti Spíritus y Ciego de Ávila": (-79.27, 22.10, -78.38, 22.66),
-    "Sur de Camagüey": (-78.77, 20.62, -77.68, 21.64),
-    "Norte de Camagüey y Las Tunas": (-77.98, 21.18, -76.40, 21.92),
-    "Golfo de Guacanayabo y delta del Cauto": (-77.59, 20.34, -76.99, 20.72),
-    "Norte de Holguín": (-75.81, 20.53, -74.72, 20.81),
 }
-TEST = {"Sur de Pinar del Río", "Norte de Villa Clara y Sancti Spíritus", "Golfo de Guacanayabo y delta del Cauto"}
-VAL = {"Isla de la Juventud y cayos de los Canarreos", "Norte de Camagüey y Las Tunas"}
+# Zones within the regions. A block goes to the smallest box that holds its centre, so the last
+# zone of each region, whose box is the whole region, takes the blocks the others leave.
+ZONES = {
+    "Zapata: costa sur y bahía de Cochinos": (-82.25, 21.95, -80.85, 22.25),
+    "Zapata: oeste de la península": (-82.25, 22.25, -81.88, 22.55),
+    "Zapata: ensenada de la Broa y centro de la Ciénaga": REGIONS["Ciénaga de Zapata"],
+    "Norte: cayos de Santa María y Caguanes": (-79.27, 22.10, -78.95, 22.66),
+    "Norte: Jardines del Rey": (-78.95, 22.40, -78.38, 22.66),
+    "Norte: Gran Humedal del Norte de Ciego de Ávila": REGIONS["Norte de Sancti Spíritus y Ciego de Ávila"],
+}
+TEST = {"Zapata: costa sur y bahía de Cochinos", "Norte: Jardines del Rey"}
+VAL = {"Zapata: oeste de la península"}
 
 
-def in_cuba(lon, lat):
-    """Same exclusions as docs/informe-mvp/make_figs.py: Cayman, southern Bahamas, Cay Sal."""
-    return lat >= 19.75 and not (lon > -76.5 and lat > 21.5) and not (lon > -81 and lat > 23.4)
+def region_of(lon, lat):
+    """Study region whose box holds the point, or None."""
+    return next((r for r, (w, s, e, n) in REGIONS.items() if w <= lon <= e and s <= lat <= n), None)
 
 
 def cells(bounds, step):
@@ -133,23 +131,22 @@ def rasterize_on_block(layer, block):
 
 def main():
     print("1/6 GMW 2020 (Zenodo)")
-    names = [gmw_name(lon, lat) for lat in range(19, 24) for lon in range(-86, -74)]
+    names = sorted({gmw_name(*c) for box in REGIONS.values() for c in cells(box, 1)})
     gmw = {p.name: p for p in fetch_zip_members(GMW2020_ZIP, names, paths.RAW / "gmw")}
 
     def gmw_tiles(block):
         return [gmw[n] for n in (gmw_name(*c) for c in cells(block.lonlat_bounds(), 1)) if n in gmw]
 
     print("2/6 Mangrove per candidate block (GMW 2020)")
-    blocks = blocks_for(tiles_in(CUBA_BBOX))
-    blocks = [b for b in blocks if gmw_tiles(b) and in_cuba(*b.center_lonlat())]
-    ha = np.zeros(len(blocks))
-    for i, b in enumerate(blocks):
-        ha[i] = mask_on_block(gmw_tiles(b), b, 1).sum() * PIXEL_HA
-        if i % 500 == 0:
-            print(f"   {i}/{len(blocks)}")
-    order = np.argsort(-ha)
-    n = int(np.searchsorted(np.cumsum(ha[order]), SHARE * ha.sum())) + 1
-    selected = sorted((blocks[i] for i in order[:n]), key=lambda b: b.center_lonlat()[0])
+    blocks = [b for b in blocks_for(tiles_in(CUBA_BBOX)) if region_of(*b.center_lonlat())]
+    regions = [region_of(*b.center_lonlat()) for b in blocks]
+    ha = np.array([mask_on_block(gmw_tiles(b), b, 1).sum() * PIXEL_HA for b in blocks])
+    selected = []
+    for r in REGIONS:
+        order = sorted((i for i, x in enumerate(regions) if x == r), key=lambda i: -ha[i])
+        n = int(np.searchsorted(np.cumsum(ha[order]), SHARE * ha[order].sum())) + 1
+        selected += [blocks[i] for i in order[:n]]
+    selected.sort(key=lambda b: b.center_lonlat()[0])
     block_ha = dict(zip((b.id for b in blocks), ha))
 
     print("3/6 Zones and regions")
@@ -159,10 +156,11 @@ def main():
     paths.PROCESSED.mkdir(parents=True, exist_ok=True)
     with open(paths.BLOCKS_CSV, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["block_id", "tile", "row", "col", "epsg", "left", "top", "lon", "lat", "zone", "split", "gmw_2020_ha"])
+        w.writerow(["block_id", "tile", "row", "col", "epsg", "left", "top", "lon", "lat", "region", "zone", "split",
+                    "gmw_2020_ha"])
         for b, (lon, lat), z, s in zip(selected, centers, zones, splits):
-            w.writerow([b.id, b.tile, b.row, b.col, b.epsg, b.left, b.top, f"{lon:.4f}", f"{lat:.4f}", z, s,
-                        f"{block_ha[b.id]:.1f}"])
+            w.writerow([b.id, b.tile, b.row, b.col, b.epsg, b.left, b.top, f"{lon:.4f}", f"{lat:.4f}",
+                        region_of(lon, lat), z, s, f"{block_ha[b.id]:.1f}"])
 
     print("4/6 Labels 2020: GMW + WorldCover (AWS)")
     wc_names = {worldcover_name(*c) for b in selected for c in cells(b.lonlat_bounds(), 3)}
@@ -186,9 +184,10 @@ def main():
 
     print("6/6 Tables")
     rows = {}
-    for b, z, s in zip(selected, zones, splits):
+    for b, (lon, lat), z, s in zip(selected, centers, zones, splits):
         codes = np.bincount(read(paths.label_path("2020", b.id)).ravel(), minlength=4)
-        r = rows.setdefault(z, {"zone": z, "split": "test" if z in TEST else "val" if z in VAL else "train",
+        r = rows.setdefault(z, {"region": region_of(lon, lat), "zone": z,
+                                "split": "test" if z in TEST else "val" if z in VAL else "train",
                                 "blocks": 0, "buffer_blocks": 0, "agree": 0, "only_gmw": 0, "only_worldcover": 0,
                                 **{f"gmw41_{y}": 0 for y in GMW41_YEARS}})
         r["blocks"] += 1
@@ -198,19 +197,24 @@ def main():
         r["only_worldcover"] += codes[3]
         for y in GMW41_YEARS:
             r[f"gmw41_{y}"] += int(read(paths.label_path(f"gmw_{y}", b.id)).sum())
-    total = {"zone": "Total", "split": ""}
-    for r in rows.values():
-        for k, v in r.items():
-            if k not in ("zone", "split"):
-                total[k] = total.get(k, 0) + v
+    rows = [rows[z] for z in ZONES if z in rows]
+    totals = []
+    for name in [*REGIONS, None]:
+        total = {"region": name or "", "zone": "Total", "split": ""}
+        for r in rows:
+            if name in (None, r["region"]):
+                for k, v in r.items():
+                    if k not in ("region", "zone", "split"):
+                        total[k] = total.get(k, 0) + v
+        totals.append(total)
     paths.TABLES.mkdir(parents=True, exist_ok=True)
     with open(paths.TABLES / "labels_by_zone.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["zone", "split", "blocks", "buffer_blocks", "gmw_2020_ha", "worldcover_ha", "agree_ha", "iou",
-                    "ignore_pct", *[f"gmw41_{y}_ha" for y in GMW41_YEARS]])
-        for r in [*rows.values(), total]:
+        w.writerow(["region", "zone", "split", "blocks", "buffer_blocks", "gmw_2020_ha", "worldcover_ha", "agree_ha",
+                    "iou", "ignore_pct", *[f"gmw41_{y}_ha" for y in GMW41_YEARS]])
+        for r in [*rows, *totals]:
             mangrove = r["agree"] + r["only_gmw"] + r["only_worldcover"]
-            w.writerow([r["zone"], r["split"], r["blocks"], r["buffer_blocks"],
+            w.writerow([r["region"], r["zone"], r["split"], r["blocks"], r["buffer_blocks"],
                         round((r["agree"] + r["only_gmw"]) * PIXEL_HA), round((r["agree"] + r["only_worldcover"]) * PIXEL_HA),
                         round(r["agree"] * PIXEL_HA), f"{r['agree'] / max(mangrove, 1):.3f}",
                         f"{100 * (mangrove - r['agree']) / max(mangrove, 1):.1f}",
@@ -218,15 +222,16 @@ def main():
     with open(paths.TABLES / "labels_summary.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["metric", "value"])
-        w.writerow(["cuba_gmw_2020_ha", round(ha.sum())])
-        w.writerow(["candidate_blocks", len(blocks)])
+        selected_ha = sum(block_ha[b.id] for b in selected)
+        w.writerow(["regions_gmw_2020_ha", round(ha.sum())])
+        w.writerow(["mangrove_blocks", int((ha > 0).sum())])
         w.writerow(["selected_blocks", len(selected)])
         w.writerow(["selected_km2", round(len(selected) * 104.8576)])
-        w.writerow(["selected_gmw_2020_ha", round(ha[order[:n]].sum())])
-        w.writerow(["selected_share", f"{ha[order[:n]].sum() / ha.sum():.3f}"])
+        w.writerow(["selected_gmw_2020_ha", round(selected_ha)])
+        w.writerow(["selected_share", f"{selected_ha / ha.sum():.3f}"])
         for s in ("train", "val", "test", "buffer"):
             w.writerow([f"{s}_blocks", splits.count(s)])
-    print(f"Done: {len(selected)} blocks, {ha[order[:n]].sum() / ha.sum():.1%} of {ha.sum():,.0f} ha")
+    print(f"Done: {len(selected)} blocks, {selected_ha / ha.sum():.1%} of {ha.sum():,.0f} ha in {len(REGIONS)} regions")
 
 
 if __name__ == "__main__":
