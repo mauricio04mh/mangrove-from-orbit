@@ -17,8 +17,13 @@ scripts/calibrar_compuestos.py found this to be rare and not tied to any particu
 
 One block-year takes ~7 min one at a time (measured: 17QME_r04_c03, 2018, 57 S1 scenes + 27 S2
 scenes x 7 bands, 438 s). Building several blocks at once (tried: 5 processes x 4 threads) made it
-much *slower* instead of faster (one block took 97-185 min under that load) — the free STAC services
-throttle concurrent load harder than they reward it, so only one block runs at a time.
+much *slower* instead of faster (one block took 97-185 min under that load) -- at the time read as
+the free STAC services throttling concurrent load harder than they reward it. That test ran over a
+home connection later found to be funneled through a VPN that piled up stalled connections under
+load (see own_composites_status.py history / the dataset card); it may say more about that link than
+about the services themselves. --parallel N (default 1, the behavior above) lets a run try more than
+one block at a time -- worth a quick retest on a host with real bandwidth before trusting either
+finding.
 
 Several network calls here (STAC searches, planetary_computer's SAS token fetch, GDAL's own HTTP
 reads) can in principle hang forever on a connection a laptop sleep/wake broke, no matter how many
@@ -32,10 +37,12 @@ always waiting out the full HARD_TIMEOUT.
 Run from the repository root:
     python scripts/own_composites.py 2018 2025              core70 blocks
     python scripts/own_composites.py 2018 --blocks ID,ID     only these blocks, for a quick test
+    python scripts/own_composites.py 2018 2025 --parallel 4  up to 4 blocks built at once
 Existing files are not rebuilt, so an interrupted run goes on where it stopped.
 """
 import subprocess
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
@@ -201,13 +208,38 @@ def run_with_hard_timeout(cmd, timeout):
     return proc.returncode
 
 
+def build_one(block, year, total, done, lock, t0):
+    """Build one block-year in its own subprocess and print its outcome. done is a 1-item list
+    used as a shared, lock-protected counter across threads when --parallel > 1."""
+    start = time.time()
+    retcode = run_with_hard_timeout(
+        [sys.executable, __file__, "--one", block.id, str(year)], HARD_TIMEOUT)
+    if retcode is None:
+        print(f"  [{year}] {block.id}: FALLÓ, pasó de {HARD_TIMEOUT}s (se reintenta en la "
+              "próxima corrida)", flush=True)
+        return
+    if retcode != 0:
+        print(f"  [{year}] {block.id}: FALLÓ (código {retcode}), se reintenta en la "
+              "próxima corrida", flush=True)
+        return
+    with lock:
+        done[0] += 1
+        print(f"  ({done[0]}/{total}, {(time.time() - t0) / 60:.0f} min transcurridos, "
+              f"{time.time() - start:.0f} s este bloque)", flush=True)
+
+
 def main():
     args = sys.argv[1:]
-    years = [int(a) for a in args if a.lstrip("-").isdigit()]
+    # values that belong to a flag (e.g. the 4 in --parallel 4) aren't years, even if they're
+    # digit-only too: track their positions so the year scan below skips them.
+    flag_values = {i + 1 for i, a in enumerate(args) if a in ("--blocks", "--parallel", "--one")}
+    flag_values |= {i + 2 for i, a in enumerate(args) if a == "--one"}  # --one ID YEAR: both are flag values
+    years = [int(a) for i, a in enumerate(args) if i not in flag_values and a.lstrip("-").isdigit()]
     blocks = [r["block"] for r in input_blocks()]
     if "--blocks" in args:
         wanted = set(args[args.index("--blocks") + 1].split(","))
         blocks = [b for b in blocks if b.id in wanted]
+    parallel = int(args[args.index("--parallel") + 1]) if "--parallel" in args else 1
 
     if "--one" in args:
         i = args.index("--one")
@@ -217,25 +249,17 @@ def main():
     todo = [(block, year) for year in years for block in blocks
             if not paths.composite_path(f"own_{year}", block.id).exists()]
     total = len(blocks) * len(years)
-    print(f"Own composites of {len(blocks)} blocks x {years} ({total - len(todo)}/{total} already done)", flush=True)
-    done, t0 = total - len(todo), time.time()
-    for block, year in todo:
-        if paths.composite_path(f"own_{year}", block.id).exists():
-            continue  # built by another run (e.g. a watchdog restart) meanwhile
-        start = time.time()
-        retcode = run_with_hard_timeout(
-            [sys.executable, __file__, "--one", block.id, str(year)], HARD_TIMEOUT)
-        if retcode is None:
-            print(f"  [{year}] {block.id}: FALLÓ, pasó de {HARD_TIMEOUT}s (se reintenta en la "
-                  "próxima corrida)", flush=True)
-            continue
-        if retcode != 0:
-            print(f"  [{year}] {block.id}: FALLÓ (código {retcode}), se reintenta en la "
-                  "próxima corrida", flush=True)
-            continue
-        done += 1
-        print(f"  ({done}/{total}, {(time.time() - t0) / 60:.0f} min transcurridos, "
-              f"{time.time() - start:.0f} s este bloque)", flush=True)
+    print(f"Own composites of {len(blocks)} blocks x {years} ({total - len(todo)}/{total} already done, "
+          f"--parallel {parallel})", flush=True)
+    done, t0, lock = [total - len(todo)], time.time(), threading.Lock()
+    with ThreadPoolExecutor(parallel) as pool:
+        futures = []
+        for block, year in todo:
+            if paths.composite_path(f"own_{year}", block.id).exists():
+                continue  # built by another run (e.g. a watchdog restart) meanwhile
+            futures.append(pool.submit(build_one, block, year, total, done, lock, t0))
+        for fut in as_completed(futures):
+            fut.result()  # surface any bug in build_one itself, instead of swallowing it
     print("Done")
 
 
