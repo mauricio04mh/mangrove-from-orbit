@@ -195,10 +195,9 @@ El resultado está en `reports/tables/dataset_qa.csv`. Con los datos actuales pa
 
 ## Limitaciones conocidas
 
-- **Solo 2020.** ESA publicó compuestos de 2020 y 2021, pero no de otros años. Para aplicar un modelo a 2018 o 2025
-  (etapa de evolución) hacen falta compuestos propios: Sentinel-2 de Earth Search y Sentinel-1 de otra fuente, con
-  otra máscara de nubes y otro periodo. Eso es un cambio de dominio. Antes de comparar años conviene validar el
-  modelo también con compuestos propios de 2020.
+- **Solo 2020 (en parte resuelto).** ESA publicó compuestos de 2020 y 2021, pero no de otros años. Para 2018 y 2025
+  (etapa de evolución) se construyen compuestos propios con otra fuente, ya validada contra la de ESA en 2020: ver
+  [Entradas de 2018 y 2025](#entradas-de-2018-y-2025-etapa-de-evolución).
 - **Entradas y etiquetas no son independientes.** WorldCover 2020 se clasificó con estos mismos compuestos, y GMW v4
   y HGMF también se hicieron con imágenes de Sentinel-2 de 2020. Un modelo puede aprender a reproducir esos mapas,
   errores incluidos, y medirlo contra ellos sobrestima su acierto.
@@ -215,6 +214,49 @@ El resultado está en `reports/tables/dataset_qa.csv`. Con los datos actuales pa
   a 2. Un modelo entrenado así ve poca costa sin manglar, y la prueba fuera de `core70` dirá cuánto le afecta. En esos
   bloques está además el 35 % del cambio bruto de manglar entre 2018 y 2025 según GMW v4.1 (capas `gmw_2018` y
   `gmw_2025`). `--all` genera las entradas de los 705.
+
+## Entradas de 2018 y 2025 (etapa de evolución)
+
+ESA solo publicó compuestos anuales para 2020 y 2021. Para aplicar el modelo a otros años hace falta construir
+compuestos propios con la misma receta (mediana anual, las mismas bandas), a partir de una fuente que cubra 2018,
+2020 y 2025 por igual, y validarla contra el compuesto oficial en el único año en que se puede comparar: 2020.
+
+**Fuentes elegidas:**
+
+- **Sentinel-2**: Earth Search (`sentinel-2-c1-l2a`, Element 84/AWS), que reprocesó todo el archivo con un único
+  algoritmo (Colección 1), evitando el salto de calibración que ESA introdujo en enero de 2022.
+- **Sentinel-1**: `sentinel-1-rtc` de Microsoft Planetary Computer (procesado por Catalyst; gamma0 con corrección
+  de terreno, calibrado según la misma norma que usa ESA, ESA-EOPG-CSCOP-TN-0002). Descartada: Digital Earth Africa
+  Sentinel-1 RTC, que solo cubre África.
+
+**Validación** (bloque `17QME_r04_c03`, sur de Zapata, `scripts/calibrar_compuestos.py`): la mediana anual de VV y
+VH de `sentinel-1-rtc` en 2020, comparada píxel a píxel contra el VV/VH del compuesto oficial de ESA:
+
+| Banda | r | Sesgo | RMSE | Ajuste (propio ≈ a·ESA + b) |
+|---|---|---|---|---|
+| VV | 0,994 | +0,31 dB | 0,89 dB | a = 0,91, b = −0,84 |
+| VH | 0,992 | +2,13 dB | 3,35 dB | a = 0,68, b = −4,15 |
+
+VV coincide casi 1:1 con ESA. VH tiene buena correlación pero sale comprimido: distintos procesadores calibran la
+polarización cruzada de forma algo distinta (menos señal que en copolar). Antes de usar VH de 2018 o 2025 hay que
+corregirlo con la recta de arriba, para dejarlo en la escala con la que se entrenó el modelo. Para 2018 y 2025, la
+mediana anual de ambas bandas sale en un rango muy parecido al de 2020 (VV p50 entre −8,7 y −9,1 dB; VH p50 entre
+−13,9 y −14,3 dB): no hay señal de que la fuente cambie de comportamiento entre años.
+
+Sentinel-2 (una escena de la temporada seca 2019-2020) también coincide bien con el compuesto de ESA, con
+pendiente e intercepto propios de cada banda (ver el script); falta repetir esa comparación con una escena de
+2018 y de 2025.
+
+**Construcción de los compuestos (en curso).** `scripts/own_composites.py` aplica la receta ya validada arriba a
+los 233 bloques, para 2018 y 2025 (466 archivos en total). Se intentó correrlo en la laptop del equipo: tras 4 días
+corriendo, con reinicios automáticos ante caídas de red, solo llegó a ~10 % (49/466) — el cuello de botella no fue
+cómputo sino la red residencial (incluida una VPN que dejaba conexiones a Planetary Computer/Earth Search a medias
+en vez de fallarlas rápido). El plan es correr el mismo script, sin cambios, en un VPS con salida a internet estable
+y cercana a esas dos fuentes (AWS/Azure), y traer de vuelta solo los compuestos terminados (~17 MB cada uno, ~7,7 GB
+en total) en vez de las escenas crudas.
+
+**Pendiente:** construir los compuestos completos (no solo la ventana de prueba) de 2018 y 2025 con esta receta,
+aplicando la corrección de VH, y correr `dataset_qa.py` sobre ellos.
 
 ## Cómo reproducirlo
 
