@@ -3,6 +3,10 @@ __pycache__/
 .ipynb_checkpoints/
 data/raw/
 data/interim/
-# Stage outputs: heavy, shared by disk
-data/processed/
+# Stage outputs: heavy, shared by disk. data/processed/* (not a trailing-slash dir match) so the
+# exception below can still reach inside it.
+data/processed/*
+# Exception: tiny (92 KB) and needed to run scripts/own_composites.py anywhere without a manual
+# copy step (e.g. on someone else's VPS, with no access exchanged -- see scripts/vps_run.sh).
+!data/processed/blocks.csv
 *.egg-info/

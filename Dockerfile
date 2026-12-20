@@ -6,8 +6,9 @@
 #     -v $(pwd)/data/processed:/app/data/processed -v $(pwd)/data/interim:/app/data/interim \
 #     own-composites 2018 2025 --parallel 4
 #
-# data/processed/blocks.csv (gitignored, ~92 KB) must already exist under the mounted
-# data/processed/ before the container starts -- it's the only input this doesn't fetch itself.
+# data/processed/blocks.csv (~92 KB, the one file kept out of the data/processed/ gitignore rule)
+# must exist under the mounted data/processed/ before the container starts -- it's the only input
+# this doesn't fetch itself, and a plain git clone already includes it.
 #
 # --restart unless-stopped means Docker relaunches the container on its own if it dies or the VPS
 # reboots; own_composites.py skips files it already built, so that's safe. On a VPS that stays up,

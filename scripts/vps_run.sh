@@ -1,0 +1,55 @@
+#!/bin/bash
+# For a VPS that belongs to someone else (a friend, say): THEY run this, entirely on their own
+# machine. You never need their SSH access, and they never need yours or any file from you --
+# everything this needs (code and data/processed/blocks.csv) comes from the public repo. Compare
+# scripts/vps_deploy.sh, which drives all of this remotely over SSH, for a VPS that IS yours.
+#
+# What they do, start to finish:
+#   1. Run this script once, on the VPS:
+#        curl -fsSL https://raw.githubusercontent.com/mauricio04mh/mangrove-from-orbit/Feature/%236/own-composites-2018-2025/scripts/vps_run.sh | bash
+#   2. Whenever they want, check progress with the command this script prints at the end.
+#   3. Once it says 466/466 (100%), zip the results (command also printed below) and send the zip
+#      back however's easiest for them (Drive, WeTransfer, email) -- that's the only manual step
+#      left, since there's no SSH link to rsync it back through automatically.
+#
+# Needs: Docker (installed below if missing) and a normal Ubuntu/Debian VPS with a few GB free.
+set -euo pipefail
+
+REPO=https://github.com/mauricio04mh/mangrove-from-orbit
+BRANCH="Feature/#6/own-composites-2018-2025"
+DIR=mangrove-from-orbit
+
+if ! command -v docker >/dev/null; then
+  echo "==> Instalando Docker..."
+  curl -fsSL https://get.docker.com | sudo sh
+fi
+
+if [ ! -d "$DIR/.git" ]; then
+  echo "==> Clonando el repositorio (público, no hace falta cuenta ni clave)..."
+  command -v git >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq git; }
+  git clone --branch "$BRANCH" "$REPO" "$DIR"
+fi
+cd "$DIR"
+
+echo "==> Construyendo la imagen (unos 2 minutos)..."
+sudo docker build -t own-composites .
+mkdir -p data/processed/composites data/interim
+
+echo "==> Arrancando el contenedor (sigue corriendo aunque cierres esta sesión, y se reinicia"
+echo "    solo si falla o si reinicias la VPS)..."
+sudo docker run -d --name own-composites --restart unless-stopped \
+  -v "$(pwd)/data/processed:/app/data/processed" -v "$(pwd)/data/interim:/app/data/interim" \
+  own-composites 2018 2025 --parallel 4
+
+cat <<EOF
+
+Arrancado. Son 466 archivos (233 bloques x 2018/2025) y puede tardar entre horas y un par de días.
+
+Para ver el avance, en cualquier momento:
+  cd $(pwd) && sudo docker run --rm --entrypoint python \\
+    -v \$(pwd)/data/processed:/app/data/processed own-composites scripts/own_composites_status.py
+
+Cuando diga 466/466 (100.0%), comprime los resultados y mándalos de vuelta (Drive, WeTransfer,
+lo que sea más fácil):
+  cd $(pwd)/data/processed/composites && zip -r own_composites.zip own_2018 own_2025
+EOF

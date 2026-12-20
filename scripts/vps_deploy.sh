@@ -4,9 +4,12 @@
 # docs/dataset-card.md for what it builds and why it moved off the laptop (the home network, and a
 # VPN on it, kept stalling it: ~10% after 4 days).
 #
+# For a VPS someone else owns and you'd rather not get SSH access to (or give them yours), see
+# scripts/vps_run.sh instead: they run it themselves, with nothing exchanged between you.
+#
 # Usage, from the repo root on your laptop:
 #   scripts/vps_deploy.sh setup  usuario@host   primera vez: instala Docker si falta, construye la
-#                                                imagen, copia blocks.csv, arranca el contenedor
+#                                                imagen, arranca el contenedor
 #   scripts/vps_deploy.sh status usuario@host   ve el avance
 #   scripts/vps_deploy.sh fetch  usuario@host   trae los compuestos ya terminados a esta laptop
 #   scripts/vps_deploy.sh stop   usuario@host   detiene y borra el contenedor
@@ -47,9 +50,6 @@ cd "$REMOTE_DIR"
 sudo docker build -t "$IMAGE" .
 mkdir -p data/processed/composites data/interim
 REMOTE
-
-    echo "==> Copiando blocks.csv..."
-    scp data/processed/blocks.csv "$HOST:$REMOTE_DIR/data/processed/blocks.csv"
 
     echo "==> Arrancando el contenedor (queda corriendo aunque cierres la sesión, y se reinicia solo si falla)..."
     ssh "$HOST" "cd $REMOTE_DIR && sudo docker run -d --name $IMAGE --restart unless-stopped \
