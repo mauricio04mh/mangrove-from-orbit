@@ -2,10 +2,13 @@ numpy
 rasterio
 pyproj
 pystac-client
+planetary-computer
 fiona
 shapely
 scipy
 scikit-learn
+torch
+segmentation-models-pytorch
 matplotlib
 nbformat
 nbclient
