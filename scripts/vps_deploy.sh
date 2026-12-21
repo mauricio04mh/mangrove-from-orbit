@@ -55,9 +55,9 @@ mkdir -p data/processed/composites data/interim
 REMOTE
 
     echo "==> Arrancando el contenedor (queda corriendo aunque cierres la sesión, se reinicia solo"
-    echo "    si falla, y está limitado a 2 GB de RAM para no poder tocar nada más en esta máquina)..."
+    echo "    si falla, y está limitado a 4 GB de RAM para no poder tocar nada más en esta máquina)..."
     ssh "$HOST" "cd $REMOTE_DIR && sudo docker run -d --name $IMAGE --restart unless-stopped \
-      --memory=2g --memory-swap=2g \
+      --memory=4g --memory-swap=4g \
       -v \$(pwd)/data/processed:/app/data/processed -v \$(pwd)/data/interim:/app/data/interim \
       $IMAGE 2018 2025"
     echo "Listo. '$0 status $HOST' para ver el avance."

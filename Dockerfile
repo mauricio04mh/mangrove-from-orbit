@@ -4,12 +4,15 @@
 # --memory caps what this container can use (a Docker/cgroup limit, separate from and in addition
 # to the Linux OOM killer) so a bad block, or too high a --parallel, can only ever take down this
 # container -- never the host's other services, the way an unbounded container did once on a
-# shared VPS. Budget ~2 GB per --parallel slot (one block-year building at once can hold several GB
-# of scenes in memory before it medians them down) and raise --memory to match if you raise
-# --parallel; the default below (--parallel 1, 2 GB) is the safe, already-tested baseline.
+# shared VPS. Budget ~4 GB per --parallel slot: measured peak footprint for one block-year is
+# ~2.8 GB (dozens of a year's scenes held in memory at once, as float32, before they're medianed
+# down -- float64 measured ~3.9 GB on the same block), and that was only one block; others with
+# more scenes likely need more. Raise --memory to match if you raise --parallel, and watch
+# own_composites_status.py for blocks stuck FALLÓ-ing on retry, which usually means this is still
+# too low for a block you're hitting.
 #
 #   docker build -t own-composites .
-#   docker run -d --name own-composites --restart unless-stopped --memory=2g --memory-swap=2g \
+#   docker run -d --name own-composites --restart unless-stopped --memory=4g --memory-swap=4g \
 #     -v $(pwd)/data/processed:/app/data/processed -v $(pwd)/data/interim:/app/data/interim \
 #     own-composites 2018 2025
 #

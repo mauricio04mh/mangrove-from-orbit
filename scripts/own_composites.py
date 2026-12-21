@@ -117,7 +117,9 @@ def s1_bands(block, year):
         for fut in as_completed(futures):
             arr = fut.result()
             if arr is not None:
-                arr = arr.astype("float64")
+                # float32: plenty of precision for a dB value rounded to SCALES later, and half the
+                # memory of float64 -- this function can hold dozens of these stacked at once.
+                arr = arr.astype("float32")
                 arr[arr <= 0] = np.nan
                 stacks[futures[fut]].append(arr)
     out = {}
@@ -149,11 +151,14 @@ def s2_bands(block, year):
         for band in S2_BANDS:
             info = it.assets[band].extra_fields["raster:bands"][0]
             dn = read[i, band]
-            r = dn.astype("float64") * info["scale"] + info["offset"]
+            # float32, same reasoning as s1_bands: this dict ends up holding every scene of every
+            # band for the whole year before the medians below collapse it.
+            r = dn.astype("float32") * np.float32(info["scale"]) + np.float32(info["offset"])
             r[(dn == 0) | ~ok] = np.nan
             refl[band] = r
             stacks[band].append(r)
         ndvis.append((refl["nir"] - refl["red"]) / (refl["nir"] + refl["red"]))
+    del read  # the raw per-scene reads: no longer needed, and nanmedian below needs its own room
 
     out = {band: np.nanmedian(np.stack(v), axis=0) if v else np.full((BLOCK, BLOCK), np.nan)
            for band, v in stacks.items()}
