@@ -1,10 +1,17 @@
 # Runs scripts/own_composites.py (see its docstring, and docs/dataset-card.md) anywhere Docker is
-# installed, without matching the host's Python/OS version by hand. Build and run from the repo root:
+# installed, without matching the host's Python/OS version by hand. Build and run from the repo root.
+#
+# --memory caps what this container can use (a Docker/cgroup limit, separate from and in addition
+# to the Linux OOM killer) so a bad block, or too high a --parallel, can only ever take down this
+# container -- never the host's other services, the way an unbounded container did once on a
+# shared VPS. Budget ~2 GB per --parallel slot (one block-year building at once can hold several GB
+# of scenes in memory before it medians them down) and raise --memory to match if you raise
+# --parallel; the default below (--parallel 1, 2 GB) is the safe, already-tested baseline.
 #
 #   docker build -t own-composites .
-#   docker run -d --name own-composites --restart unless-stopped \
+#   docker run -d --name own-composites --restart unless-stopped --memory=2g --memory-swap=2g \
 #     -v $(pwd)/data/processed:/app/data/processed -v $(pwd)/data/interim:/app/data/interim \
-#     own-composites 2018 2025 --parallel 4
+#     own-composites 2018 2025
 #
 # data/processed/blocks.csv (~92 KB, the one file kept out of the data/processed/ gitignore rule)
 # must exist under the mounted data/processed/ before the container starts -- it's the only input
@@ -29,4 +36,4 @@ RUN pip install --no-cache-dir -r requirements-own-composites.txt -e .
 COPY scripts/own_composites.py scripts/esa_composites.py scripts/own_composites_status.py scripts/
 
 ENTRYPOINT ["python", "scripts/own_composites.py"]
-CMD ["2018", "2025", "--parallel", "4"]
+CMD ["2018", "2025"]
