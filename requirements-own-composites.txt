@@ -1,0 +1,10 @@
+# Minimal deps to run scripts/own_composites.py (see its docstring). A subset of requirements.txt:
+# skips torch, segmentation-models-pytorch, fiona, shapely, scikit-learn, matplotlib and the
+# notebook stack, none of which this script touches, so a VPS dedicated to this job installs in
+# under a minute instead of pulling in a multi-GB torch wheel it will never use.
+numpy
+rasterio
+pyproj
+pystac-client
+planetary-computer
+requests

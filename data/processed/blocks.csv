@@ -1,0 +1,706 @@
+block_id,tile,row,col,epsg,left,top,lon,lat,zone,split,core70,province,gmw_2020_ha,any_map_ha,label_ha
+16QGK_r08_c01,16QGK,8,1,32616,710200,2418100,-84.9171,21.8075,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,729.3,993,708
+16QGK_r07_c01,16QGK,7,1,32616,710200,2428340,-84.9158,21.9000,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1895.5,2110,1779
+16QGK_r08_c02,16QGK,8,2,32616,720440,2418100,-84.8181,21.8063,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,2.3,3,1
+16QGK_r07_c02,16QGK,7,2,32616,720440,2428340,-84.8167,21.8987,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,2549.1,2805,2489
+16QGK_r07_c03,16QGK,7,3,32616,730680,2428340,-84.7177,21.8974,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,937.2,1087,936
+16QGK_r06_c03,16QGK,6,3,32616,730680,2438580,-84.7162,21.9898,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,488.8,620,483
+16QGK_r07_c04,16QGK,7,4,32616,740920,2428340,-84.6186,21.8960,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,81.2,214,79
+16QGK_r06_c04,16QGK,6,4,32616,740920,2438580,-84.6171,21.9884,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1242.5,1533,1228
+16QGK_r08_c05,16QGK,8,5,32616,751160,2418100,-84.5212,21.8021,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,13.7,34,8
+16QGK_r07_c05,16QGK,7,5,32616,751160,2428340,-84.5196,21.8945,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,68.7,122,62
+16QGK_r06_c05,16QGK,6,5,32616,751160,2438580,-84.5180,21.9869,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,3117.1,3334,3089
+16QGK_r05_c05,16QGK,5,5,32616,751160,2448820,-84.5163,22.0794,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,338.2,386,338
+16QGK_r07_c06,16QGK,7,6,32616,761400,2428340,-84.4205,21.8930,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,63.4,102,58
+16QGK_r06_c06,16QGK,6,6,32616,761400,2438580,-84.4189,21.9854,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,2517.1,2897,2367
+16QGK_r05_c06,16QGK,5,6,32616,761400,2448820,-84.4172,22.0778,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,176.8,196,177
+16QGK_r04_c06,16QGK,4,6,32616,761400,2459060,-84.4155,22.1702,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1878.5,2135,1873
+16QGK_r03_c06,16QGK,3,6,32616,761400,2469300,-84.4138,22.2627,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1459.6,1667,1455
+16QGK_r02_c06,16QGK,2,6,32616,761400,2479540,-84.4121,22.3551,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,944.8,1060,944
+16QGK_r01_c06,16QGK,1,6,32616,761400,2489780,-84.4104,22.4475,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,437.5,508,437
+16QGK_r06_c07,16QGK,6,7,32616,771640,2438580,-84.3198,21.9838,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,2142.1,2458,1968
+16QGK_r05_c07,16QGK,5,7,32616,771640,2448820,-84.3180,22.0762,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,765.6,1054,734
+16QGK_r04_c07,16QGK,4,7,32616,771640,2459060,-84.3163,22.1686,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,587.5,679,586
+16QGK_r02_c07,16QGK,2,7,32616,771640,2479540,-84.3128,22.3535,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,276.0,351,276
+16QGK_r01_c07,16QGK,1,7,32616,771640,2489780,-84.3110,22.4459,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1177.6,1456,1172
+16QGK_r00_c07,16QGK,0,7,32616,771640,2500020,-84.3092,22.5383,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,195.6,216,195
+16QGK_r06_c08,16QGK,6,8,32616,781880,2438580,-84.2207,21.9822,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,471.1,620,435
+16QGK_r05_c08,16QGK,5,8,32616,781880,2448820,-84.2189,22.0746,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,661.4,783,653
+16QGK_r01_c08,16QGK,1,8,32616,781880,2489780,-84.2116,22.4442,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,18.1,31,18
+16QGK_r00_c08,16QGK,0,8,32616,781880,2500020,-84.2097,22.5366,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1460.2,1747,1457
+16QGL_r09_c08,16QGL,9,8,32616,781880,2507880,-84.2083,22.6075,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,5.0,8,5
+16QGK_r00_c09,16QGK,0,9,32616,792120,2500020,-84.1103,22.5348,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,265.7,293,265
+16QGL_r09_c09,16QGL,9,9,32616,792120,2507880,-84.1088,22.6057,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1015.8,1132,1014
+16QGL_r08_c09,16QGL,8,9,32616,792120,2518120,-84.1068,22.6981,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,0.0,0,0
+16QHK_r07_c00,16QHK,7,0,32616,799980,2428340,-84.0475,21.8867,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,203.7,227,204
+16QHK_r06_c00,16QHK,6,0,32616,799980,2438580,-84.0456,21.9791,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,520.3,643,518
+16QHK_r05_c00,16QHK,5,0,32616,799980,2448820,-84.0437,22.0715,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,519.2,641,491
+16QHK_r04_c00,16QHK,4,0,32616,799980,2459060,-84.0417,22.1639,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,317.8,619,316
+16QHL_r09_c00,16QHL,9,0,32616,799980,2507880,-84.0324,22.6043,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,776.4,855,776
+16QHL_r08_c00,16QHL,8,0,32616,799980,2518120,-84.0304,22.6967,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1501.9,1699,1499
+16QHK_r06_c01,16QHK,6,1,32616,810220,2438580,-83.9465,21.9773,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,597.6,652,596
+16QHK_r05_c01,16QHK,5,1,32616,810220,2448820,-83.9445,22.0697,Sur de Pinar del Río,buffer,1,Pinar del Río,979.9,1146,976
+16QHK_r04_c01,16QHK,4,1,32616,810220,2459060,-83.9426,22.1621,Sur de Pinar del Río,buffer,0,Pinar del Río,339.6,522,338
+16QHL_r08_c01,16QHL,8,1,32616,810220,2518120,-83.9309,22.6948,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1115.9,1262,1115
+16QHL_r07_c01,16QHL,7,1,32616,810220,2528360,-83.9288,22.7872,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,0.0,0,0
+17QKF_r07_c00,17QKF,7,0,32617,199980,2528360,-83.8723,22.7909,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,119.0,158,119
+17QKF_r08_c00,17QKF,8,0,32617,199980,2518120,-83.8704,22.6985,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1607.8,1794,1607
+17QKE_r04_c00,17QKE,4,0,32617,199980,2459060,-83.8595,22.1656,Sur de Pinar del Río,test,1,Pinar del Río,1059.3,1310,1045
+17QKF_r07_c01,17QKF,7,1,32617,210220,2528360,-83.7727,22.7927,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1041.5,1318,1040
+17QKF_r08_c01,17QKF,8,1,32617,210220,2518120,-83.7708,22.7003,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,86.0,103,86
+17QKE_r04_c01,17QKE,4,1,32617,210220,2459060,-83.7603,22.1674,Sur de Pinar del Río,test,1,Pinar del Río,1761.1,2196,1732
+17QKF_r07_c02,17QKF,7,2,32617,220460,2528360,-83.6730,22.7944,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,1428.5,1810,1428
+17QKE_r03_c02,17QKE,3,2,32617,220460,2469300,-83.6628,22.2614,Sur de Pinar del Río,test,0,Pinar del Río,0.7,1,0
+17QKE_r04_c02,17QKE,4,2,32617,220460,2459060,-83.6610,22.1690,Sur de Pinar del Río,test,1,Pinar del Río,1327.2,1802,1301
+17QKE_r06_c02,17QKE,6,2,32617,220460,2438580,-83.6576,21.9842,Guanahacabibes y oeste de Pinar del Río,train,0,Pinar del Río,194.5,284,190
+17QKF_r06_c03,17QKF,6,3,32617,230700,2538600,-83.5751,22.8884,Norte de Pinar del Río y Artemisa,train,0,Pinar del Río,461.3,532,461
+17QKF_r07_c03,17QKF,7,3,32617,230700,2528360,-83.5734,22.7960,Guanahacabibes y oeste de Pinar del Río,train,1,Pinar del Río,832.6,1004,833
+17QKE_r03_c03,17QKE,3,3,32617,230700,2469300,-83.5635,22.2630,Sur de Pinar del Río,test,1,Pinar del Río,1052.7,1258,1033
+17QKE_r04_c03,17QKE,4,3,32617,230700,2459060,-83.5618,22.1706,Sur de Pinar del Río,test,1,Pinar del Río,930.3,1101,930
+17QKE_r06_c03,17QKE,6,3,32617,230700,2438580,-83.5585,21.9858,Sur de Pinar del Río,buffer,0,Pinar del Río,378.9,563,379
+17QKF_r06_c04,17QKF,6,4,32617,240940,2538600,-83.4754,22.8900,Norte de Pinar del Río y Artemisa,train,1,Pinar del Río,1255.4,1462,1254
+17QKE_r03_c04,17QKE,3,4,32617,240940,2469300,-83.4642,22.2646,Sur de Pinar del Río,test,0,Pinar del Río,18.4,20,0
+17QKE_r04_c04,17QKE,4,4,32617,240940,2459060,-83.4626,22.1721,Sur de Pinar del Río,test,1,Pinar del Río,2236.7,2716,2215
+17QKE_r06_c04,17QKE,6,4,32617,240940,2438580,-83.4594,21.9873,Sur de Pinar del Río,test,0,Pinar del Río,296.8,350,296
+17QKE_r07_c04,17QKE,7,4,32617,240940,2428340,-83.4578,21.8948,Sur de Pinar del Río,test,0,Pinar del Río,57.8,77,58
+17QKF_r06_c05,17QKF,6,5,32617,251180,2538600,-83.3756,22.8915,Norte de Pinar del Río y Artemisa,train,1,Artemisa,1065.7,1377,1063
+17QKE_r03_c05,17QKE,3,5,32617,251180,2469300,-83.3649,22.2660,Sur de Pinar del Río,test,1,Pinar del Río,1859.9,2376,1842
+17QKE_r04_c05,17QKE,4,5,32617,251180,2459060,-83.3634,22.1736,Sur de Pinar del Río,test,0,Pinar del Río,685.1,926,685
+17QKE_r06_c05,17QKE,6,5,32617,251180,2438580,-83.3603,21.9887,Sur de Pinar del Río,test,0,Pinar del Río,370.6,479,370
+17QKF_r05_c06,17QKF,5,6,32617,261420,2548840,-83.2774,22.9854,Norte de Pinar del Río y Artemisa,train,1,Artemisa,1070.7,1311,1065
+17QKF_r06_c06,17QKF,6,6,32617,261420,2538600,-83.2759,22.8930,Norte de Pinar del Río y Artemisa,train,0,Artemisa,56.0,78,56
+17QKE_r02_c06,17QKE,2,6,32617,261420,2479540,-83.2671,22.3599,Sur de Pinar del Río,buffer,1,Pinar del Río,1579.0,2022,1553
+17QKE_r03_c06,17QKE,3,6,32617,261420,2469300,-83.2656,22.2674,Sur de Pinar del Río,test,0,Pinar del Río,664.0,771,662
+17QKE_r07_c06,17QKE,7,6,32617,261420,2428340,-83.2597,21.8977,Sur de Pinar del Río,test,0,Isla de la Juventud,16.6,24,17
+17QKE_r08_c06,17QKE,8,6,32617,261420,2418100,-83.2583,21.8052,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,79.4,98,79
+17QKF_r05_c07,17QKF,5,7,32617,271660,2548840,-83.1776,22.9868,Norte de Pinar del Río y Artemisa,train,1,Artemisa,1141.7,1447,1108
+17QKF_r06_c07,17QKF,6,7,32617,271660,2538600,-83.1761,22.8944,Norte de Pinar del Río y Artemisa,train,0,Artemisa,293.3,388,290
+17QKE_r01_c07,17QKE,1,7,32617,271660,2489780,-83.1691,22.4537,Sur de Artemisa y Mayabeque,train,0,Pinar del Río,200.0,461,200
+17QKE_r02_c07,17QKE,2,7,32617,271660,2479540,-83.1677,22.3612,Sur de Pinar del Río,buffer,1,Pinar del Río,1250.5,2118,1223
+17QKE_r08_c07,17QKE,8,7,32617,271660,2418100,-83.1593,21.8066,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,445.6,509,445
+17QKD_r00_c07,17QKD,0,7,32617,271660,2400000,-83.1568,21.6432,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,242.5,356,242
+17QKD_r01_c07,17QKD,1,7,32617,271660,2389760,-83.1554,21.5507,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,670.2,1023,662
+17QKF_r05_c08,17QKF,5,8,32617,281900,2548840,-83.0777,22.9882,Norte de Pinar del Río y Artemisa,train,0,Artemisa,799.3,1016,797
+17QKF_r06_c08,17QKF,6,8,32617,281900,2538600,-83.0763,22.8957,Norte de Pinar del Río y Artemisa,train,0,Artemisa,0.0,1,0
+17QKE_r00_c08,17QKE,0,8,32617,281900,2500020,-83.0711,22.5474,Sur de Artemisa y Mayabeque,train,0,Artemisa,405.1,486,366
+17QKE_r01_c08,17QKE,1,8,32617,281900,2489780,-83.0697,22.4550,Sur de Artemisa y Mayabeque,train,1,Artemisa,1444.1,1673,1418
+17QKE_r07_c08,17QKE,7,8,32617,281900,2428340,-83.0616,21.9003,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,297.2,358,296
+17QKE_r08_c08,17QKE,8,8,32617,281900,2418100,-83.0603,21.8078,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,1000.9,1347,999
+17QKE_r09_c08,17QKE,9,8,32617,281900,2407860,-83.0589,21.7154,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,843.9,1143,843
+17QKD_r00_c08,17QKD,0,8,32617,281900,2400000,-83.0579,21.6444,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,106.1,113,106
+17QKD_r01_c08,17QKD,1,8,32617,281900,2389760,-83.0566,21.5519,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,1188.3,1696,1183
+17QKD_r02_c08,17QKD,2,8,32617,281900,2379520,-83.0553,21.4595,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,218.0,509,208
+17QKF_r05_c09,17QKF,5,9,32617,292140,2548840,-82.9779,22.9895,Norte de Pinar del Río y Artemisa,train,0,Artemisa,429.7,597,397
+17QKF_r09_c09,17QKF,9,9,32617,292140,2507880,-82.9725,22.6197,Sur de Artemisa y Mayabeque,train,0,Artemisa,0.0,0,0
+17QKE_r00_c09,17QKE,0,9,32617,292140,2500020,-82.9715,22.5487,Sur de Artemisa y Mayabeque,train,1,Artemisa,1357.5,1688,1327
+17QKE_r05_c09,17QKE,5,9,32617,292140,2448820,-82.9651,22.0864,Sur de Pinar del Río,test,0,Isla de la Juventud,0.0,0,0
+17QKE_r07_c09,17QKE,7,9,32617,292140,2428340,-82.9625,21.9015,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,996.7,1241,996
+17QKE_r09_c09,17QKE,9,9,32617,292140,2407860,-82.9600,21.7166,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,46.0,230,46
+17QKD_r00_c09,17QKD,0,9,32617,292140,2400000,-82.9590,21.6456,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,786.1,1019,778
+17QKD_r01_c09,17QKD,1,9,32617,292140,2389760,-82.9578,21.5531,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,1475.8,1791,1474
+17QKD_r02_c09,17QKD,2,9,32617,292140,2379520,-82.9565,21.4607,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,10.2,62,10
+17QLF_r05_c00,17QLF,5,0,32617,300000,2548840,-82.9012,22.9904,Norte de Pinar del Río y Artemisa,train,0,Artemisa,799.7,985,785
+17QLF_r09_c00,17QLF,9,0,32617,300000,2507880,-82.8961,22.6206,Sur de Artemisa y Mayabeque,train,0,Artemisa,133.0,152,133
+17QLE_r00_c00,17QLE,0,0,32617,300000,2500020,-82.8951,22.5496,Sur de Artemisa y Mayabeque,train,1,Artemisa,1624.1,1780,1617
+17QLE_r05_c00,17QLE,5,0,32617,300000,2448820,-82.8889,22.0873,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,450.2,753,449
+17QLE_r06_c00,17QLE,6,0,32617,300000,2438580,-82.8877,21.9949,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,23.7,59,24
+17QLE_r07_c00,17QLE,7,0,32617,300000,2428340,-82.8865,21.9024,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,617.4,782,616
+17QLD_r00_c00,17QLD,0,0,32617,300000,2400000,-82.8831,21.6465,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,117.2,160,117
+17QLD_r01_c00,17QLD,1,0,32617,300000,2389760,-82.8819,21.5540,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,1204.4,2142,1112
+17QLD_r02_c00,17QLD,2,0,32617,300000,2379520,-82.8807,21.4615,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,284.9,1074,273
+17QLF_r05_c01,17QLF,5,1,32617,310240,2548840,-82.8014,22.9916,Sur de Artemisa y Mayabeque,train,0,Artemisa,341.3,423,322
+17QLF_r08_c01,17QLF,8,1,32617,310240,2518120,-82.7977,22.7142,Sur de Artemisa y Mayabeque,train,1,Artemisa,841.9,981,840
+17QLF_r09_c01,17QLF,9,1,32617,310240,2507880,-82.7965,22.6217,Sur de Artemisa y Mayabeque,train,1,Artemisa,1560.0,1831,1552
+17QLE_r00_c01,17QLE,0,1,32617,310240,2500020,-82.7956,22.5508,Sur de Artemisa y Mayabeque,train,0,Artemisa,32.5,35,33
+17QLE_r02_c01,17QLE,2,1,32617,310240,2479540,-82.7932,22.3658,Sur de Artemisa y Mayabeque,train,0,Isla de la Juventud,3.0,3,2
+17QLE_r03_c01,17QLE,3,1,32617,310240,2469300,-82.7920,22.2734,Sur de Artemisa y Mayabeque,train,0,Isla de la Juventud,287.5,393,286
+17QLE_r04_c01,17QLE,4,1,32617,310240,2459060,-82.7909,22.1809,Isla de la Juventud y cayos de los Canarreos,buffer,0,Isla de la Juventud,71.4,100,71
+17QLE_r05_c01,17QLE,5,1,32617,310240,2448820,-82.7897,22.0884,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,186.5,350,186
+17QLE_r06_c01,17QLE,6,1,32617,310240,2438580,-82.7885,21.9960,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,53.2,182,53
+17QLE_r07_c01,17QLE,7,1,32617,310240,2428340,-82.7874,21.9035,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,293.8,390,263
+17QLE_r08_c01,17QLE,8,1,32617,310240,2418100,-82.7862,21.8110,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,0.5,6,1
+17QLD_r01_c01,17QLD,1,1,32617,310240,2389760,-82.7831,21.5551,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,0.9,1,0
+17QLD_r02_c01,17QLD,2,1,32617,310240,2379520,-82.7819,21.4626,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,882.9,1572,883
+17QLF_r05_c02,17QLF,5,2,32617,320480,2548840,-82.7015,22.9927,Sur de Artemisa y Mayabeque,train,0,Artemisa,25.5,33,25
+17QLF_r08_c02,17QLF,8,2,32617,320480,2518120,-82.6981,22.7153,Sur de Artemisa y Mayabeque,train,0,Artemisa,463.9,642,459
+17QLF_r09_c02,17QLF,9,2,32617,320480,2507880,-82.6969,22.6228,Sur de Artemisa y Mayabeque,train,0,Artemisa,224.6,268,221
+17QLE_r00_c02,17QLE,0,2,32617,320480,2500020,-82.6960,22.5518,Sur de Artemisa y Mayabeque,train,0,Artemisa,365.2,442,364
+17QLE_r02_c02,17QLE,2,2,32617,320480,2479540,-82.6938,22.3669,Sur de Artemisa y Mayabeque,train,0,Isla de la Juventud,2.3,3,1
+17QLE_r06_c02,17QLE,6,2,32617,320480,2438580,-82.6894,21.9970,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,230.5,433,230
+17QLE_r07_c02,17QLE,7,2,32617,320480,2428340,-82.6883,21.9045,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,173.3,253,165
+17QLE_r08_c02,17QLE,8,2,32617,320480,2418100,-82.6872,21.8121,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,934.6,1248,932
+17QLE_r09_c02,17QLE,9,2,32617,320480,2407860,-82.6861,21.7196,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,0.0,5,0
+17QLD_r00_c02,17QLD,0,2,32617,320480,2400000,-82.6853,21.6486,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,277.3,295,20
+17QLD_r01_c02,17QLD,1,2,32617,320480,2389760,-82.6842,21.5561,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,666.1,957,666
+17QLD_r02_c02,17QLD,2,2,32617,320480,2379520,-82.6831,21.4637,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,681.3,1104,654
+17QLF_r04_c03,17QLF,4,3,32617,330720,2559080,-82.6027,23.0862,Sur de Artemisa y Mayabeque,train,0,Artemisa,18.7,26,17
+17QLF_r05_c03,17QLF,5,3,32617,330720,2548840,-82.6016,22.9937,Sur de Artemisa y Mayabeque,train,0,Artemisa,34.7,38,25
+17QLF_r08_c03,17QLF,8,3,32617,330720,2518120,-82.5984,22.7163,Sur de Artemisa y Mayabeque,train,1,Artemisa,1240.1,1417,1216
+17QLF_r09_c03,17QLF,9,3,32617,330720,2507880,-82.5973,22.6238,Sur de Artemisa y Mayabeque,train,0,Artemisa,29.7,39,30
+17QLE_r00_c03,17QLE,0,3,32617,330720,2500020,-82.5965,22.5529,Sur de Artemisa y Mayabeque,train,0,Artemisa,18.9,24,19
+17QLE_r06_c03,17QLE,6,3,32617,330720,2438580,-82.5902,21.9980,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,71.9,98,72
+17QLE_r07_c03,17QLE,7,3,32617,330720,2428340,-82.5892,21.9055,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,316.9,492,315
+17QLE_r08_c03,17QLE,8,3,32617,330720,2418100,-82.5882,21.8131,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,619.5,739,619
+17QLE_r09_c03,17QLE,9,3,32617,330720,2407860,-82.5871,21.7206,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,3042.5,3356,3040
+17QLD_r00_c03,17QLD,0,3,32617,330720,2400000,-82.5864,21.6496,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,1959.4,2543,1951
+17QLD_r01_c03,17QLD,1,3,32617,330720,2389760,-82.5854,21.5571,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,619.1,1111,616
+17QLF_r04_c04,17QLF,4,4,32617,340960,2559080,-82.5028,23.0872,Sur de Artemisa y Mayabeque,train,0,Artemisa,31.1,44,28
+17QLF_r08_c04,17QLF,8,4,32617,340960,2518120,-82.4987,22.7173,Sur de Artemisa y Mayabeque,train,1,Artemisa,1663.0,1853,1618
+17QLF_r09_c04,17QLF,9,4,32617,340960,2507880,-82.4977,22.6248,Sur de Artemisa y Mayabeque,train,0,Artemisa,521.2,723,521
+17QLE_r00_c04,17QLE,0,4,32617,340960,2500020,-82.4969,22.5538,Sur de Artemisa y Mayabeque,train,0,Artemisa,700.4,986,700
+17QLE_r01_c04,17QLE,1,4,32617,340960,2489780,-82.4959,22.4613,Sur de Artemisa y Mayabeque,train,0,Mayabeque,44.4,71,44
+17QLE_r02_c04,17QLE,2,4,32617,340960,2479540,-82.4949,22.3689,Sur de Artemisa y Mayabeque,train,0,Mayabeque,66.7,105,66
+17QLE_r09_c04,17QLE,9,4,32617,340960,2407860,-82.4882,21.7215,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,1059.3,1174,1058
+17QLD_r00_c04,17QLD,0,4,32617,340960,2400000,-82.4874,21.6505,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,579.7,662,578
+17QLD_r01_c04,17QLD,1,4,32617,340960,2389760,-82.4865,21.5580,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,255.9,306,255
+17QLF_r08_c05,17QLF,8,5,32617,351200,2518120,-82.3990,22.7182,Sur de Artemisa y Mayabeque,train,1,Mayabeque,995.7,1135,923
+17QLE_r01_c05,17QLE,1,5,32617,351200,2489780,-82.3964,22.4622,Sur de Artemisa y Mayabeque,train,0,Mayabeque,171.7,261,169
+17QLE_r09_c05,17QLE,9,5,32617,351200,2407860,-82.3892,21.7223,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,0.6,1,1
+17QLD_r00_c05,17QLD,0,5,32617,351200,2400000,-82.3885,21.6514,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,544.1,638,541
+17QLD_r01_c05,17QLD,1,5,32617,351200,2389760,-82.3876,21.5589,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,660.3,853,658
+17QLF_r03_c06,17QLF,3,6,32617,361440,2569320,-82.3038,23.1814,Sur de Artemisa y Mayabeque,train,0,La Habana,7.5,14,7
+17QLF_r08_c06,17QLF,8,6,32617,361440,2518120,-82.2993,22.7190,Sur de Artemisa y Mayabeque,train,1,Mayabeque,1022.7,1131,982
+17QLE_r01_c06,17QLE,1,6,32617,361440,2489780,-82.2969,22.4631,Sur de Artemisa y Mayabeque,train,0,Mayabeque,167.2,240,161
+17QLE_r02_c06,17QLE,2,6,32617,361440,2479540,-82.2961,22.3706,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,46.9,55,42
+17QLD_r00_c06,17QLD,0,6,32617,361440,2400000,-82.2896,21.6522,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,10.6,16,11
+17QLD_r01_c06,17QLD,1,6,32617,361440,2389760,-82.2887,21.5597,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,732.1,937,729
+17QLF_r03_c07,17QLF,3,7,32617,371680,2569320,-82.2037,23.1822,Sur de Artemisa y Mayabeque,train,0,La Habana,54.1,78,54
+17QLF_r08_c07,17QLF,8,7,32617,371680,2518120,-82.1996,22.7198,Sur de Artemisa y Mayabeque,train,1,Mayabeque,1166.2,1322,1123
+17QLE_r02_c07,17QLE,2,7,32617,371680,2479540,-82.1966,22.3713,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,235.7,250,236
+17QLD_r01_c07,17QLD,1,7,32617,371680,2389760,-82.1899,21.5604,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,496.3,643,492
+17QLF_r03_c08,17QLF,3,8,32617,381920,2569320,-82.1037,23.1829,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,15.5,27,10
+17QLF_r08_c08,17QLF,8,8,32617,381920,2518120,-82.0999,22.7205,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,124.7,143,75
+17QLF_r09_c08,17QLF,9,8,32617,381920,2507880,-82.0992,22.6280,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,301.7,366,276
+17QLE_r01_c08,17QLE,1,8,32617,381920,2489780,-82.0979,22.4645,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,493.4,614,448
+17QLE_r02_c08,17QLE,2,8,32617,381920,2479540,-82.0972,22.3720,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,4199.8,5095,4137
+17QLE_r04_c08,17QLE,4,8,32617,381920,2459060,-82.0957,22.1871,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,1.3,1,1
+17QLE_r09_c08,17QLE,9,8,32617,381920,2407860,-82.0922,21.7246,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,127.8,188,124
+17QLD_r00_c08,17QLD,0,8,32617,381920,2400000,-82.0917,21.6536,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,237.1,314,235
+17QLD_r01_c08,17QLD,1,8,32617,381920,2389760,-82.0910,21.5611,Isla de la Juventud y cayos de los Canarreos,val,1,Isla de la Juventud,896.9,1243,893
+17QLF_r03_c09,17QLF,3,9,32617,392160,2569320,-82.0037,23.1836,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,87.9,109,82
+17QLF_r08_c09,17QLF,8,9,32617,392160,2518120,-82.0002,22.7212,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,211.1,258,209
+17QLF_r09_c09,17QLF,9,9,32617,392160,2507880,-81.9996,22.6287,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,268.1,301,268
+17QLE_r01_c09,17QLE,1,9,32617,392160,2489780,-81.9984,22.4652,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,500.7,568,493
+17QLE_r02_c09,17QLE,2,9,32617,392160,2479540,-81.9977,22.3727,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,1613.9,2757,1390
+17QLE_r03_c09,17QLE,3,9,32617,392160,2469300,-81.9971,22.2802,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,841.3,938,802
+17QLE_r04_c09,17QLE,4,9,32617,392160,2459060,-81.9964,22.1877,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,131.2,169,124
+17QLE_r09_c09,17QLE,9,9,32617,392160,2407860,-81.9932,21.7252,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,0.0,0,0
+17QLD_r00_c09,17QLD,0,9,32617,392160,2400000,-81.9927,21.6542,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,625.2,976,623
+17QLD_r01_c09,17QLD,1,9,32617,392160,2389760,-81.9921,21.5617,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,300.2,434,300
+17QMF_r03_c00,17QMF,3,0,32617,399960,2569320,-81.9275,23.1841,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,1.3,13,1
+17QMF_r08_c00,17QMF,8,0,32617,399960,2518120,-81.9243,22.7216,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,38.7,54,38
+17QMF_r09_c00,17QMF,9,0,32617,399960,2507880,-81.9237,22.6291,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,0.0,0,0
+17QME_r01_c00,17QME,1,0,32617,399960,2489780,-81.9226,22.4656,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,290.5,369,265
+17QME_r02_c00,17QME,2,0,32617,399960,2479540,-81.9220,22.3731,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,309.3,346,76
+17QME_r03_c00,17QME,3,0,32617,399960,2469300,-81.9214,22.2806,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,1210.0,1561,1156
+17QME_r04_c00,17QME,4,0,32617,399960,2459060,-81.9208,22.1881,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,123.3,182,122
+17QME_r05_c00,17QME,5,0,32617,399960,2448820,-81.9202,22.0956,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,106.5,151,106
+17QME_r09_c00,17QME,9,0,32617,399960,2407860,-81.9178,21.7256,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,0.0,0,0
+17QMD_r00_c00,17QMD,0,0,32617,399960,2400000,-81.9173,21.6546,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,409.9,560,404
+17QMD_r01_c00,17QMD,1,0,32617,399960,2389760,-81.9168,21.5621,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,0.3,0,0
+17QMF_r03_c01,17QMF,3,1,32617,410200,2569320,-81.8274,23.1846,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,44.4,60,44
+17QMF_r04_c01,17QMF,4,1,32617,410200,2559080,-81.8268,23.0921,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,25.4,30,25
+17QMF_r08_c01,17QMF,8,1,32617,410200,2518120,-81.8246,22.7222,Ciénaga de Zapata y ensenada de la Broa,train,1,Mayabeque,998.0,1194,997
+17QMF_r09_c01,17QMF,9,1,32617,410200,2507880,-81.8240,22.6297,Ciénaga de Zapata y ensenada de la Broa,train,1,Mayabeque,1304.6,1329,1304
+17QME_r01_c01,17QME,1,1,32617,410200,2489780,-81.8231,22.4662,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,148.6,270,144
+17QME_r02_c01,17QME,2,1,32617,410200,2479540,-81.8225,22.3737,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,0.0,1,0
+17QME_r03_c01,17QME,3,1,32617,410200,2469300,-81.8220,22.2812,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,283.6,365,282
+17QME_r04_c01,17QME,4,1,32617,410200,2459060,-81.8214,22.1887,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,1609.1,1897,1596
+17QME_r05_c01,17QME,5,1,32617,410200,2448820,-81.8209,22.0962,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,69.0,105,68
+17QME_r07_c01,17QME,7,1,32617,410200,2428340,-81.8198,21.9112,Ciénaga de Zapata y ensenada de la Broa,train,0,Isla de la Juventud,106.1,123,106
+17QME_r09_c01,17QME,9,1,32617,410200,2407860,-81.8188,21.7261,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,0.1,0,0
+17QMD_r00_c01,17QMD,0,1,32617,410200,2400000,-81.8184,21.6551,Isla de la Juventud y cayos de los Canarreos,val,0,Isla de la Juventud,414.2,584,410
+17QMF_r03_c02,17QMF,3,2,32617,420440,2569320,-81.7274,23.1851,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,5.1,8,5
+17QMF_r04_c02,17QMF,4,2,32617,420440,2559080,-81.7269,23.0926,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,10.4,14,10
+17QMF_r09_c02,17QMF,9,2,32617,420440,2507880,-81.7244,22.6302,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,751.7,791,734
+17QME_r00_c02,17QME,0,2,32617,420440,2500020,-81.7240,22.5592,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,381.4,396,376
+17QME_r01_c02,17QME,1,2,32617,420440,2489780,-81.7235,22.4667,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,215.2,355,181
+17QME_r02_c02,17QME,2,2,32617,420440,2479540,-81.7231,22.3742,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,0.0,330,0
+17QME_r04_c02,17QME,4,2,32617,420440,2459060,-81.7221,22.1891,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,2299.0,2661,2247
+17QME_r05_c02,17QME,5,2,32617,420440,2448820,-81.7216,22.0966,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,282.2,407,278
+17QME_r06_c02,17QME,6,2,32617,420440,2438580,-81.7212,22.0041,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,24.1,28,24
+17QMD_r00_c02,17QMD,0,2,32617,420440,2400000,-81.7194,21.6556,Isla de la Juventud y cayos de los Canarreos,buffer,0,Isla de la Juventud,67.0,106,65
+17QMF_r04_c03,17QMF,4,3,32617,430680,2559080,-81.6269,23.0931,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,15.8,59,16
+17QMF_r05_c03,17QMF,5,3,32617,430680,2548840,-81.6264,23.0006,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,29.0,40,29
+17QMF_r09_c03,17QMF,9,3,32617,430680,2507880,-81.6248,22.6306,Ciénaga de Zapata y ensenada de la Broa,train,0,Mayabeque,0.0,0,0
+17QME_r00_c03,17QME,0,3,32617,430680,2500020,-81.6244,22.5596,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,2267.7,2574,2214
+17QME_r01_c03,17QME,1,3,32617,430680,2489780,-81.6240,22.4671,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,2068.3,3162,1867
+17QME_r02_c03,17QME,2,3,32617,430680,2479540,-81.6236,22.3746,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,0.0,4377,0
+17QME_r04_c03,17QME,4,3,32617,430680,2459060,-81.6228,22.1896,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,2537.3,3062,2498
+17QME_r05_c03,17QME,5,3,32617,430680,2448820,-81.6224,22.0970,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,1296.3,1727,1295
+17QME_r06_c03,17QME,6,3,32617,430680,2438580,-81.6220,22.0045,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,100.4,150,100
+17QMD_r00_c03,17QMD,0,3,32617,430680,2400000,-81.6205,21.6560,Ciénaga de Zapata y ensenada de la Broa,train,0,Isla de la Juventud,181.4,298,174
+17QMF_r04_c04,17QMF,4,4,32617,440920,2559080,-81.5269,23.0934,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,1.9,2,1
+17QMF_r05_c04,17QMF,5,4,32617,440920,2548840,-81.5265,23.0009,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,19.9,31,17
+17QME_r00_c04,17QME,0,4,32617,440920,2500020,-81.5248,22.5599,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,503.4,834,375
+17QME_r01_c04,17QME,1,4,32617,440920,2489780,-81.5245,22.4674,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,1718.1,2656,797
+17QME_r02_c04,17QME,2,4,32617,440920,2479540,-81.5241,22.3749,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,0.0,2701,0
+17QME_r04_c04,17QME,4,4,32617,440920,2459060,-81.5235,22.1899,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,1125.7,1931,1106
+17QME_r05_c04,17QME,5,4,32617,440920,2448820,-81.5231,22.0974,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,312.7,390,312
+17QME_r06_c04,17QME,6,4,32617,440920,2438580,-81.5228,22.0049,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,147.9,190,148
+17QMD_r00_c04,17QMD,0,4,32617,440920,2400000,-81.5215,21.6563,Ciénaga de Zapata y ensenada de la Broa,train,0,Isla de la Juventud,266.2,359,231
+17QMD_r01_c04,17QMD,1,4,32617,440920,2389760,-81.5212,21.5638,Ciénaga de Zapata y ensenada de la Broa,train,0,Isla de la Juventud,84.5,106,65
+17QMF_r04_c05,17QMF,4,5,32617,451160,2559080,-81.4269,23.0937,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,104.3,136,103
+17QME_r00_c05,17QME,0,5,32617,451160,2500020,-81.4252,22.5602,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,0.3,24,0
+17QME_r01_c05,17QME,1,5,32617,451160,2489780,-81.4250,22.4677,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,0.0,38,0
+17QME_r02_c05,17QME,2,5,32617,451160,2479540,-81.4247,22.3752,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,0.0,755,0
+17QME_r04_c05,17QME,4,5,32617,451160,2459060,-81.4241,22.1902,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,1821.1,2263,1761
+17QME_r05_c05,17QME,5,5,32617,451160,2448820,-81.4238,22.0977,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,378.0,643,375
+17QME_r06_c05,17QME,6,5,32617,451160,2438580,-81.4236,22.0052,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,24.7,73,20
+17QME_r09_c05,17QME,9,5,32617,451160,2407860,-81.4228,21.7276,Ciénaga de Zapata y ensenada de la Broa,train,0,Isla de la Juventud,0.0,0,0
+17QMD_r00_c05,17QMD,0,5,32617,451160,2400000,-81.4225,21.6566,Ciénaga de Zapata y ensenada de la Broa,train,0,Isla de la Juventud,189.6,319,178
+17QMF_r04_c06,17QMF,4,6,32617,461400,2559080,-81.3269,23.0940,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,138.5,184,137
+17QME_r04_c06,17QME,4,6,32617,461400,2459060,-81.3248,22.1904,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,285.8,822,279
+17QME_r05_c06,17QME,5,6,32617,461400,2448820,-81.3246,22.0979,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,77.1,189,57
+17QME_r06_c06,17QME,6,6,32617,461400,2438580,-81.3244,22.0054,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,263.6,502,254
+17QME_r09_c06,17QME,9,6,32617,461400,2407860,-81.3237,21.7279,Ciénaga de Zapata y ensenada de la Broa,train,0,Isla de la Juventud,0.0,0,0
+17QMD_r00_c06,17QMD,0,6,32617,461400,2400000,-81.3236,21.6568,Ciénaga de Zapata y ensenada de la Broa,train,0,Isla de la Juventud,7.7,13,7
+17QMF_r03_c07,17QMF,3,7,32617,471640,2569320,-81.2271,23.1866,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,147.7,159,143
+17QMF_r04_c07,17QMF,4,7,32617,471640,2559080,-81.2269,23.0941,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,762.5,884,757
+17QMF_r05_c07,17QMF,5,7,32617,471640,2548840,-81.2268,23.0016,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,63.7,83,63
+17QME_r03_c07,17QME,3,7,32617,471640,2469300,-81.2256,22.2831,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,17.2,17,0
+17QME_r04_c07,17QME,4,7,32617,471640,2459060,-81.2255,22.1906,Ciénaga de Zapata y ensenada de la Broa,train,1,Matanzas,1110.0,1721,1066
+17QME_r05_c07,17QME,5,7,32617,471640,2448820,-81.2253,22.0981,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,325.7,623,306
+17QME_r06_c07,17QME,6,7,32617,471640,2438580,-81.2252,22.0056,Ciénaga de Zapata y ensenada de la Broa,train,0,Matanzas,253.9,389,254
+17QMF_r03_c08,17QMF,3,8,32617,481880,2569320,-81.1270,23.1868,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,229.4,271,228
+17QMF_r04_c08,17QMF,4,8,32617,481880,2559080,-81.1269,23.0943,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,410.4,427,410
+17QMF_r05_c08,17QMF,5,8,32617,481880,2548840,-81.1269,23.0018,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1538.3,1712,1537
+17QMF_r02_c09,17QMF,2,9,32617,492120,2579560,-81.0270,23.2793,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,142.4,148,142
+17QMF_r03_c09,17QMF,3,9,32617,492120,2569320,-81.0270,23.1868,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,335.6,378,335
+17QMF_r04_c09,17QMF,4,9,32617,492120,2559080,-81.0270,23.0943,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,2006.2,2488,2005
+17QMF_r05_c09,17QMF,5,9,32617,492120,2548840,-81.0269,23.0018,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1553.7,1713,1547
+17QNF_r05_c00,17QNF,5,0,32617,499980,2548840,-80.9502,23.0018,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,405.8,475,406
+17QNF_r04_c00,17QNF,4,0,32617,499980,2559080,-80.9502,23.0943,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1549.5,1957,1548
+17QNF_r03_c00,17QNF,3,0,32617,499980,2569320,-80.9502,23.1868,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,278.7,336,276
+17QNF_r02_c00,17QNF,2,0,32617,499980,2579560,-80.9501,23.2793,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1644.4,1890,1639
+17QNF_r05_c01,17QNF,5,1,32617,510220,2548840,-80.8503,23.0017,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,127.7,177,126
+17QNF_r04_c01,17QNF,4,1,32617,510220,2559080,-80.8502,23.0942,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1200.8,1783,1189
+17QNF_r03_c01,17QNF,3,1,32617,510220,2569320,-80.8501,23.1867,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1559.0,2362,1540
+17QNF_r02_c01,17QNF,2,1,32617,510220,2579560,-80.8500,23.2792,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,559.3,608,558
+17QNF_r04_c02,17QNF,4,2,32617,520460,2559080,-80.7502,23.0941,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,247.2,434,240
+17QNF_r03_c02,17QNF,3,2,32617,520460,2569320,-80.7500,23.1866,Norte de Matanzas y oeste de Villa Clara,train,0,Matanzas,789.3,1236,781
+17QNF_r05_c03,17QNF,5,3,32617,530700,2548840,-80.6505,23.0014,Norte de Matanzas y oeste de Villa Clara,train,0,Villa Clara,36.8,55,17
+17QNF_r04_c03,17QNF,4,3,32617,530700,2559080,-80.6502,23.0939,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1390.2,1834,1378
+17QNF_r03_c03,17QNF,3,3,32617,530700,2569320,-80.6500,23.1864,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1444.8,2021,1429
+17QNE_r05_c04,17QNE,5,4,32617,540940,2448820,-80.5535,22.0976,Norte de Villa Clara y Sancti Spíritus,test,0,Cienfuegos,12.1,15,7
+17QNE_r04_c04,17QNE,4,4,32617,540940,2459060,-80.5532,22.1901,Norte de Villa Clara y Sancti Spíritus,test,1,Cienfuegos,828.9,1004,819
+17QNE_r03_c04,17QNE,3,4,32617,540940,2469300,-80.5529,22.2826,Norte de Villa Clara y Sancti Spíritus,test,0,Cienfuegos,77.2,196,77
+17QNF_r05_c04,17QNF,5,4,32617,540940,2548840,-80.5506,23.0012,Norte de Matanzas y oeste de Villa Clara,train,0,Villa Clara,768.8,1002,761
+17QNF_r04_c04,17QNF,4,4,32617,540940,2559080,-80.5502,23.0937,Norte de Matanzas y oeste de Villa Clara,train,0,Villa Clara,498.6,824,496
+17QNF_r03_c04,17QNF,3,4,32617,540940,2569320,-80.5499,23.1862,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1552.3,2210,1546
+17QNE_r06_c05,17QNE,6,5,32617,551180,2438580,-80.4546,22.0048,Norte de Villa Clara y Sancti Spíritus,buffer,0,Cienfuegos,16.0,18,10
+17QNE_r05_c05,17QNE,5,5,32617,551180,2448820,-80.4542,22.0973,Norte de Villa Clara y Sancti Spíritus,test,0,Cienfuegos,156.2,217,136
+17QNE_r04_c05,17QNE,4,5,32617,551180,2459060,-80.4538,22.1898,Norte de Villa Clara y Sancti Spíritus,test,0,Cienfuegos,148.9,245,144
+17QNE_r03_c05,17QNE,3,5,32617,551180,2469300,-80.4535,22.2823,Norte de Villa Clara y Sancti Spíritus,test,0,Cienfuegos,0.0,0,0
+17QNF_r06_c05,17QNF,6,5,32617,551180,2538600,-80.4510,22.9084,Norte de Matanzas y oeste de Villa Clara,train,0,Villa Clara,89.9,139,89
+17QNF_r05_c05,17QNF,5,5,32617,551180,2548840,-80.4506,23.0009,Norte de Matanzas y oeste de Villa Clara,train,0,Villa Clara,224.0,331,223
+17QNF_r04_c05,17QNF,4,5,32617,551180,2559080,-80.4503,23.0934,Norte de Matanzas y oeste de Villa Clara,train,0,Villa Clara,213.4,293,212
+17QNF_r03_c05,17QNF,3,5,32617,551180,2569320,-80.4499,23.1859,Norte de Matanzas y oeste de Villa Clara,train,1,Matanzas,1074.1,1332,1073
+17QNE_r07_c06,17QNE,7,6,32617,561420,2428340,-80.3558,21.9119,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Cienfuegos,7.5,10,3
+17QNE_r06_c06,17QNE,6,6,32617,561420,2438580,-80.3554,22.0045,Norte de Villa Clara y Sancti Spíritus,buffer,0,Cienfuegos,78.5,101,44
+17QNE_r05_c06,17QNE,5,6,32617,561420,2448820,-80.3549,22.0970,Norte de Villa Clara y Sancti Spíritus,test,0,Cienfuegos,570.9,735,565
+17QNF_r06_c06,17QNF,6,6,32617,561420,2538600,-80.3512,22.9080,Norte de Villa Clara y Sancti Spíritus,buffer,0,Villa Clara,719.0,911,683
+17QNF_r05_c06,17QNF,5,6,32617,561420,2548840,-80.3507,23.0005,Norte de Matanzas y oeste de Villa Clara,train,1,Villa Clara,1108.9,1670,1106
+17QNF_r04_c06,17QNF,4,6,32617,561420,2559080,-80.3503,23.0930,Norte de Matanzas y oeste de Villa Clara,train,0,Villa Clara,641.3,823,636
+17QNF_r03_c06,17QNF,3,6,32617,561420,2569320,-80.3498,23.1855,Norte de Matanzas y oeste de Villa Clara,train,0,Villa Clara,218.5,298,218
+17QNE_r07_c07,17QNE,7,7,32617,571660,2428340,-80.2566,21.9115,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Cienfuegos,161.0,224,148
+17QNF_r06_c07,17QNF,6,7,32617,571660,2538600,-80.2513,22.9075,Norte de Villa Clara y Sancti Spíritus,buffer,1,Villa Clara,1657.4,2029,1615
+17QNF_r05_c07,17QNF,5,7,32617,571660,2548840,-80.2508,23.0000,Norte de Villa Clara y Sancti Spíritus,buffer,1,Villa Clara,1536.8,2568,1528
+17QNF_r04_c07,17QNF,4,7,32617,571660,2559080,-80.2503,23.0925,Norte de Villa Clara y Sancti Spíritus,buffer,1,Villa Clara,1878.0,2633,1870
+17QNF_r03_c07,17QNF,3,7,32617,571660,2569320,-80.2498,23.1850,Norte de Villa Clara y Sancti Spíritus,buffer,0,Villa Clara,86.9,105,86
+17QNE_r08_c08,17QNE,8,8,32617,581900,2418100,-80.1580,21.8185,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Cienfuegos,42.4,55,22
+17QNF_r06_c08,17QNF,6,8,32617,581900,2538600,-80.1515,22.9070,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1887.9,2243,1855
+17QNF_r05_c08,17QNF,5,8,32617,581900,2548840,-80.1509,22.9995,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,2093.7,2855,2090
+17QNF_r04_c08,17QNF,4,8,32617,581900,2559080,-80.1503,23.0920,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,2047.4,2455,2046
+17QNE_r09_c09,17QNE,9,9,32617,592140,2407860,-80.0596,21.7255,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,0.0,0,0
+17QNE_r08_c09,17QNE,8,9,32617,592140,2418100,-80.0590,21.8180,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,0.0,2,0
+17QNF_r06_c09,17QNF,6,9,32617,592140,2538600,-80.0516,22.9065,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1512.2,1894,1480
+17QNF_r05_c09,17QNF,5,9,32617,592140,2548840,-80.0510,22.9990,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1045.6,1149,1043
+17QNF_r04_c09,17QNF,4,9,32617,592140,2559080,-80.0503,23.0915,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,546.1,622,541
+17QPE_r09_c00,17QPE,9,0,32617,600000,2407860,-79.9836,21.7251,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,651.6,844,649
+17QPE_r08_c00,17QPE,8,0,32617,600000,2418100,-79.9829,21.8176,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,103.1,129,74
+17QPF_r07_c00,17QPF,7,0,32617,600000,2528360,-79.9757,22.8135,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,46.6,122,41
+17QPF_r06_c00,17QPF,6,0,32617,600000,2538600,-79.9750,22.9060,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,2370.2,2800,2320
+17QPF_r05_c00,17QPF,5,0,32617,600000,2548840,-79.9743,22.9985,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1733.6,1875,1729
+17QPF_r04_c00,17QPF,4,0,32617,600000,2559080,-79.9736,23.0910,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,12.1,14,12
+17QPD_r00_c01,17QPD,0,1,32617,610240,2400000,-79.8851,21.6534,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,336.0,404,333
+17QPE_r09_c01,17QPE,9,1,32617,610240,2407860,-79.8846,21.7244,Sur de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,2061.3,2816,2047
+17QPF_r08_c01,17QPF,8,1,32617,610240,2518120,-79.8767,22.7204,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,88.0,137,68
+17QPF_r07_c01,17QPF,7,1,32617,610240,2528360,-79.8759,22.8128,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,2762.0,3261,2714
+17QPF_r06_c01,17QPF,6,1,32617,610240,2538600,-79.8752,22.9053,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,3418.2,3751,3412
+17QPF_r05_c01,17QPF,5,1,32617,610240,2548840,-79.8744,22.9978,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,999.4,1098,999
+17QPD_r01_c02,17QPD,1,2,32617,620480,2389760,-79.7870,21.5602,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,1.4,4,1
+17QPD_r00_c02,17QPD,0,2,32617,620480,2400000,-79.7862,21.6527,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,447.7,535,444
+17QPE_r09_c02,17QPE,9,2,32617,620480,2407860,-79.7856,21.7237,Sur de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,1125.2,1533,1116
+17QPF_r08_c02,17QPF,8,2,32617,620480,2518120,-79.7770,22.7196,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,8.6,39,5
+17QPF_r07_c02,17QPF,7,2,32617,620480,2528360,-79.7762,22.8121,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1537.9,1800,1524
+17QPF_r06_c02,17QPF,6,2,32617,620480,2538600,-79.7753,22.9046,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1444.6,1623,1442
+17QPF_r05_c02,17QPF,5,2,32617,620480,2548840,-79.7745,22.9971,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,36.8,40,37
+17QPD_r00_c03,17QPD,0,3,32617,630720,2400000,-79.6873,21.6520,Sur de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,847.3,1028,835
+17QPE_r09_c03,17QPE,9,3,32617,630720,2407860,-79.6866,21.7230,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,107.5,154,105
+17QPF_r08_c03,17QPF,8,3,32617,630720,2518120,-79.6773,22.7188,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1831.2,2310,1745
+17QPF_r07_c03,17QPF,7,3,32617,630720,2528360,-79.6764,22.8113,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,960.8,1062,959
+17QPF_r06_c03,17QPF,6,3,32617,630720,2538600,-79.6755,22.9038,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,420.0,685,412
+17QPD_r02_c04,17QPD,2,4,32617,640960,2379520,-79.5901,21.4662,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,76.2,98,75
+17QPD_r01_c04,17QPD,1,4,32617,640960,2389760,-79.5892,21.5587,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,8.6,12,9
+17QPD_r00_c04,17QPD,0,4,32617,640960,2400000,-79.5883,21.6512,Sur de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,1515.5,2163,1502
+17QPE_r09_c04,17QPE,9,4,32617,640960,2407860,-79.5876,21.7222,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,0.0,0,0
+17QPE_r00_c04,17QPE,0,4,32617,640960,2500020,-79.5793,22.5545,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,645.9,756,644
+17QPF_r09_c04,17QPF,9,4,32617,640960,2507880,-79.5786,22.6255,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1792.7,1965,1773
+17QPF_r08_c04,17QPF,8,4,32617,640960,2518120,-79.5776,22.7180,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,434.1,601,425
+17QPF_r07_c04,17QPF,7,4,32617,640960,2528360,-79.5767,22.8104,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1055.2,1376,1053
+17QPD_r06_c05,17QPD,6,5,32617,651200,2338560,-79.4951,21.0954,Jardines de la Reina,train,0,Ciego de Ávila,47.4,65,47
+17QPD_r01_c05,17QPD,1,5,32617,651200,2389760,-79.4903,21.5578,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,34.6,48,34
+17QPD_r00_c05,17QPD,0,5,32617,651200,2400000,-79.4894,21.6503,Sur de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,1590.2,2259,1541
+17QPE_r09_c05,17QPE,9,5,32617,651200,2407860,-79.4886,21.7213,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,0.0,0,0
+17QPE_r01_c05,17QPE,1,5,32617,651200,2489780,-79.4807,22.4611,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,330.3,408,311
+17QPE_r00_c05,17QPE,0,5,32617,651200,2500020,-79.4797,22.5536,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1113.6,1312,1112
+17QPF_r09_c05,17QPF,9,5,32617,651200,2507880,-79.4790,22.6246,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,534.1,1025,532
+17QPF_r08_c05,17QPF,8,5,32617,651200,2518120,-79.4779,22.7171,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,2894.2,3456,2886
+17QPD_r06_c06,17QPD,6,6,32617,661440,2338560,-79.3965,21.0945,Jardines de la Reina,train,0,Ciego de Ávila,599.8,805,592
+17QPD_r01_c06,17QPD,1,6,32617,661440,2389760,-79.3915,21.5569,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,493.1,613,490
+17QPD_r00_c06,17QPD,0,6,32617,661440,2400000,-79.3905,21.6494,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,531.3,683,517
+17QPE_r02_c06,17QPE,2,6,32617,661440,2479540,-79.3823,22.3677,Norte de Villa Clara y Sancti Spíritus,buffer,0,Sancti Spíritus,217.3,328,204
+17QPE_r01_c06,17QPE,1,6,32617,661440,2489780,-79.3813,22.4602,Norte de Villa Clara y Sancti Spíritus,buffer,1,Villa Clara,1151.9,1269,1114
+17QPE_r00_c06,17QPE,0,6,32617,661440,2500020,-79.3802,22.5526,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,125.3,132,125
+17QPF_r09_c06,17QPF,9,6,32617,661440,2507880,-79.3793,22.6236,Norte de Villa Clara y Sancti Spíritus,test,1,Villa Clara,1795.5,2070,1793
+17QPF_r08_c06,17QPF,8,6,32617,661440,2518120,-79.3783,22.7161,Norte de Villa Clara y Sancti Spíritus,test,0,Villa Clara,427.7,545,427
+17QPD_r07_c07,17QPD,7,7,32617,671680,2328320,-79.2990,21.0010,Jardines de la Reina,train,0,Ciego de Ávila,91.9,120,90
+17QPD_r06_c07,17QPD,6,7,32617,671680,2338560,-79.2980,21.0935,Jardines de la Reina,train,0,Ciego de Ávila,828.0,1122,813
+17QPD_r01_c07,17QPD,1,7,32617,671680,2389760,-79.2926,21.5559,Sur de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,1047.5,1823,1044
+17QPD_r00_c07,17QPD,0,7,32617,671680,2400000,-79.2915,21.6484,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,22.1,97,22
+17QPE_r02_c07,17QPE,2,7,32617,671680,2479540,-79.2829,22.3667,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,672.7,814,640
+17QPE_r01_c07,17QPE,1,7,32617,671680,2489780,-79.2818,22.4591,Norte de Villa Clara y Sancti Spíritus,buffer,0,Sancti Spíritus,473.5,680,470
+17QPE_r00_c07,17QPE,0,7,32617,671680,2500020,-79.2806,22.5516,Norte de Villa Clara y Sancti Spíritus,buffer,0,Villa Clara,756.6,878,755
+17QPF_r09_c07,17QPF,9,7,32617,671680,2507880,-79.2797,22.6226,Norte de Villa Clara y Sancti Spíritus,buffer,0,Villa Clara,269.1,305,269
+17QPD_r08_c08,17QPD,8,8,32617,681920,2318080,-79.2016,20.9075,Jardines de la Reina,train,0,Ciego de Ávila,1.4,4,1
+17QPD_r07_c08,17QPD,7,8,32617,681920,2328320,-79.2005,21.0000,Jardines de la Reina,train,0,Ciego de Ávila,810.2,1031,803
+17QPD_r01_c08,17QPD,1,8,32617,681920,2389760,-79.1938,21.5549,Sur de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,1234.5,1665,1231
+17QPE_r02_c08,17QPE,2,8,32617,681920,2479540,-79.1835,22.3656,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,1066.1,1212,1054
+17QPE_r01_c08,17QPE,1,8,32617,681920,2489780,-79.1823,22.4580,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,53.2,117,53
+17QPE_r00_c08,17QPE,0,8,32617,681920,2500020,-79.1811,22.5505,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Villa Clara,1084.4,1663,1076
+17QPF_r09_c08,17QPF,9,8,32617,681920,2507880,-79.1801,22.6215,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Villa Clara,1829.2,2462,1825
+17QPD_r08_c09,17QPD,8,9,32617,692160,2318080,-79.1032,20.9065,Jardines de la Reina,train,0,Ciego de Ávila,819.6,974,812
+17QPD_r07_c09,17QPD,7,9,32617,692160,2328320,-79.1021,20.9989,Jardines de la Reina,train,0,Ciego de Ávila,146.6,178,145
+17QPD_r01_c09,17QPD,1,9,32617,692160,2389760,-79.0949,21.5538,Sur de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,1225.1,1580,1223
+17QPD_r00_c09,17QPD,0,9,32617,692160,2400000,-79.0937,21.6462,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,10.5,137,10
+17QPE_r02_c09,17QPE,2,9,32617,692160,2479540,-79.0841,22.3644,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Sancti Spíritus,1051.3,1206,1043
+17QPE_r00_c09,17QPE,0,9,32617,692160,2500020,-79.0815,22.5493,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Villa Clara,194.0,445,187
+17QPF_r09_c09,17QPF,9,9,32617,692160,2507880,-79.0806,22.6203,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Villa Clara,1062.5,1529,1054
+17QPF_r08_c09,17QPF,8,9,32617,692160,2518120,-79.0793,22.7128,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Villa Clara,1.1,4,1
+17QQD_r09_c00,17QQD,9,0,32617,699960,2307840,-79.0295,20.8131,Jardines de la Reina,train,0,Ciego de Ávila,180.7,286,179
+17QQD_r08_c00,17QQD,8,0,32617,699960,2318080,-79.0283,20.9056,Jardines de la Reina,train,1,Ciego de Ávila,1374.6,1590,1367
+17QQD_r07_c00,17QQD,7,0,32617,699960,2328320,-79.0270,20.9981,Jardines de la Reina,train,0,Ciego de Ávila,40.4,47,40
+17QQD_r06_c00,17QQD,6,0,32617,699960,2338560,-79.0258,21.0905,Jardines de la Reina,train,0,Ciego de Ávila,13.0,14,13
+17QQD_r01_c00,17QQD,1,0,32617,699960,2389760,-79.0196,21.5529,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,709.7,748,710
+17QQD_r00_c00,17QQD,0,0,32617,699960,2400000,-79.0184,21.6453,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,758.5,1075,756
+17QQE_r02_c00,17QQE,2,0,32617,699960,2479540,-79.0084,22.3635,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Sancti Spíritus,317.3,491,296
+17QQE_r00_c00,17QQE,0,0,32617,699960,2500020,-79.0057,22.5484,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Villa Clara,1180.1,1373,1167
+17QQF_r09_c00,17QQF,9,0,32617,699960,2507880,-79.0047,22.6194,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Villa Clara,1216.8,2216,1192
+17QQF_r08_c00,17QQF,8,0,32617,699960,2518120,-79.0034,22.7118,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Villa Clara,0.0,11,0
+17QQC_r00_c01,17QQC,0,1,32617,710200,2300040,-78.9321,20.7415,Jardines de la Reina,train,0,Camagüey,107.3,161,102
+17QQD_r09_c01,17QQD,9,1,32617,710200,2307840,-78.9311,20.8120,Jardines de la Reina,train,0,Camagüey,551.1,754,545
+17QQD_r08_c01,17QQD,8,1,32617,710200,2318080,-78.9299,20.9044,Jardines de la Reina,train,0,Ciego de Ávila,173.6,182,173
+17QQD_r06_c01,17QQD,6,1,32617,710200,2338560,-78.9273,21.0894,Jardines de la Reina,train,0,Ciego de Ávila,105.9,126,104
+17QQD_r01_c01,17QQD,1,1,32617,710200,2389760,-78.9208,21.5517,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,77.9,96,77
+17QQD_r00_c01,17QQD,0,1,32617,710200,2400000,-78.9195,21.6441,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,740.7,987,737
+17QQE_r02_c01,17QQE,2,1,32617,710200,2479540,-78.9090,22.3623,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,734.8,953,722
+17QQE_r01_c01,17QQE,1,1,32617,710200,2489780,-78.9076,22.4547,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Villa Clara,293.6,355,293
+17QQE_r00_c01,17QQE,0,1,32617,710200,2500020,-78.9062,22.5472,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Villa Clara,836.1,1101,834
+17QQC_r00_c02,17QQC,0,2,32617,720440,2300040,-78.8338,20.7403,Sur de Camagüey,train,0,Camagüey,354.6,547,341
+17QQD_r09_c02,17QQD,9,2,32617,720440,2307840,-78.8328,20.8108,Sur de Camagüey,train,0,Camagüey,61.6,127,57
+17QQD_r07_c02,17QQD,7,2,32617,720440,2328320,-78.8301,20.9957,Sur de Camagüey,train,0,Ciego de Ávila,8.0,11,8
+17QQD_r06_c02,17QQD,6,2,32617,720440,2338560,-78.8288,21.0881,Sur de Camagüey,train,0,Camagüey,103.2,151,102
+17QQD_r03_c02,17QQD,3,2,32617,720440,2369280,-78.8247,21.3655,Sur de Camagüey,train,0,Ciego de Ávila,189.6,232,188
+17QQD_r02_c02,17QQD,2,2,32617,720440,2379520,-78.8233,21.4580,Sur de Camagüey,train,0,Ciego de Ávila,405.8,481,404
+17QQD_r01_c02,17QQD,1,2,32617,720440,2389760,-78.8220,21.5504,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,295.5,372,294
+17QQD_r00_c02,17QQD,0,2,32617,720440,2400000,-78.8206,21.6429,Sur de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,704.4,941,657
+17QQE_r02_c02,17QQE,2,2,32617,720440,2479540,-78.8096,22.3609,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,84.0,149,68
+17QQE_r01_c02,17QQE,1,2,32617,720440,2489780,-78.8081,22.4534,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,762.7,946,762
+17QQE_r00_c02,17QQE,0,2,32617,720440,2500020,-78.8067,22.5458,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,885.5,1023,877
+17QQC_r01_c03,17QQC,1,3,32617,730680,2289800,-78.7369,20.6466,Sur de Camagüey,train,0,Camagüey,128.1,226,125
+17QQC_r00_c03,17QQC,0,3,32617,730680,2300040,-78.7355,20.7391,Sur de Camagüey,train,0,Camagüey,149.6,274,141
+17QQD_r09_c03,17QQD,9,3,32617,730680,2307840,-78.7344,20.8095,Sur de Camagüey,train,0,Camagüey,53.4,62,52
+17QQD_r07_c03,17QQD,7,3,32617,730680,2328320,-78.7317,20.9944,Sur de Camagüey,train,0,Camagüey,2.9,3,0
+17QQD_r06_c03,17QQD,6,3,32617,730680,2338560,-78.7303,21.0868,Sur de Camagüey,train,0,Camagüey,147.6,248,145
+17QQD_r03_c03,17QQD,3,3,32617,730680,2369280,-78.7260,21.3642,Sur de Camagüey,train,0,Ciego de Ávila,36.3,46,36
+17QQD_r02_c03,17QQD,2,3,32617,730680,2379520,-78.7246,21.4566,Sur de Camagüey,train,0,Ciego de Ávila,402.6,468,402
+17QQD_r01_c03,17QQD,1,3,32617,730680,2389760,-78.7231,21.5491,Sur de Camagüey,train,1,Ciego de Ávila,2442.8,2960,2439
+17QQD_r00_c03,17QQD,0,3,32617,730680,2400000,-78.7217,21.6415,Sur de Camagüey,train,0,Ciego de Ávila,602.1,774,601
+17QQE_r04_c03,17QQE,4,3,32617,730680,2459060,-78.7132,22.1747,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,719.4,834,695
+17QQE_r03_c03,17QQE,3,3,32617,730680,2469300,-78.7117,22.2671,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,3565.9,4121,3547
+17QQE_r02_c03,17QQE,2,3,32617,730680,2479540,-78.7102,22.3596,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,606.5,1932,600
+17QQE_r01_c03,17QQE,1,3,32617,730680,2489780,-78.7087,22.4520,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,69.8,135,69
+17QQE_r00_c03,17QQE,0,3,32617,730680,2500020,-78.7072,22.5444,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,2277.0,2972,2254
+17QQF_r09_c03,17QQF,9,3,32617,730680,2507880,-78.7060,22.6154,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,244.4,420,242
+17QQC_r01_c04,17QQC,1,4,32617,740920,2289800,-78.6387,20.6453,Sur de Camagüey,train,0,Camagüey,140.4,312,133
+17QQC_r00_c04,17QQC,0,4,32617,740920,2300040,-78.6372,20.7377,Sur de Camagüey,train,0,Camagüey,623.4,895,622
+17QQD_r09_c04,17QQD,9,4,32617,740920,2307840,-78.6361,20.8082,Sur de Camagüey,train,0,Camagüey,240.5,351,240
+17QQD_r05_c04,17QQD,5,4,32617,740920,2348800,-78.6303,21.1779,Sur de Camagüey,train,0,Camagüey,0.1,8,0
+17QQD_r02_c04,17QQD,2,4,32617,740920,2379520,-78.6258,21.4553,Sur de Camagüey,train,1,Camagüey,1328.4,1605,1327
+17QQD_r01_c04,17QQD,1,4,32617,740920,2389760,-78.6243,21.5477,Sur de Camagüey,train,1,Ciego de Ávila,3393.1,3972,3370
+17QQE_r04_c04,17QQE,4,4,32617,740920,2459060,-78.6140,22.1733,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,1849.8,2083,1735
+17QQE_r03_c04,17QQE,3,4,32617,740920,2469300,-78.6124,22.2657,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,1949.7,2342,1937
+17QQE_r02_c04,17QQE,2,4,32617,740920,2479540,-78.6108,22.3581,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,61.3,343,58
+17QQE_r01_c04,17QQE,1,4,32617,740920,2489780,-78.6092,22.4506,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,127.4,657,123
+17QQE_r00_c04,17QQE,0,4,32617,740920,2500020,-78.6077,22.5430,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,1331.0,2141,1318
+17QQF_r09_c04,17QQF,9,4,32617,740920,2507880,-78.6064,22.6139,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,0.0,0,0
+17QQC_r01_c05,17QQC,1,5,32617,751160,2289800,-78.5404,20.6439,Sur de Camagüey,train,0,Camagüey,109.9,279,108
+17QQC_r00_c05,17QQC,0,5,32617,751160,2300040,-78.5389,20.7364,Sur de Camagüey,train,0,Camagüey,446.6,649,446
+17QQD_r09_c05,17QQD,9,5,32617,751160,2307840,-78.5378,20.8068,Sur de Camagüey,train,0,Camagüey,0.0,0,0
+17QQD_r07_c05,17QQD,7,5,32617,751160,2328320,-78.5348,20.9917,Sur de Camagüey,train,0,Camagüey,6.3,13,6
+17QQD_r06_c05,17QQD,6,5,32617,751160,2338560,-78.5333,21.0841,Sur de Camagüey,train,0,Camagüey,594.7,755,593
+17QQD_r05_c05,17QQD,5,5,32617,751160,2348800,-78.5317,21.1765,Sur de Camagüey,train,1,Camagüey,1898.4,2294,1897
+17QQD_r04_c05,17QQD,4,5,32617,751160,2359040,-78.5302,21.2690,Sur de Camagüey,train,1,Camagüey,2605.9,3345,2601
+17QQD_r03_c05,17QQD,3,5,32617,751160,2369280,-78.5286,21.3614,Sur de Camagüey,train,1,Camagüey,2272.3,2994,2266
+17QQD_r02_c05,17QQD,2,5,32617,751160,2379520,-78.5271,21.4538,Sur de Camagüey,train,1,Camagüey,1555.7,1961,1542
+17QQE_r04_c05,17QQE,4,5,32617,751160,2459060,-78.5147,22.1718,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,3721.3,4468,3667
+17QQE_r03_c05,17QQE,3,5,32617,751160,2469300,-78.5131,22.2642,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,2457.7,3035,2441
+17QQE_r02_c05,17QQE,2,5,32617,751160,2479540,-78.5115,22.3566,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,0.1,1,0
+17QQE_r01_c05,17QQE,1,5,32617,751160,2489780,-78.5098,22.4491,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,7.7,205,7
+17QQE_r00_c05,17QQE,0,5,32617,751160,2500020,-78.5082,22.5415,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,623.2,1418,617
+17QQC_r02_c06,17QQC,2,6,32617,761400,2279560,-78.4438,20.5501,Sur de Camagüey,train,0,Camagüey,296.9,481,297
+17QQC_r01_c06,17QQC,1,6,32617,761400,2289800,-78.4422,20.6425,Sur de Camagüey,train,0,Camagüey,217.3,379,215
+17QQC_r00_c06,17QQC,0,6,32617,761400,2300040,-78.4407,20.7349,Sur de Camagüey,train,0,Camagüey,365.2,707,363
+17QQD_r07_c06,17QQD,7,6,32617,761400,2328320,-78.4364,20.9902,Sur de Camagüey,train,1,Camagüey,2266.3,2741,2259
+17QQD_r06_c06,17QQD,6,6,32617,761400,2338560,-78.4348,21.0826,Sur de Camagüey,train,1,Camagüey,2999.8,3589,2998
+17QQD_r05_c06,17QQD,5,6,32617,761400,2348800,-78.4332,21.1751,Sur de Camagüey,train,0,Camagüey,699.6,954,675
+17QQD_r04_c06,17QQD,4,6,32617,761400,2359040,-78.4316,21.2675,Sur de Camagüey,train,0,Camagüey,196.1,515,169
+17QQE_r04_c06,17QQE,4,6,32617,761400,2459060,-78.4155,22.1702,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,4889.2,5532,4832
+17QQE_r03_c06,17QQE,3,6,32617,761400,2469300,-78.4138,22.2627,Norte de Sancti Spíritus y Ciego de Ávila,train,1,Ciego de Ávila,936.4,1536,929
+17QQE_r02_c06,17QQE,2,6,32617,761400,2479540,-78.4121,22.3551,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,8.9,56,3
+17QQE_r01_c06,17QQE,1,6,32617,761400,2489780,-78.4104,22.4475,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,61.2,1042,35
+17QQE_r00_c06,17QQE,0,6,32617,761400,2500020,-78.4087,22.5399,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,44.8,856,41
+17QQC_r02_c07,17QQC,2,7,32617,771640,2279560,-78.3456,20.5486,Sur de Camagüey,train,0,Camagüey,269.3,598,268
+17QQC_r01_c07,17QQC,1,7,32617,771640,2289800,-78.3440,20.6410,Sur de Camagüey,train,0,Camagüey,470.0,870,468
+17QQC_r00_c07,17QQC,0,7,32617,771640,2300040,-78.3424,20.7334,Sur de Camagüey,train,0,Camagüey,198.9,289,197
+17QQD_r09_c07,17QQD,9,7,32617,771640,2307840,-78.3412,20.8038,Sur de Camagüey,train,0,Camagüey,13.2,19,13
+17QQD_r08_c07,17QQD,8,7,32617,771640,2318080,-78.3396,20.8963,Sur de Camagüey,train,1,Camagüey,919.6,1093,919
+17QQD_r07_c07,17QQD,7,7,32617,771640,2328320,-78.3379,20.9887,Sur de Camagüey,train,1,Camagüey,2025.3,2614,2012
+17QQE_r04_c07,17QQE,4,7,32617,771640,2459060,-78.3163,22.1686,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,211.5,1096,176
+17QQE_r03_c07,17QQE,3,7,32617,771640,2469300,-78.3145,22.2610,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,1.4,317,1
+17QQE_r02_c07,17QQE,2,7,32617,771640,2479540,-78.3128,22.3535,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,3.0,30,2
+17QQE_r01_c07,17QQE,1,7,32617,771640,2489780,-78.3110,22.4459,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,141.8,602,117
+17QQE_r00_c07,17QQE,0,7,32617,771640,2500020,-78.3092,22.5383,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,154.0,199,147
+17QQC_r02_c08,17QQC,2,8,32617,781880,2279560,-78.2475,20.5470,Sur de Camagüey,train,0,Camagüey,3.1,5,3
+17QQC_r01_c08,17QQC,1,8,32617,781880,2289800,-78.2459,20.6395,Sur de Camagüey,train,0,Camagüey,87.7,119,87
+17QQC_r00_c08,17QQC,0,8,32617,781880,2300040,-78.2442,20.7319,Sur de Camagüey,train,0,Camagüey,795.1,988,791
+17QQD_r09_c08,17QQD,9,8,32617,781880,2307840,-78.2429,20.8023,Sur de Camagüey,train,1,Camagüey,989.9,1187,988
+17QQD_r08_c08,17QQD,8,8,32617,781880,2318080,-78.2412,20.8947,Sur de Camagüey,train,1,Camagüey,2364.6,2861,2364
+17QQD_r07_c08,17QQD,7,8,32617,781880,2328320,-78.2395,20.9871,Sur de Camagüey,train,0,Camagüey,0.3,1,0
+17QQE_r04_c08,17QQE,4,8,32617,781880,2459060,-78.2171,22.1670,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,2.9,7,3
+17QQE_r02_c08,17QQE,2,8,32617,781880,2479540,-78.2134,22.3518,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,5.4,81,5
+17QQE_r01_c08,17QQE,1,8,32617,781880,2489780,-78.2116,22.4442,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,453.2,918,433
+17QQC_r02_c09,17QQC,2,9,32617,792120,2279560,-78.1494,20.5455,Sur de Camagüey,train,0,Camagüey,13.5,19,11
+17QQC_r01_c09,17QQC,1,9,32617,792120,2289800,-78.1477,20.6379,Sur de Camagüey,train,0,Camagüey,0.0,0,0
+17QQC_r00_c09,17QQC,0,9,32617,792120,2300040,-78.1460,20.7303,Sur de Camagüey,train,0,Camagüey,683.1,815,682
+17QQD_r09_c09,17QQD,9,9,32617,792120,2307840,-78.1446,20.8007,Sur de Camagüey,train,1,Camagüey,1799.2,2266,1793
+17QQD_r08_c09,17QQD,8,9,32617,792120,2318080,-78.1429,20.8931,Sur de Camagüey,train,0,Camagüey,0.6,24,1
+17QQE_r05_c09,17QQE,5,9,32617,792120,2448820,-78.1198,22.0729,Norte de Camagüey y Las Tunas,buffer,0,Ciego de Ávila,29.4,323,29
+17QQE_r04_c09,17QQE,4,9,32617,792120,2459060,-78.1179,22.1652,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,0.0,13,0
+17QQE_r03_c09,17QQE,3,9,32617,792120,2469300,-78.1160,22.2576,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,0.0,0,0
+17QQE_r02_c09,17QQE,2,9,32617,792120,2479540,-78.1141,22.3500,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,3.2,3,0
+17QQE_r01_c09,17QQE,1,9,32617,792120,2489780,-78.1122,22.4424,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,263.1,410,209
+17QRC_r03_c00,17QRC,3,0,32617,799980,2269320,-78.0759,20.4518,Sur de Camagüey,train,0,Camagüey,5.5,8,5
+17QRC_r02_c00,17QRC,2,0,32617,799980,2279560,-78.0741,20.5442,Sur de Camagüey,train,0,Camagüey,34.1,49,34
+17QRC_r01_c00,17QRC,1,0,32617,799980,2289800,-78.0723,20.6366,Sur de Camagüey,train,0,Camagüey,279.7,390,279
+17QRC_r00_c00,17QRC,0,0,32617,799980,2300040,-78.0706,20.7290,Sur de Camagüey,train,1,Camagüey,2081.1,2795,2061
+17QRD_r09_c00,17QRD,9,0,32617,799980,2307840,-78.0692,20.7994,Sur de Camagüey,train,0,Camagüey,0.0,0,0
+17QRE_r06_c00,17QRE,6,0,32617,799980,2438580,-78.0456,21.9791,Norte de Camagüey y Las Tunas,val,0,Camagüey,72.4,288,72
+17QRE_r05_c00,17QRE,5,0,32617,799980,2448820,-78.0437,22.0715,Norte de Camagüey y Las Tunas,buffer,0,Ciego de Ávila,99.5,627,99
+17QRE_r04_c00,17QRE,4,0,32617,799980,2459060,-78.0417,22.1639,Norte de Camagüey y Las Tunas,buffer,0,Camagüey,0.0,25,0
+17QRE_r03_c00,17QRE,3,0,32617,799980,2469300,-78.0398,22.2563,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Camagüey,171.9,501,166
+17QRE_r02_c00,17QRE,2,0,32617,799980,2479540,-78.0378,22.3487,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,190.3,452,167
+17QRE_r01_c00,17QRE,1,0,32617,799980,2489780,-78.0359,22.4410,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Ciego de Ávila,19.9,27,15
+17QRC_r03_c01,17QRC,3,1,32617,810220,2269320,-77.9778,20.4501,Sur de Camagüey,train,0,Camagüey,104.6,136,102
+17QRC_r02_c01,17QRC,2,1,32617,810220,2279560,-77.9760,20.5425,Sur de Camagüey,train,0,Camagüey,22.7,30,23
+17QRC_r01_c01,17QRC,1,1,32617,810220,2289800,-77.9742,20.6349,Sur de Camagüey,train,0,Camagüey,169.1,228,168
+17QRC_r00_c01,17QRC,0,1,32617,810220,2300040,-77.9723,20.7273,Sur de Camagüey,train,0,Camagüey,767.1,1117,743
+17QRE_r08_c01,17QRE,8,1,32617,810220,2418100,-77.9505,21.7925,Norte de Camagüey y Las Tunas,val,0,Camagüey,9.3,60,9
+17QRE_r07_c01,17QRE,7,1,32617,810220,2428340,-77.9485,21.8849,Norte de Camagüey y Las Tunas,val,0,Camagüey,824.7,1325,824
+17QRE_r06_c01,17QRE,6,1,32617,810220,2438580,-77.9465,21.9773,Norte de Camagüey y Las Tunas,val,0,Camagüey,76.1,243,76
+17QRE_r05_c01,17QRE,5,1,32617,810220,2448820,-77.9445,22.0697,Norte de Camagüey y Las Tunas,val,0,Camagüey,0.0,56,0
+17QRE_r04_c01,17QRE,4,1,32617,810220,2459060,-77.9426,22.1621,Norte de Camagüey y Las Tunas,buffer,0,Camagüey,0.1,162,0
+17QRE_r03_c01,17QRE,3,1,32617,810220,2469300,-77.9406,22.2544,Norte de Camagüey y Las Tunas,buffer,0,Camagüey,36.1,161,34
+17QRE_r02_c01,17QRE,2,1,32617,810220,2479540,-77.9385,22.3468,Norte de Sancti Spíritus y Ciego de Ávila,train,0,Camagüey,260.3,455,259
+17QRC_r04_c02,17QRC,4,2,32617,820460,2259080,-77.8816,20.3560,Sur de Camagüey,train,0,Camagüey,0.7,1,1
+17QRC_r03_c02,17QRC,3,2,32617,820460,2269320,-77.8798,20.4484,Sur de Camagüey,train,0,Camagüey,4.4,6,4
+17QRC_r02_c02,17QRC,2,2,32617,820460,2279560,-77.8779,20.5408,Sur de Camagüey,train,0,Camagüey,222.7,243,223
+17QRC_r01_c02,17QRC,1,2,32617,820460,2289800,-77.8760,20.6332,Sur de Camagüey,train,0,Camagüey,103.5,144,102
+17QRC_r00_c02,17QRC,0,2,32617,820460,2300040,-77.8741,20.7256,Sur de Camagüey,train,0,Camagüey,712.9,914,712
+18QTK_r02_c00,18QTK,2,0,32618,199980,2479540,-77.8632,22.3504,Norte de Camagüey y Las Tunas,buffer,0,Camagüey,96.0,253,93
+18QTK_r03_c00,18QTK,3,0,32618,199980,2469300,-77.8613,22.2580,Norte de Camagüey y Las Tunas,buffer,0,Camagüey,61.0,207,51
+18QTK_r04_c00,18QTK,4,0,32618,199980,2459060,-77.8595,22.1656,Norte de Camagüey y Las Tunas,val,0,Camagüey,20.2,236,13
+18QTK_r05_c00,18QTK,5,0,32618,199980,2448820,-77.8576,22.0733,Norte de Camagüey y Las Tunas,val,0,Camagüey,137.1,287,85
+18QTK_r06_c00,18QTK,6,0,32618,199980,2438580,-77.8557,21.9809,Norte de Camagüey y Las Tunas,val,0,Camagüey,577.8,1167,575
+18QTK_r07_c00,18QTK,7,0,32618,199980,2428340,-77.8539,21.8885,Norte de Camagüey y Las Tunas,val,0,Camagüey,802.2,1291,798
+18QTK_r08_c00,18QTK,8,0,32618,199980,2418100,-77.8521,21.7961,Norte de Camagüey y Las Tunas,val,1,Camagüey,1576.9,2190,1525
+17QRE_r08_c02,17QRE,8,2,32617,820460,2418100,-77.8515,21.7907,Norte de Camagüey y Las Tunas,val,0,Camagüey,0.0,0,0
+18QTH_r00_c00,18QTH,0,0,32618,199980,2300040,-77.8316,20.7307,Sur de Camagüey,train,1,Las Tunas,1453.6,1779,1450
+18QTH_r01_c00,18QTH,1,0,32618,199980,2289800,-77.8299,20.6382,Sur de Camagüey,train,0,Las Tunas,95.2,120,94
+18QTH_r02_c00,18QTH,2,0,32618,199980,2279560,-77.8282,20.5458,Sur de Camagüey,train,0,Camagüey,132.7,152,132
+18QTH_r04_c00,18QTH,4,0,32618,199980,2259080,-77.8248,20.3610,Golfo de Guacanayabo y delta del Cauto,buffer,0,Camagüey,3.7,4,4
+18QTK_r03_c01,18QTK,3,1,32618,210220,2469300,-77.7621,22.2598,Norte de Camagüey y Las Tunas,val,0,Camagüey,0.1,0,0
+18QTK_r04_c01,18QTK,4,1,32618,210220,2459060,-77.7603,22.1674,Norte de Camagüey y Las Tunas,val,0,Camagüey,129.2,186,112
+18QTK_r05_c01,18QTK,5,1,32618,210220,2448820,-77.7585,22.0750,Norte de Camagüey y Las Tunas,val,0,Camagüey,106.9,356,56
+18QTK_r06_c01,18QTK,6,1,32618,210220,2438580,-77.7567,21.9825,Norte de Camagüey y Las Tunas,val,0,Camagüey,49.2,234,38
+18QTK_r07_c01,18QTK,7,1,32618,210220,2428340,-77.7549,21.8901,Norte de Camagüey y Las Tunas,val,0,Camagüey,439.0,812,396
+18QTK_r08_c01,18QTK,8,1,32618,210220,2418100,-77.7531,21.7977,Norte de Camagüey y Las Tunas,val,0,Camagüey,757.5,1047,734
+18QTH_r00_c01,18QTH,0,1,32618,210220,2300040,-77.7334,20.7322,Sur de Camagüey,train,1,Las Tunas,1261.0,1898,1259
+18QTH_r01_c01,18QTH,1,1,32618,210220,2289800,-77.7317,20.6398,Sur de Camagüey,train,0,Las Tunas,28.1,54,28
+18QTH_r08_c01,18QTH,8,1,32618,210220,2218120,-77.7204,19.9928,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,4.8,6,5
+18QTH_r09_c01,18QTH,9,1,32618,210220,2207880,-77.7188,19.9004,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,510.1,651,487
+18QTG_r00_c01,18QTG,0,1,32618,210220,2200020,-77.7176,19.8295,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,277.3,375,267
+18QTK_r05_c02,18QTK,5,2,32618,220460,2448820,-77.6593,22.0766,Norte de Camagüey y Las Tunas,val,0,Camagüey,429.6,561,405
+18QTK_r06_c02,18QTK,6,2,32618,220460,2438580,-77.6576,21.9842,Norte de Camagüey y Las Tunas,val,0,Camagüey,548.1,1131,497
+18QTK_r07_c02,18QTK,7,2,32618,220460,2428340,-77.6559,21.8918,Norte de Camagüey y Las Tunas,val,0,Camagüey,744.1,1879,709
+18QTK_r08_c02,18QTK,8,2,32618,220460,2418100,-77.6542,21.7994,Norte de Camagüey y Las Tunas,val,0,Camagüey,545.8,848,543
+18QTK_r09_c02,18QTK,9,2,32618,220460,2407860,-77.6525,21.7069,Norte de Camagüey y Las Tunas,val,0,Camagüey,4.8,6,3
+18QTH_r00_c02,18QTH,0,2,32618,220460,2300040,-77.6351,20.7338,Sur de Camagüey,train,0,Las Tunas,707.9,946,706
+18QTH_r01_c02,18QTH,1,2,32618,220460,2289800,-77.6335,20.6414,Golfo de Guacanayabo y delta del Cauto,buffer,0,Las Tunas,18.9,35,19
+18QTH_r02_c02,18QTH,2,2,32618,220460,2279560,-77.6319,20.5489,Golfo de Guacanayabo y delta del Cauto,buffer,0,Las Tunas,87.7,115,88
+18QTH_r06_c02,18QTH,6,2,32618,220460,2238600,-77.6257,20.1792,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,12.4,14,11
+18QTH_r07_c02,18QTH,7,2,32618,220460,2228360,-77.6241,20.0867,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,318.7,430,316
+18QTH_r08_c02,18QTH,8,2,32618,220460,2218120,-77.6226,19.9943,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,446.2,565,445
+18QTH_r09_c02,18QTH,9,2,32618,220460,2207880,-77.6211,19.9019,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,1.4,2,1
+18QTK_r06_c03,18QTK,6,3,32618,230700,2438580,-77.5585,21.9858,Norte de Camagüey y Las Tunas,val,0,Camagüey,3.8,4,4
+18QTK_r07_c03,18QTK,7,3,32618,230700,2428340,-77.5568,21.8933,Norte de Camagüey y Las Tunas,val,0,Camagüey,733.8,1261,721
+18QTK_r08_c03,18QTK,8,3,32618,230700,2418100,-77.5552,21.8009,Norte de Camagüey y Las Tunas,val,0,Camagüey,277.4,738,256
+18QTK_r09_c03,18QTK,9,3,32618,230700,2407860,-77.5536,21.7085,Norte de Camagüey y Las Tunas,val,0,Camagüey,179.2,363,162
+18QTH_r00_c03,18QTH,0,3,32618,230700,2300040,-77.5369,20.7353,Golfo de Guacanayabo y delta del Cauto,buffer,0,Las Tunas,784.2,1031,784
+18QTH_r01_c03,18QTH,1,3,32618,230700,2289800,-77.5353,20.6428,Golfo de Guacanayabo y delta del Cauto,buffer,0,Las Tunas,302.1,456,302
+18QTH_r06_c03,18QTH,6,3,32618,230700,2238600,-77.5278,20.1806,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,1.1,3,1
+18QTH_r07_c03,18QTH,7,3,32618,230700,2228360,-77.5263,20.0882,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,222.0,286,204
+18QTK_r07_c04,18QTK,7,4,32618,240940,2428340,-77.4578,21.8948,Norte de Camagüey y Las Tunas,val,0,Camagüey,51.3,125,49
+18QTK_r08_c04,18QTK,8,4,32618,240940,2418100,-77.4562,21.8024,Norte de Camagüey y Las Tunas,val,1,Camagüey,1436.6,1982,1359
+18QTK_r09_c04,18QTK,9,4,32618,240940,2407860,-77.4547,21.7100,Norte de Camagüey y Las Tunas,val,0,Camagüey,255.3,465,203
+18QTJ_r00_c04,18QTJ,0,4,32618,240940,2400000,-77.4535,21.6390,Norte de Camagüey y Las Tunas,val,0,Camagüey,330.8,589,318
+18QTH_r00_c04,18QTH,0,4,32618,240940,2300040,-77.4386,20.7367,Golfo de Guacanayabo y delta del Cauto,test,1,Las Tunas,936.5,1277,906
+18QTH_r01_c04,18QTH,1,4,32618,240940,2289800,-77.4371,20.6442,Golfo de Guacanayabo y delta del Cauto,test,0,Las Tunas,525.6,683,522
+18QTH_r06_c04,18QTH,6,4,32618,240940,2238600,-77.4298,20.1820,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,397.6,501,396
+18QTH_r07_c04,18QTH,7,4,32618,240940,2228360,-77.4284,20.0895,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,1.0,2,1
+18QTK_r08_c05,18QTK,8,5,32618,251180,2418100,-77.3572,21.8039,Norte de Camagüey y Las Tunas,val,0,Camagüey,5.1,7,5
+18QTK_r09_c05,18QTK,9,5,32618,251180,2407860,-77.3557,21.7114,Norte de Camagüey y Las Tunas,val,0,Camagüey,110.4,154,94
+18QTJ_r00_c05,18QTJ,0,5,32618,251180,2400000,-77.3546,21.6405,Norte de Camagüey y Las Tunas,val,0,Camagüey,793.9,1485,789
+18QTJ_r01_c05,18QTJ,1,5,32618,251180,2389760,-77.3531,21.5480,Norte de Camagüey y Las Tunas,val,0,Camagüey,105.7,158,91
+18QTH_r00_c05,18QTH,0,5,32618,251180,2300040,-77.3403,20.7380,Golfo de Guacanayabo y delta del Cauto,test,1,Las Tunas,1070.6,1525,1069
+18QTH_r01_c05,18QTH,1,5,32618,251180,2289800,-77.3389,20.6456,Golfo de Guacanayabo y delta del Cauto,test,0,Las Tunas,106.5,143,106
+18QTH_r05_c05,18QTH,5,5,32618,251180,2248840,-77.3333,20.2758,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,20.3,29,15
+18QTH_r09_c05,18QTH,9,5,32618,251180,2207880,-77.3278,19.9060,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,163.3,226,150
+18QTG_r00_c05,18QTG,0,5,32618,251180,2200020,-77.3268,19.8350,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,13.0,20,13
+18QTK_r09_c06,18QTK,9,6,32618,261420,2407860,-77.2568,21.7128,Norte de Camagüey y Las Tunas,val,0,Camagüey,18.8,23,16
+18QTJ_r00_c06,18QTJ,0,6,32618,261420,2400000,-77.2557,21.6418,Norte de Camagüey y Las Tunas,val,0,Camagüey,778.4,1223,775
+18QTJ_r01_c06,18QTJ,1,6,32618,261420,2389760,-77.2543,21.5494,Norte de Camagüey y Las Tunas,val,0,Camagüey,535.4,651,522
+18QTJ_r02_c06,18QTJ,2,6,32618,261420,2379520,-77.2528,21.4569,Norte de Camagüey y Las Tunas,val,1,Camagüey,1423.5,1723,1414
+18QTH_r00_c06,18QTH,0,6,32618,261420,2300040,-77.2420,20.7394,Golfo de Guacanayabo y delta del Cauto,test,0,Las Tunas,741.7,1006,736
+18QTH_r01_c06,18QTH,1,6,32618,261420,2289800,-77.2407,20.6469,Golfo de Guacanayabo y delta del Cauto,test,1,Las Tunas,2782.3,3979,2781
+18QTH_r02_c06,18QTH,2,6,32618,261420,2279560,-77.2393,20.5544,Golfo de Guacanayabo y delta del Cauto,test,1,Granma,1347.6,1993,1338
+18QTH_r04_c06,18QTH,4,6,32618,261420,2259080,-77.2367,20.3695,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,97.9,134,98
+18QTH_r05_c06,18QTH,5,6,32618,261420,2248840,-77.2353,20.2771,Golfo de Guacanayabo y delta del Cauto,test,1,Granma,1093.1,1322,1088
+18QTH_r09_c06,18QTH,9,6,32618,261420,2207880,-77.2301,19.9072,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,232.3,312,221
+18QTK_r09_c07,18QTK,9,7,32618,271660,2407860,-77.1579,21.7141,Norte de Camagüey y Las Tunas,val,0,Camagüey,0.0,0,0
+18QTJ_r00_c07,18QTJ,0,7,32618,271660,2400000,-77.1568,21.6432,Norte de Camagüey y Las Tunas,val,0,Camagüey,149.5,278,141
+18QTJ_r01_c07,18QTJ,1,7,32618,271660,2389760,-77.1554,21.5507,Norte de Camagüey y Las Tunas,val,1,Camagüey,869.0,1172,856
+18QTJ_r02_c07,18QTJ,2,7,32618,271660,2379520,-77.1541,21.4582,Norte de Camagüey y Las Tunas,val,1,Camagüey,1567.3,2533,1561
+18QTH_r01_c07,18QTH,1,7,32618,271660,2289800,-77.1425,20.6481,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,775.7,2066,746
+18QTH_r02_c07,18QTH,2,7,32618,271660,2279560,-77.1412,20.5557,Golfo de Guacanayabo y delta del Cauto,test,1,Granma,4032.9,5254,3151
+18QTH_r03_c07,18QTH,3,7,32618,271660,2269320,-77.1399,20.4632,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,277.2,386,277
+18QTH_r04_c07,18QTH,4,7,32618,271660,2259080,-77.1386,20.3708,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,743.4,986,742
+18QTH_r05_c07,18QTH,5,7,32618,271660,2248840,-77.1373,20.2783,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,52.1,68,48
+18QTH_r09_c07,18QTH,9,7,32618,271660,2207880,-77.1323,19.9084,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,100.4,149,95
+18QTJ_r01_c08,18QTJ,1,8,32618,281900,2389760,-77.0566,21.5519,Norte de Camagüey y Las Tunas,val,0,Camagüey,25.8,79,23
+18QTJ_r02_c08,18QTJ,2,8,32618,281900,2379520,-77.0553,21.4595,Norte de Camagüey y Las Tunas,val,0,Las Tunas,404.1,541,364
+18QTJ_r03_c08,18QTJ,3,8,32618,281900,2369280,-77.0540,21.3670,Norte de Camagüey y Las Tunas,val,1,Las Tunas,922.3,1019,847
+18QTH_r01_c08,18QTH,1,8,32618,281900,2289800,-77.0442,20.6493,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,28.3,667,14
+18QTH_r02_c08,18QTH,2,8,32618,281900,2279560,-77.0430,20.5569,Golfo de Guacanayabo y delta del Cauto,test,1,Granma,3887.9,5278,3853
+18QTH_r03_c08,18QTH,3,8,32618,281900,2269320,-77.0418,20.4644,Golfo de Guacanayabo y delta del Cauto,test,1,Granma,2956.6,3817,2939
+18QTH_r04_c08,18QTH,4,8,32618,281900,2259080,-77.0405,20.3719,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,238.2,441,238
+18QTJ_r02_c09,18QTJ,2,9,32618,292140,2379520,-76.9565,21.4607,Norte de Camagüey y Las Tunas,val,0,Las Tunas,508.4,795,493
+18QTJ_r03_c09,18QTJ,3,9,32618,292140,2369280,-76.9553,21.3682,Norte de Camagüey y Las Tunas,val,1,Las Tunas,836.0,929,777
+18QTJ_r04_c09,18QTJ,4,9,32618,292140,2359040,-76.9541,21.2757,Norte de Camagüey y Las Tunas,val,0,Las Tunas,0.0,0,0
+18QTH_r02_c09,18QTH,2,9,32618,292140,2279560,-76.9448,20.5580,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,14.4,23,13
+18QTH_r03_c09,18QTH,3,9,32618,292140,2269320,-76.9436,20.4655,Golfo de Guacanayabo y delta del Cauto,test,0,Granma,0.0,0,0
+18QUJ_r02_c00,18QUJ,2,0,32618,300000,2379520,-76.8807,21.4615,Norte de Camagüey y Las Tunas,val,0,Las Tunas,62.5,83,39
+18QUJ_r03_c00,18QUJ,3,0,32618,300000,2369280,-76.8795,21.3691,Norte de Camagüey y Las Tunas,val,1,Las Tunas,1291.2,1552,1264
+18QUJ_r04_c00,18QUJ,4,0,32618,300000,2359040,-76.8784,21.2766,Norte de Camagüey y Las Tunas,val,1,Las Tunas,1553.2,1844,1550
+18QUJ_r03_c01,18QUJ,3,1,32618,310240,2369280,-76.7808,21.3702,Norte de Camagüey y Las Tunas,val,0,Las Tunas,772.5,966,767
+18QUJ_r04_c01,18QUJ,4,1,32618,310240,2359040,-76.7797,21.2777,Norte de Camagüey y Las Tunas,val,0,Las Tunas,267.6,430,219
+18QUJ_r03_c02,18QUJ,3,2,32618,320480,2369280,-76.6821,21.3712,Norte de Camagüey y Las Tunas,val,0,Las Tunas,62.5,93,62
+18QUJ_r04_c02,18QUJ,4,2,32618,320480,2359040,-76.6810,21.2787,Norte de Camagüey y Las Tunas,val,0,Las Tunas,155.9,296,133
+18QUJ_r04_c03,18QUJ,4,3,32618,330720,2359040,-76.5824,21.2796,Norte de Camagüey y Las Tunas,val,0,Las Tunas,828.4,1281,779
+18QUJ_r05_c03,18QUJ,5,3,32618,330720,2348800,-76.5814,21.1872,Norte de Camagüey y Las Tunas,val,0,Las Tunas,747.1,1078,739
+18QUH_r09_c03,18QUH,9,3,32618,330720,2207880,-76.5683,19.9143,Golfo de Guacanayabo y delta del Cauto,test,0,Santiago de Cuba,26.6,41,26
+18QUJ_r04_c04,18QUJ,4,4,32618,340960,2359040,-76.4837,21.2805,Norte de Camagüey y Las Tunas,val,0,Las Tunas,136.3,248,108
+18QUJ_r05_c04,18QUJ,5,4,32618,340960,2348800,-76.4828,21.1881,Norte de Camagüey y Las Tunas,val,1,Las Tunas,1695.4,2216,1665
+18QUH_r08_c04,18QUH,8,4,32618,340960,2218120,-76.4714,20.0076,Golfo de Guacanayabo y delta del Cauto,test,0,Santiago de Cuba,0.4,0,0
+18QUJ_r04_c05,18QUJ,4,5,32618,351200,2359040,-76.3850,21.2814,Norte de Camagüey y Las Tunas,val,0,Las Tunas,48.4,63,47
+18QUJ_r05_c05,18QUJ,5,5,32618,351200,2348800,-76.3841,21.1889,Norte de Camagüey y Las Tunas,val,0,Las Tunas,0.5,1,0
+18QUH_r08_c05,18QUH,8,5,32618,351200,2218120,-76.3735,20.0084,Golfo de Guacanayabo y delta del Cauto,buffer,0,Santiago de Cuba,59.7,83,59
+18QUH_r09_c05,18QUH,9,5,32618,351200,2207880,-76.3727,19.9159,Golfo de Guacanayabo y delta del Cauto,buffer,0,Santiago de Cuba,0.9,1,0
+18QUJ_r04_c06,18QUJ,4,6,32618,361440,2359040,-76.2863,21.2822,Norte de Camagüey y Las Tunas,val,0,Las Tunas,6.7,26,6
+18QUH_r08_c06,18QUH,8,6,32618,361440,2218120,-76.2756,20.0091,Norte de Holguín,train,0,Santiago de Cuba,67.7,85,49
+18QUJ_r06_c07,18QUJ,6,7,32618,371680,2338560,-76.1861,21.0979,Norte de Camagüey y Las Tunas,val,0,Holguín,98.3,144,95
+18QUH_r08_c07,18QUH,8,7,32618,371680,2218120,-76.1778,20.0098,Norte de Holguín,train,0,Santiago de Cuba,34.9,56,33
+18QUJ_r06_c08,18QUJ,6,8,32618,381920,2338560,-76.0876,21.0985,Norte de Camagüey y Las Tunas,buffer,0,Holguín,268.9,349,262
+18QUH_r08_c08,18QUH,8,8,32618,381920,2218120,-76.0799,20.0104,Norte de Holguín,train,0,Santiago de Cuba,5.2,10,5
+18QUJ_r06_c09,18QUJ,6,9,32618,392160,2338560,-75.9890,21.0991,Norte de Holguín,train,0,Holguín,263.0,347,248
+18QUH_r09_c09,18QUH,9,9,32618,392160,2207880,-75.9814,19.9185,Norte de Holguín,train,0,Santiago de Cuba,0.3,0,0
+18QVJ_r06_c00,18QVJ,6,0,32618,399960,2338560,-75.9139,21.0996,Norte de Holguín,train,0,Holguín,354.5,456,303
+18QVH_r08_c00,18QVH,8,0,32618,399960,2218120,-75.9074,20.0114,Norte de Holguín,train,0,Santiago de Cuba,171.9,251,165
+18QVJ_r06_c01,18QVJ,6,1,32618,410200,2338560,-75.8153,21.1001,Norte de Holguín,train,0,Holguín,49.6,71,24
+18QVJ_r08_c01,18QVJ,8,1,32618,410200,2318080,-75.8143,20.9150,Norte de Holguín,train,0,Holguín,50.7,67,50
+18QVJ_r09_c01,18QVJ,9,1,32618,410200,2307840,-75.8138,20.8225,Norte de Holguín,train,0,Holguín,304.5,375,304
+18QVH_r00_c01,18QVH,0,1,32618,410200,2300040,-75.8134,20.7521,Norte de Holguín,train,1,Holguín,1312.4,1559,1295
+18QVH_r01_c01,18QVH,1,1,32618,410200,2289800,-75.8129,20.6595,Norte de Holguín,train,0,Holguín,147.2,177,147
+18QVH_r08_c01,18QVH,8,1,32618,410200,2218120,-75.8096,20.0119,Norte de Holguín,train,0,Santiago de Cuba,15.5,23,14
+18QVJ_r06_c02,18QVJ,6,2,32618,420440,2338560,-75.7167,21.1005,Norte de Holguín,train,0,Holguín,39.9,144,37
+18QVJ_r08_c02,18QVJ,8,2,32618,420440,2318080,-75.7158,20.9155,Norte de Holguín,train,0,Holguín,812.5,1095,794
+18QVJ_r09_c02,18QVJ,9,2,32618,420440,2307840,-75.7154,20.8230,Norte de Holguín,train,0,Holguín,619.1,808,580
+18QVH_r00_c02,18QVH,0,2,32618,420440,2300040,-75.7151,20.7525,Norte de Holguín,train,0,Holguín,46.6,58,41
+18QVH_r01_c02,18QVH,1,2,32618,420440,2289800,-75.7146,20.6600,Norte de Holguín,train,0,Holguín,214.7,273,211
+18QVH_r08_c02,18QVH,8,2,32618,420440,2218120,-75.7117,20.0123,Norte de Holguín,train,0,Santiago de Cuba,2.3,8,2
+18QVH_r09_c02,18QVH,9,2,32618,420440,2207880,-75.7113,19.9198,Norte de Holguín,train,0,Santiago de Cuba,13.9,17,10
+18QVJ_r07_c03,18QVJ,7,3,32618,430680,2328320,-75.6178,21.0084,Norte de Holguín,train,0,Holguín,10.7,15,5
+18QVJ_r08_c03,18QVJ,8,3,32618,430680,2318080,-75.6174,20.9159,Norte de Holguín,train,0,Holguín,153.3,231,134
+18QVJ_r09_c03,18QVJ,9,3,32618,430680,2307840,-75.6170,20.8233,Norte de Holguín,train,0,Holguín,316.4,472,305
+18QVH_r00_c03,18QVH,0,3,32618,430680,2300040,-75.6167,20.7529,Norte de Holguín,train,1,Holguín,2117.7,2518,2097
+18QVH_r01_c03,18QVH,1,3,32618,430680,2289800,-75.6163,20.6603,Norte de Holguín,train,0,Holguín,138.0,186,131
+18QVH_r09_c03,18QVH,9,3,32618,430680,2207880,-75.6134,19.9201,Norte de Holguín,train,0,Santiago de Cuba,4.2,5,4
+18QVJ_r09_c04,18QVJ,9,4,32618,440920,2307840,-75.5186,20.8237,Norte de Holguín,train,0,Holguín,6.0,6,0
+18QVH_r00_c04,18QVH,0,4,32618,440920,2300040,-75.5183,20.7532,Norte de Holguín,train,0,Holguín,203.5,376,143
+18QVH_r01_c04,18QVH,1,4,32618,440920,2289800,-75.5180,20.6607,Norte de Holguín,train,0,Holguín,297.8,415,182
+18QVH_r09_c04,18QVH,9,4,32618,440920,2207880,-75.5156,19.9204,Norte de Holguín,train,0,Santiago de Cuba,9.0,15,5
+18QVG_r00_c04,18QVG,0,4,32618,440920,2200020,-75.5154,19.8494,Norte de Holguín,train,0,Santiago de Cuba,2.9,3,0
+18QVH_r00_c05,18QVH,0,5,32618,451160,2300040,-75.4200,20.7535,Norte de Holguín,train,0,Holguín,493.0,789,464
+18QVH_r01_c05,18QVH,1,5,32618,451160,2289800,-75.4197,20.6609,Norte de Holguín,train,0,Holguín,186.4,262,177
+18QVH_r09_c05,18QVH,9,5,32618,451160,2207880,-75.4177,19.9207,Norte de Holguín,train,0,Santiago de Cuba,38.4,49,23
+18QVH_r00_c06,18QVH,0,6,32618,461400,2300040,-75.3216,20.7537,Norte de Holguín,train,0,Holguín,95.3,111,47
+18QVH_r01_c06,18QVH,1,6,32618,461400,2289800,-75.3214,20.6611,Norte de Holguín,train,1,Holguín,948.7,1157,878
+18QVH_r09_c06,18QVH,9,6,32618,461400,2207880,-75.3199,19.9209,Norte de Holguín,train,0,Guantánamo,0.0,0,0
+18QVG_r00_c06,18QVG,0,6,32618,461400,2200020,-75.3198,19.8499,Norte de Holguín,train,0,Guantánamo,37.7,50,37
+18QVH_r00_c07,18QVH,0,7,32618,471640,2300040,-75.2233,20.7538,Norte de Holguín,train,0,Holguín,110.9,233,88
+18QVH_r01_c07,18QVH,1,7,32618,471640,2289800,-75.2231,20.6613,Norte de Holguín,train,1,Holguín,1088.9,1479,974
+18QVH_r08_c07,18QVH,8,7,32618,471640,2218120,-75.2222,20.0136,Norte de Holguín,train,0,Guantánamo,30.5,41,26
+18QVH_r09_c07,18QVH,9,7,32618,471640,2207880,-75.2221,19.9210,Norte de Holguín,train,0,Guantánamo,148.6,192,139
+18QVH_r01_c08,18QVH,1,8,32618,481880,2289800,-75.1248,20.6614,Norte de Holguín,train,1,Holguín,1255.1,1698,1189
+18QVH_r07_c08,18QVH,7,8,32618,481880,2228360,-75.1244,20.1062,Norte de Holguín,train,0,Guantánamo,32.8,124,32
+18QVH_r08_c08,18QVH,8,8,32618,481880,2218120,-75.1243,20.0137,Norte de Holguín,train,0,Guantánamo,740.3,919,700
+18QVH_r09_c08,18QVH,9,8,32618,481880,2207880,-75.1242,19.9211,Norte de Holguín,train,0,Guantánamo,292.9,397,263
+18QVH_r00_c09,18QVH,0,9,32618,492120,2300040,-75.0265,20.7540,Norte de Holguín,train,0,Holguín,14.4,19,14
+18QVH_r01_c09,18QVH,1,9,32618,492120,2289800,-75.0265,20.6614,Norte de Holguín,train,0,Holguín,510.8,721,507
+18QVH_r09_c09,18QVH,9,9,32618,492120,2207880,-75.0264,19.9212,Norte de Holguín,train,0,Guantánamo,91.6,106,58
+18QWH_r08_c00,18QWH,8,0,32618,499980,2218120,-74.9512,20.0137,Norte de Holguín,train,0,Guantánamo,21.6,30,19
+18QWH_r01_c00,18QWH,1,0,32618,499980,2289800,-74.9510,20.6614,Norte de Holguín,train,0,Holguín,519.2,777,518
+18QWH_r08_c01,18QWH,8,1,32618,510220,2218120,-74.8533,20.0137,Norte de Holguín,train,0,Guantánamo,18.6,39,12
+18QWH_r02_c01,18QWH,2,1,32618,510220,2279560,-74.8528,20.5689,Norte de Holguín,train,0,Holguín,4.6,7,3
+18QWH_r01_c01,18QWH,1,1,32618,510220,2289800,-74.8527,20.6614,Norte de Holguín,train,0,Holguín,243.5,370,198
+18QWH_r02_c02,18QWH,2,2,32618,520460,2279560,-74.7546,20.5687,Norte de Holguín,train,1,Holguín,834.5,1074,757
+18QWH_r01_c02,18QWH,1,2,32618,520460,2289800,-74.7544,20.6613,Norte de Holguín,train,0,Holguín,379.1,460,372
+18QWH_r08_c03,18QWH,8,3,32618,530700,2218120,-74.6575,20.0134,Norte de Holguín,train,0,Guantánamo,1.6,7,1
+18QWH_r03_c03,18QWH,3,3,32618,530700,2269320,-74.6565,20.4761,Norte de Holguín,train,0,Guantánamo,145.3,169,123
+18QWH_r02_c03,18QWH,2,3,32618,530700,2279560,-74.6563,20.5686,Norte de Holguín,train,0,Guantánamo,224.1,284,224
+18QWH_r04_c04,18QWH,4,4,32618,540940,2259080,-74.5586,20.3833,Norte de Holguín,train,0,Guantánamo,51.4,59,35
+18QWH_r03_c04,18QWH,3,4,32618,540940,2269320,-74.5583,20.4758,Norte de Holguín,train,0,Guantánamo,8.4,14,5
+18QWH_r05_c05,18QWH,5,5,32618,551180,2248840,-74.4608,20.2905,Norte de Holguín,train,0,Guantánamo,36.6,42,24
+18QWH_r04_c05,18QWH,4,5,32618,551180,2259080,-74.4605,20.3830,Norte de Holguín,train,0,Guantánamo,6.8,8,4
+18QWH_r05_c06,18QWH,5,6,32618,561420,2248840,-74.3627,20.2902,Norte de Holguín,train,0,Guantánamo,13.5,21,10

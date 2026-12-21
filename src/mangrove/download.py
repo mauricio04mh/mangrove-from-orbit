@@ -126,4 +126,4 @@ def fetch_zip_members(url, names, dest_dir):
 
 def s2_items(**search):
     """Sentinel-2 L2A Collection 1 items from Earth Search."""
-    return list(Client.open(EARTH_SEARCH).search(collections=[S2_COLLECTION], **search).items())
+    return list(Client.open(EARTH_SEARCH, timeout=60).search(collections=[S2_COLLECTION], **search).items())
