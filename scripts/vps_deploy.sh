@@ -47,6 +47,9 @@ if [ ! -d "$REMOTE_DIR/.git" ]; then
   git clone --branch "$BRANCH" "$REPO" "$REMOTE_DIR"
 fi
 cd "$REMOTE_DIR"
+git fetch origin "$BRANCH" --quiet
+git reset --hard "origin/$BRANCH" --quiet
+sudo docker rm -f "$IMAGE" >/dev/null 2>&1 || true
 sudo docker build -t "$IMAGE" .
 mkdir -p data/processed/composites data/interim
 REMOTE

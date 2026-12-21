@@ -36,6 +36,12 @@ if [ ! -d "$DIR/.git" ]; then
 fi
 cd "$DIR"
 
+# Si ya se había corrido antes (por ejemplo para recoger un arreglo), trae lo último y no choques
+# con el contenedor de la corrida anterior.
+git fetch origin "$BRANCH" --quiet
+git reset --hard "origin/$BRANCH" --quiet
+sudo docker rm -f own-composites >/dev/null 2>&1 || true
+
 echo "==> Construyendo la imagen (unos 2 minutos)..."
 sudo docker build -t own-composites .
 mkdir -p data/processed/composites data/interim
