@@ -53,8 +53,35 @@ incompleto.
 Los compuestos no van al repositorio (`data/processed/` está en `.gitignore`): se comparten como un zip que se
 descomprime en la raíz del repo.
 
-## Resultado de 2019-20
+## Resultados
 
-49 de 49 bloques, 0,36 GB. Todos con 4 fechas; cada fecha elegida está limpia en el 93 % o más del bloque, y al menos el
-99,8 % de los píxeles de cada bloque tiene 2 o más fechas limpias (como mucho el 0,02 % se queda sin ninguna). Las
-fechas caen sobre todo en noviembre-diciembre de 2019 y en abril de 2020.
+Las tres temporadas están completas: 147 compuestos (49 bloques × 3), unos 1,1 GB. Todos los bloques tienen 4 fechas.
+Detalle por bloque en `reports/tables/composites_qc.csv`.
+
+| Temporada | Escenas por bloque | Fecha elegida menos limpia | Peor bloque: píxeles sin fecha limpia | Peor bloque: píxeles con 2+ fechas |
+|---|---|---|---|---|
+| 2017-18 | 7–17 | 7 % del bloque | 7,1 % | 69,2 % |
+| 2019-20 | 35–73 | 93 % | 0,02 % | 99,8 % |
+| 2024-25 | 39–75 | 94 % | 0,3 % | 98,9 % |
+
+2019-20 y 2024-25 salen casi sin huecos. Las fechas de 2019-20 caen sobre todo en noviembre-diciembre de 2019 y en abril
+de 2020; las de 2024-25, en noviembre de 2024 y de enero a marzo de 2025.
+
+### 2017-18: menos escenas, usar `clear_dates`
+
+En 2017-18 el catálogo tiene muchas menos escenas (7 por bloque en el tile `17QQE`, 15–17 en los demás), así que a
+veces hay que usar fechas con bastantes nubes; las nubes se enmascaran píxel a píxel, de modo que esas fechas solo
+aportan donde está despejado. 41 de los 49 bloques tienen menos del 0,5 % de píxeles sin fecha limpia, pero cuatro
+bloques de la región norte quedan peor:
+
+| Bloque | Zona | Uso | Sin fecha limpia | Con una sola fecha |
+|---|---|---|---|---|
+| `17QPE_r02_c09` | Cayos de Santa María y Caguanes | train | 7,1 % | 17,2 % |
+| `17QPE_r02_c08` | Cayos de Santa María y Caguanes | train | 4,4 % | 26,4 % |
+| `17QQE_r00_c04` | Jardines del Rey | test | 2,3 % | 9,2 % |
+| `17QQE_r03_c03` | Gran Humedal del Norte de Ciego de Ávila | train | 1,1 % | 12,3 % |
+
+Un píxel sin fecha limpia no tiene dato. Uno con una sola fecha no tiene mediana que filtre las nubes que la SCL no
+detecta, así que puede traer restos. Para la evolución (etapa 5) y la salud (etapa 6), que comparan años, conviene
+descartar o marcar en 2017-18 los píxeles con `clear_dates` < 2 antes de comparar; si no, en estos bloques pueden
+aparecer cambios falsos debidos a nubes, justo en la región afectada por el huracán Irma.
