@@ -68,11 +68,14 @@ def _blocks(path):
 @lru_cache(maxsize=None)
 def _counted(block_id, path):
     blocks = _blocks(path)
-    return owned(blocks[block_id], list(blocks.values()))
+    out = owned(blocks[block_id], list(blocks.values()))
+    out.setflags(write=False)  # every call gets this same array: changing it in place would change it for all
+    return out
 
 
 def counted(block_id):
-    """owned() for a block of blocks.csv, among all of them: True where a place counts in this block."""
+    """owned() for a block of blocks.csv, among all of them: True where a place counts in this block. The array is
+    read-only, as it is shared by every call; copy it to change it."""
     return _counted(block_id, paths.BLOCKS_CSV)
 
 
