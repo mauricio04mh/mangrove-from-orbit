@@ -16,6 +16,8 @@ python scripts/rf_train.py     # validación cruzada, modelo y umbral (unos 40 m
 python scripts/rf_predict.py   # mapas 2019-20 de los 49 bloques (minutos)
 python scripts/rf_test.py      # puntuación en test y áreas por zona y región
 python scripts/rf_predict.py --season 2024-25   # el mismo modelo sobre otra temporada, si están sus compuestos
+python scripts/rf_predict.py --season 2017-18
+python scripts/rf_test.py      # otra vez, para la tabla de áreas por temporada
 ```
 
 Cada script salta lo que ya está hecho con el modelo actual, así que se puede volver a ejecutar tras una interrupción.
@@ -133,6 +135,24 @@ manglar sin marcar, pero marca de más.
 61.877 ha de la etiqueta, 69.248 de GMW, 74.128 de WorldCover y 81.500 de cualquiera de los dos. En las zonas de test,
 26.702 ha frente a 16.578 de la etiqueta. En val, en cambio, marca menos que la etiqueta (7.707 frente a 8.394 ha).
 
+### Otras temporadas
+
+El mismo modelo, con su umbral de 2019-20, mapea 2017-18 y 2024-25 a partir de sus propios compuestos (la
+elevación es la misma en todas). `rf_area_by_season.csv` compara las áreas con GMW v4.1 de 2018, 2020 y 2025 sobre
+los píxeles comparables: los que cuentan una vez y tienen datos y al menos 2 fechas limpias en las tres temporadas
+(el 96,8 %; el 93,2 % en el norte, por 2017-18):
+
+| Región | RF 2017-18 | RF 2019-20 | RF 2024-25 | GMW 2018 | GMW 2020 | GMW 2025 |
+|---|---|---|---|---|---|---|
+| Ciénaga de Zapata | 43.399 | 43.743 | 49.606 | 35.682 | 35.724 | 35.607 |
+| Norte de Sancti Spíritus y Ciego de Ávila | 47.092 | 37.526 | 38.059 | 27.615 | 26.882 | 28.174 |
+
+GMW apenas cambia (±5 %), y el bosque sí: +13 % en Zapata en 2024-25 (+43 % en val) y +25 % en el norte en
+2017-18 (+40 % en Gran Humedal). No parecen cambios del manglar: el huracán Irma dañó la costa norte en septiembre
+de 2017, así que en 2017-18 cabría esperar menos manglar allí, no más. Lo más probable es que el bosque responda a
+diferencias entre los compuestos (sus fechas, el estado de la vegetación) y que el umbral bajo las amplifique. Así
+como están, estos mapas no sirven para medir el cambio.
+
 ### Primera versión: validación cruzada en las tres zonas de entrenamiento
 
 Con las tres zonas de entrenamiento solas (dos del norte y una de Zapata), la validación cruzada eligió 50 árboles,
@@ -168,7 +188,8 @@ Por eso la versión final elige con cuatro zonas, dos de cada región.
 - La etiqueta es el acuerdo entre GMW y WorldCover, y WorldCover se clasificó con imágenes Sentinel-2 de 2020 como
   estas: las puntuaciones miden el acuerdo con esos mapas, no la exactitud en el terreno, que miden los puntos de
   validación de la etapa 7.
-- La elevación es de 2011–2015 y no cambia entre temporadas: puede ocultar pérdidas de manglar en los mapas de otros
-  años.
+- **Los mapas de otras temporadas no sirven para medir el cambio** tal como están: el área del bosque varía entre
+  temporadas un 13–25 % por región (hasta un 43 % en una zona) donde GMW se mantiene (ver Otras temporadas). Además,
+  la elevación es de 2011–2015 y no cambia entre temporadas: puede ocultar pérdidas de manglar.
 - En 2017-18 hubo pocas fechas limpias en algunos bloques: `docs/composites.md` aconseja descartar los píxeles con
   menos de 2 antes de comparar temporadas.
