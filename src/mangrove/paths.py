@@ -33,6 +33,11 @@ def composite_path(season, block_id):
     return COMPOSITES / season / f"{block_id}.tif"
 
 
+def prediction_path(model, season, block_id):
+    """Map of one block made by a model ("rf", "unet") from the composite of a season."""
+    return PREDICTIONS / model / season / f"{block_id}.tif"
+
+
 def dem_path(block_id):
     """Elevation of one block (Copernicus DEM GLO-30, scripts/dem.py)."""
     return DEM / f"{block_id}.tif"

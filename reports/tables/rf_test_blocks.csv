@@ -1,0 +1,40 @@
+block_id,zone,method,tn,fp,fn,tp
+17QME_r04_c01,Zapata: costa sur y bahía de Cochinos,rf,833599,26384,29,158828
+17QME_r04_c01,Zapata: costa sur y bahía de Cochinos,mvi,766960,93023,4057,154800
+17QME_r04_c01,Zapata: costa sur y bahía de Cochinos,ndvi,842874,17109,19438,139419
+17QME_r04_c02,Zapata: costa sur y bahía de Cochinos,rf,710042,73916,61,223888
+17QME_r04_c02,Zapata: costa sur y bahía de Cochinos,mvi,615128,168830,9400,214549
+17QME_r04_c02,Zapata: costa sur y bahía de Cochinos,ndvi,757562,26396,60573,163376
+17QME_r04_c03,Zapata: costa sur y bahía de Cochinos,rf,655724,92484,45,248754
+17QME_r04_c03,Zapata: costa sur y bahía de Cochinos,mvi,591540,156668,12130,236669
+17QME_r04_c03,Zapata: costa sur y bahía de Cochinos,ndvi,714277,33931,71869,176930
+17QME_r05_c03,Zapata: costa sur y bahía de Cochinos,rf,872648,6598,47,128928
+17QME_r05_c03,Zapata: costa sur y bahía de Cochinos,mvi,876909,2337,14994,113981
+17QME_r05_c03,Zapata: costa sur y bahía de Cochinos,ndvi,878674,572,53749,75226
+17QME_r04_c04,Zapata: costa sur y bahía de Cochinos,rf,774086,128950,16,108192
+17QME_r04_c04,Zapata: costa sur y bahía de Cochinos,mvi,775206,127830,3469,104739
+17QME_r04_c04,Zapata: costa sur y bahía de Cochinos,ndvi,834967,68069,29880,78328
+17QME_r05_c04,Zapata: costa sur y bahía de Cochinos,rf,1007532,2302,12,31173
+17QME_r05_c04,Zapata: costa sur y bahía de Cochinos,mvi,1008609,1225,3605,27580
+17QME_r05_c04,Zapata: costa sur y bahía de Cochinos,ndvi,994224,15610,15492,15693
+17QME_r04_c05,Zapata: costa sur y bahía de Cochinos,rf,749794,78935,189,162560
+17QME_r04_c05,Zapata: costa sur y bahía de Cochinos,mvi,728028,100701,3609,159140
+17QME_r04_c05,Zapata: costa sur y bahía de Cochinos,ndvi,792211,36518,59397,103352
+17QME_r05_c05,Zapata: costa sur y bahía de Cochinos,rf,975944,14926,8,34528
+17QME_r05_c05,Zapata: costa sur y bahía de Cochinos,mvi,987126,3744,2626,31910
+17QME_r05_c05,Zapata: costa sur y bahía de Cochinos,ndvi,986680,4190,7988,26548
+17QME_r04_c07,Zapata: costa sur y bahía de Cochinos,rf,806548,84385,3181,93543
+17QME_r04_c07,Zapata: costa sur y bahía de Cochinos,mvi,804988,85945,10731,85993
+17QME_r04_c07,Zapata: costa sur y bahía de Cochinos,ndvi,744064,146869,36199,60525
+17QME_r05_c07,Zapata: costa sur y bahía de Cochinos,rf,940231,53188,1,24660
+17QME_r05_c07,Zapata: costa sur y bahía de Cochinos,mvi,971692,21727,1597,23064
+17QME_r05_c07,Zapata: costa sur y bahía de Cochinos,ndvi,980221,13198,5569,19092
+17QQE_r00_c02,Norte: Jardines del Rey,rf,945742,1544,869,86094
+17QQE_r00_c02,Norte: Jardines del Rey,mvi,946854,432,51188,35775
+17QQE_r00_c02,Norte: Jardines del Rey,ndvi,947280,6,82012,4951
+17QQE_r00_c03,Norte: Jardines del Rey,rf,751961,5098,1980,220812
+17QQE_r00_c03,Norte: Jardines del Rey,mvi,755863,1196,121226,101566
+17QQE_r00_c03,Norte: Jardines del Rey,ndvi,757024,35,213082,9710
+17QQE_r00_c04,Norte: Jardines del Rey,rf,803633,57920,368,129070
+17QQE_r00_c04,Norte: Jardines del Rey,mvi,853062,8491,31216,98222
+17QQE_r00_c04,Norte: Jardines del Rey,ndvi,860399,1154,100180,29258
