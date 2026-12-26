@@ -113,6 +113,18 @@ def block_features(block_id, season=SEASON, names=FEATURES):
     return out
 
 
+def sample_features(bands, spatial, names=FEATURES):
+    """Features of drawn pixels (scripts/rf_samples.py), pixels x names as scikit-learn wants them, from their bands
+    (pixels x BANDS) and their SPATIAL_FEATURES (pixels x 4), which block_features() gave when they were drawn."""
+    unknown = [n for n in names if n not in ALL_FEATURES]
+    if unknown:
+        raise ValueError(f"unknown features {unknown}; they are among {ALL_FEATURES}")
+    spectral = [n for n in names if n in FEATURES]
+    columns = dict(zip(spectral, features(np.asarray(bands).T, spectral))) if spectral else {}
+    columns.update((n, spatial[:, SPATIAL_FEATURES.index(n)]) for n in names if n in SPATIAL_FEATURES)
+    return np.column_stack([columns[n] for n in names]).astype("float32", copy=False)
+
+
 def mangrove_probability(model, x):
     """Probability of mangrove (label 1) that a fitted forest gives each row of x (pixels x features), the same in
     every run. A forest's predict_proba on several cores adds the trees up in the order they finish, so the last bit

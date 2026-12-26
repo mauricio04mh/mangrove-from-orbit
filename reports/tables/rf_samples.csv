@@ -1,0 +1,13 @@
+sample,stratum,labelled,drawn
+train,mangrove,3530952,200000
+train,near_mangrove,4157331,90000
+train,vegetation,9451386,70000
+train,other,7977720,40000
+zones,mangrove,3530952,213497
+zones,near_mangrove,4157331,262017
+zones,vegetation,9451386,532188
+zones,other,7977720,492298
+val,mangrove,839379,112977
+val,near_mangrove,1352533,182323
+val,vegetation,1596533,216425
+val,other,3617003,488275
