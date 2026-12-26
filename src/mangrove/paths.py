@@ -10,6 +10,7 @@ PROCESSED = ROOT / "data" / "processed"  # what one stage hands to the next
 BLOCKS_CSV = PROCESSED / "blocks.csv"
 LABELS = PROCESSED / "labels"
 COMPOSITES = PROCESSED / "composites"
+DEM = PROCESSED / "dem"
 PATCHES = PROCESSED / "patches"
 PREDICTIONS = PROCESSED / "predictions"
 CHANGE = PROCESSED / "change"
@@ -29,3 +30,8 @@ def label_path(layer, block_id):
 def composite_path(season, block_id):
     """Composite of one block for a dry season: "2017-18", "2019-20" or "2024-25"."""
     return COMPOSITES / season / f"{block_id}.tif"
+
+
+def dem_path(block_id):
+    """Elevation of one block (Copernicus DEM GLO-30, scripts/dem.py)."""
+    return DEM / f"{block_id}.tif"
