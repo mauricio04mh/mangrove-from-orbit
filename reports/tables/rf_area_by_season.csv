@@ -1,0 +1,11 @@
+region,zone,split,blocks,comparable_pct,rf_2017-18_ha,rf_2019-20_ha,rf_2024-25_ha,gmw_2018_ha,gmw_2020_ha,gmw_2025_ha
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,98.4,13120,15237,16433,13340,13325,13280
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,100.0,8223,7707,11050,9358,9259,9372
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,100.0,22056,20799,22123,12984,13139,12955
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,89.9,8994,8010,8051,5267,4850,5284
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,94.4,31585,22617,23241,18557,18521,18810
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,99.2,1795,1884,1810,1140,975,1086
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,92.5,4718,5014,4957,2651,2536,2994
+Ciénaga de Zapata,Total,,28,99.4,43399,43743,49606,35682,35724,35607
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,93.2,47092,37526,38059,27615,26882,28174
+,Total,,49,96.8,90492,81268,87665,63297,62606,63781
