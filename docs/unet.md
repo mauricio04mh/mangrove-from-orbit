@@ -95,6 +95,11 @@ interpretable si algo sale mal con la red.
 de manglar frente a 26.302 del Random Forest, 16.578 de la etiqueta y 17.312 de GMW — los dos modelos sobrestiman por
 igual frente a la etiqueta, como ya se sabía del Random Forest.
 
+`reports/figures/unet_examples.png` (`scripts/unet_examples.py`) muestra los tres bloques con más manglar de cada
+zona de test, etiqueta y los dos mapas uno al lado del otro (verde acierto, naranja falso positivo, magenta falso
+negativo): se ve a simple vista que el Random Forest sobre-marca sobre todo en la franja costera, donde el U-Net es
+más conservador, aunque con algo más de ruido disperso (sobre todo falsos negativos) en los bloques de cayos.
+
 ### Otras temporadas
 
 El mismo modelo, con su umbral de 2019-20, mapea 2017-18 y 2024-25 a partir de sus propios compuestos (la elevación es
