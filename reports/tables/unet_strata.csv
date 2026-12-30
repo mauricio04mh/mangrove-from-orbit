@@ -1,0 +1,9 @@
+model,stratum,pixels,mapped_as_mangrove,share_of_false_positives
+unet,mangrove,1657836,0.9834,0.0
+unet,near_mangrove,3085421,0.121,0.6996
+unet,vegetation,2058466,0.0773,0.2983
+unet,other,6310227,0.0002,0.0021
+rf,mangrove,1657836,0.9955,0.0
+rf,near_mangrove,3085421,0.1213,0.6346
+rf,vegetation,2058466,0.103,0.3596
+rf,other,6310227,0.0005,0.0058

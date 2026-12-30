@@ -113,6 +113,29 @@ zona de test, etiqueta y los dos mapas uno al lado del otro (verde acierto, nara
 negativo): se ve a simple vista que el Random Forest sobre-marca sobre todo en la franja costera, donde el U-Net es
 más conservador, aunque con algo más de ruido disperso (sobre todo falsos negativos) en los bloques de cayos.
 
+### Dónde se equivoca cada uno
+
+`scripts/unet_strata.py` reparte los píxeles de test en los mismos cuatro estratos que usa `scripts/rf_samples.py`
+(manglar, cerca-del-manglar, vegetación, resto) y mira qué parte de los falsos positivos de cada modelo cae en cada
+uno (`reports/tables/unet_strata.csv`):
+
+| Estrato | U-Net mapea como manglar | RF mapea como manglar | % de los FP del U-Net | % de los FP del RF |
+|---|---|---|---|---|
+| manglar (exhaustividad) | 98,3 % | 99,5 % | — | — |
+| cerca del manglar | 12,1 % | 12,1 % | 70,0 % | 63,5 % |
+| vegetación | 7,7 % | 10,3 % | 29,8 % | 36,0 % |
+| resto (agua, suelo, etc.) | 0,0 % | 0,1 % | 0,2 % | 0,6 % |
+
+Los dos modelos cometen casi el mismo error en el borde del manglar (12,1 % mapeado en ambos, prácticamente idéntico)
+— ninguno distingue mejor que el otro el canal, el fango o la vegetación justo al lado del manglar real. La
+diferencia está en la **vegetación densa más alejada** (bosque, pastizal, cultivos con NDVI alto): ahí el Random
+Forest confunde más (10,3 % mapeado) que el U-Net (7,7 %). Esto explica de dónde sale la ventaja del U-Net, no solo
+que existe: probablemente porque mira el contexto espacial de todo un recorte, el U-Net distingue mejor la textura y
+la forma de un parche de manglar frente a una zona de vegetación similar en reflectancia, algo que el Random Forest,
+clasificando píxel por píxel, no puede aprovechar igual de bien aunque tenga variables espaciales (elevación,
+distancia al agua). A cambio, el U-Net deja escapar un poco más de manglar real (exhaustividad 98,3 % contra 99,5 %
+del RF) — un balance distinto, no un modelo estrictamente mejor en todo.
+
 ### Otras temporadas
 
 El mismo modelo, con su umbral de 2019-20, mapea 2017-18 y 2024-25 a partir de sus propios compuestos (la elevación es
