@@ -40,6 +40,7 @@ from functools import partial
 
 import numpy as np
 
+from mangrove.change import counts
 from mangrove.dataset import SEASON, SEASONS, load_blocks
 from mangrove.evolution import GMW_OF, check_maps, grouped, ha, load, map_threshold, pct, sum_of, write_table
 
@@ -70,19 +71,13 @@ def calibrate(hist, model_threshold):
 
 
 def tally(block_id, region, thresholds):
-    """Per version and pair of seasons, the pixels of a block: stable mangrove, gain, loss, gain also in GMW, loss
-    also in GMW, GMW stable mangrove, GMW gain, GMW loss, and change where GMW has none."""
+    """Per version and pair of seasons, mangrove.change.counts of a block."""
     comparable, prob, gmw = load(block_id)
     out = {}
     for v in VERSIONS:
-        m = {s: comparable & (prob[MODEL, s] >= thresholds[v, region][s]) for s in SEASONS}
+        m = {s: prob[MODEL, s] >= thresholds[v, region][s] for s in SEASONS}
         for a, b in SEASON_PAIRS:
-            ga, gb = gmw[GMW_OF[a]], gmw[GMW_OF[b]]
-            gain, loss = comparable & ~m[a] & m[b], comparable & m[a] & ~m[b]
-            gmw_gain, gmw_loss = comparable & ~ga & gb, comparable & ga & ~gb
-            out[v, a, b] = np.array([(m[a] & m[b]).sum(), gain.sum(), loss.sum(), (gain & gmw_gain).sum(),
-                                     (loss & gmw_loss).sum(), (comparable & ga & gb).sum(), gmw_gain.sum(),
-                                     gmw_loss.sum(), ((gain | loss) & comparable & (ga == gb)).sum()])
+            out[v, a, b] = counts(m[a], m[b], gmw[GMW_OF[a]], gmw[GMW_OF[b]], comparable)
     return out
 
 

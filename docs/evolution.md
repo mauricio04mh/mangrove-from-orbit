@@ -10,7 +10,8 @@ Steps:
    season the models learnt from? And what change does GMW itself see? (this page, below)
 2. **Raw change** (`scripts/evolution_change.py`): cross the maps pixel by pixel into stable, gain and loss, with the
    model's threshold and with a threshold per season that takes out the drift found in step 1 (this page, below).
-3. Filter false changes: high probability on both sides of a change, and an HMM decoded with Viterbi.
+3. **Filter false changes** (`scripts/evolution_filters.py`, `src/mangrove/change.py`): clear probability on both
+   sides of a change, and an HMM decoded with Viterbi (this page, below).
 4. Change tables by zone, compared with the GMW trend, and the maps.
 
 ## Run
@@ -20,9 +21,11 @@ After mapping every season with both models (`scripts/unet_predict.py --season .
 
     python scripts/evolution_transfer.py
     python scripts/evolution_change.py
+    python scripts/evolution_filters.py
 
-Each takes a few seconds. They write `reports/tables/evolution_transfer.csv`, `evolution_gmw_change.csv`,
-`evolution_thresholds.csv` and `evolution_change.csv` (columns described in each script's docstring).
+The first two take a few seconds, the third a few minutes. They write `reports/tables/evolution_transfer.csv`,
+`evolution_gmw_change.csv`, `evolution_thresholds.csv`, `evolution_change.csv`, `evolution_filters.csv` and
+`evolution_choice.csv` (columns described in each script's docstring).
 
 ## Step 1: temporal transfer
 
@@ -141,3 +144,75 @@ with GMW's there stays independent.
 
 Step 3 carries the calibrated and regional versions forward and chooses between them on the train and val zones, by
 how close they bring Zapata to stable.
+
+## Step 3: filters of false change
+
+Each pixel has, in each season, an evidence of mangrove: the log-odds of its probability against the season's
+threshold, `L = logit(p) − logit(threshold − 0.5)`, positive where the map says mangrove and the larger the clearer
+(the half percent keeps pixels from sitting exactly on the threshold, as the probabilities are stored in whole
+percent). Two filters turn the three seasons' evidence into a state per season:
+
+- **margin (δ)**: a season changes the state only when the evidence is clear on both sides of the change,
+  |L| ≥ δ in the season before and in the season after; an unclear season keeps the state it had.
+- **HMM (ε)**: a hidden Markov model with two states, mangrove and not, that changes state from one season to the
+  next with probability ε; the evidence of each season is its likelihood ratio, exp(L). Viterbi gives the most
+  likely sequence of states of each pixel. A change is kept only when the evidence of the seasons after it outweighs
+  log((1 − ε)/ε): one unclear season, or a flip that flips back, does not make one.
+
+With δ = 0 or ε = 0.5 both are the raw change of step 2, which the script checks it reproduces.
+
+**Choice, on the train and val zones only.** For each version of step 2 and each filter, the parameter is the one
+whose change 2017-18 → 2024-25 agrees best with GMW's 2018 → 2025, by F1 of the changed pixels (a gain matching a
+gain, a loss a loss). The recommended combination is chosen among the calibrated versions by that F1 to two decimals
+(the three versions differ only in the third: 0.130–0.131), and on a tie by the net change nearest to GMW's. The
+fixed version stays as the reference. The test zones take no part in any choice.
+
+| Version | Filter | Parameter | Change F1 (train+val) | Net (train+val) | GMW net | Change where GMW has none |
+|---|---|---|---:|---:|---:|---:|
+| fixed | margin | δ = 0.5 | 0.112 | +13.0 % | +0.5 % | 15,191 ha |
+| fixed | HMM | ε = 0.2 | 0.131 | +9.8 % | +0.5 % | 8,972 ha |
+| calibrated | margin | δ = 0.5 | 0.112 | +3.7 % | +0.5 % | 14,138 ha |
+| calibrated | HMM | ε = 0.2 | 0.130 | +3.5 % | +0.5 % | 7,738 ha |
+| regional | margin | δ = 0.5 | 0.116 | +2.8 % | +0.5 % | 14,139 ha |
+| **regional** | **HMM** | **ε = 0.2** | **0.131** | **+2.8 %** | +0.5 % | **7,581 ha** |
+
+The HMM beats the margin filter in every version: using the three seasons together removes twice as much false
+change for the same agreement with GMW. The calibration matters for the trend, not for the F1: with the fixed
+threshold the filtered maps still grow +9.8 %.
+
+### Result: regional thresholds + HMM (ε = 0.2), all zones
+
+| Zone | Split | 2017-18 → 2024-25 raw | Filtered | GMW 2018 → 2025 |
+|---|---|---:|---:|---:|
+| Zapata: ensenada de la Broa | train | +4.1 % | +2.3 % | −0.4 % |
+| Zapata: oeste de la península | val | −2.7 % | −0.9 % | +0.2 % |
+| Zapata: costa sur y bahía de Cochinos | test | +8.5 % | **+3.0 %** | −0.2 % |
+| Norte: cayos de Santa María y Caguanes | train | +5.7 % | +4.8 % | +0.3 % |
+| Norte: Gran Humedal del Norte | train | +2.8 % | +4.5 % | +1.4 % |
+| Norte: Jardines del Rey | test | +23.8 % | **+12.2 %** | +12.9 % |
+| **Ciénaga de Zapata** | | +4.3 % | **+1.9 %** | −0.2 % |
+| **Norte** | | +6.3 % | **+5.8 %** | +2.0 % |
+| **All** | | +5.1 % | **+3.4 %** | +0.8 % |
+
+Over all zones, the change where GMW sees none falls from 29,748 ha to 9,306 ha (−69 %), and gain plus loss from
+32,720 ha to 10,810 ha, near GMW's own 8,736 ha.
+
+### What it means
+
+- **The filter does its job**: two thirds of the false change are gone, and Zapata, the control, goes from +30.6 %
+  (step 2, maps as they are) to +1.9 % (+3.0 % in its test zone, which no choice saw). The plan's check, that
+  Zapata comes out almost stable, holds approximately; ~2 points of the season drift remain.
+- **Jardines del Rey, the one zone where GMW sees real change, is measured right in the test**: +12.2 % against
+  GMW's +12.9 %, on blocks that took no part in training, tuning, calibration or the choice of filter.
+- **But the timing differs from GMW's.** In Jardines del Rey GMW sees −4.3 % between 2018 and 2020 and +18.1 %
+  between 2020 and 2025; the filtered maps put the gain between 2017-18 and 2019-20 (+12.0 %) and almost nothing
+  after (+0.1 %). The cayos of the north show the same (+5.8 % then −0.9 %, GMW −7.9 % then +9.0 %). One reading,
+  to check with the images and not a result: the 2017-18 composite (November 2017 to April 2018) sees the mangrove
+  of the north weeks after Irma, defoliated, which the model reads as no mangrove, and the recovery of the canopy by
+  2019-20 as a gain; GMW 2018, from a different method and a whole year of data, may not see that dip. Zapata,
+  away from Irma, shows no such jump.
+- **Pixel by pixel, agreement with GMW's change stays low** (F1 0.12): only ~1 in 6 of our changed pixels is also a
+  change in GMW. Part of that is GMW's own noise (step 1), part ours. The trend by zone is reliable; the place of
+  each changed pixel is not, and the change map should be read as such.
+
+Step 4 writes the maps of the three moments and the change map with this combination.

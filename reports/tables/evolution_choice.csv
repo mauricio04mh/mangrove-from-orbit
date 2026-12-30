@@ -1,0 +1,7 @@
+version,filter,param,change_f1,net_pct,gmw_net_pct,gain_ha,loss_ha,change_on_gmw_stable_ha,recommended
+fixed,margin,0.5,0.1117,13.0,0.5,11869,5107,15191,0
+fixed,hmm,0.2,0.1307,9.8,0.5,7718,2692,8972,0
+calibrated,margin,0.5,0.1122,3.7,0.5,8923,6907,14138,0
+calibrated,hmm,0.2,0.1304,3.5,0.5,5416,3602,7738,0
+regional,margin,0.5,0.1164,2.8,0.5,8698,7195,14139,0
+regional,hmm,0.2,0.1306,2.8,0.5,5134,3714,7581,1
