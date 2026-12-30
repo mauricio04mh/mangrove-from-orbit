@@ -39,38 +39,22 @@ season measures the transfer in time alone; the test zones add transfer in space
 Run from the repository root after mapping every season with both models:
     python scripts/evolution_transfer.py
 """
-import csv
 import os
 from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
-import rasterio
 
 from mangrove import paths
 from mangrove.dataset import IGNORE, SEASONS, counted, load_blocks
+from mangrove.evolution import (GMW_LAYERS, GMW_OF, MODELS, PIXEL_HA, check_maps, grouped, load, pct,
+                                read_band, write_table)
 from mangrove.metrics import confusion, scores, sweep
 
-MODELS = ("unet", "rf")
-GMW_OF = {"2017-18": "gmw_2018", "2019-20": "gmw_2020", "2024-25": "gmw_2025"}
-GMW_LAYERS = tuple(GMW_OF.values())
 PAIRS = (("gmw_2018", "gmw_2020"), ("gmw_2020", "gmw_2025"), ("gmw_2018", "gmw_2025"))
 THRESHOLDS = np.arange(1, 101)  # percent, as band 1 of the maps stores the probability
-NONE = 255  # no input
-MIN_CLEAR = 2
-PIXEL_HA = 0.01
 BOOTSTRAP = 2000
 SEED = 2020
 WORKERS = min(8, os.cpu_count() or 1)
-
-
-def read_band(path, band):
-    with rasterio.open(path) as src:
-        return src.read(band)
-
-
-def model_tag(model, season, block_id):
-    with rasterio.open(paths.prediction_path(model, season, block_id)) as src:
-        return src.tags().get("model")
 
 
 def tally(block_id):
@@ -78,17 +62,8 @@ def tally(block_id):
     and season the confusion of its map against GMW of the year, the sweep of its probability over THRESHOLDS, and
     [mapped, stable mangrove mapped, stable non-mangrove mapped]; and for GMW the mangrove of each year and
     [stable, gained, lost] of each of PAIRS."""
-    comparable = counted(block_id).copy()
-    prob, mapped = {}, {}
-    for model in MODELS:
-        for s in SEASONS:
-            path = paths.prediction_path(model, s, block_id)
-            prob[model, s], mapped[model, s] = read_band(path, 1), read_band(path, 2)
-            comparable &= prob[model, s] != NONE
-    for s in SEASONS:
-        with rasterio.open(paths.composite_path(s, block_id)) as src:
-            comparable &= src.read(src.descriptions.index("clear_dates") + 1) >= MIN_CLEAR
-    gmw = {layer: read_band(paths.label_path(layer, block_id), 1) == 1 for layer in GMW_LAYERS}
+    comparable, prob, gmw = load(block_id)
+    mapped = {(model, s): read_band(paths.prediction_path(model, s, block_id), 2) for model, s in prob}
     stable_m = comparable & gmw["gmw_2018"] & gmw["gmw_2020"] & gmw["gmw_2025"]
     stable_n = comparable & ~gmw["gmw_2018"] & ~gmw["gmw_2020"] & ~gmw["gmw_2025"]
 
@@ -105,19 +80,6 @@ def tally(block_id):
         out[a, b] = np.array([(comparable & gmw[a] & gmw[b]).sum(), (comparable & ~gmw[a] & gmw[b]).sum(),
                               (comparable & gmw[a] & ~gmw[b]).sum()])
     return out
-
-
-def grouped(blocks):
-    """(region, zone, split, blocks) by zone and split, in the order of blocks.csv, then by region and in all."""
-    groups = [*dict.fromkeys((r["region"], r["zone"], r["split"]) for r in blocks),
-              *((region, "Total", "") for region in dict.fromkeys(r["region"] for r in blocks)), ("", "Total", "")]
-    return [(region, zone, split, [r for r in blocks if region in (r["region"], "") and
-                                   (zone == "Total" or (r["zone"], r["split"]) == (zone, split))])
-            for region, zone, split in groups]
-
-
-def pct(a, b):
-    return round(100 * float(a) / float(b), 1) if b else float("nan")
 
 
 def transfer_rows(blocks, tallies, rng):
@@ -166,29 +128,6 @@ def change_rows(blocks, tallies):
     return rows
 
 
-def write(name, rows):
-    """A table of reports/tables, with 4 decimals."""
-    paths.TABLES.mkdir(parents=True, exist_ok=True)
-    with open(paths.TABLES / name, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0]))
-        w.writeheader()
-        w.writerows({k: round(v, 4) if isinstance(v, float) else v for k, v in r.items()} for r in rows)
-
-
-def check_maps(blocks):
-    """Exit unless both models have mapped every season of every block, each with a single model."""
-    for model in MODELS:
-        tags = set()
-        for s in SEASONS:
-            for r in blocks:
-                if not paths.prediction_path(model, s, r["block_id"]).exists():
-                    raise SystemExit(f"No {model} map of {r['block_id']} for {s}: run scripts/{model}_predict.py "
-                                     f"--season {s} first")
-                tags.add(model_tag(model, s, r["block_id"]))
-        if len(tags) != 1:
-            raise SystemExit(f"The {model} maps come from {len(tags)} different models: map every season again")
-
-
 def main():
     blocks = load_blocks()
     check_maps(blocks)
@@ -196,9 +135,9 @@ def main():
     with ProcessPoolExecutor(WORKERS) as pool:
         tallies = dict(zip((r["block_id"] for r in blocks), pool.map(tally, (r["block_id"] for r in blocks))))
     transfer = transfer_rows(blocks, tallies, np.random.default_rng(SEED))
-    write("evolution_transfer.csv", transfer)
+    write_table("evolution_transfer.csv", transfer)
     change = change_rows(blocks, tallies)
-    write("evolution_gmw_change.csv", change)
+    write_table("evolution_gmw_change.csv", change)
 
     for r in transfer:
         if r["zone"] == "Total":
