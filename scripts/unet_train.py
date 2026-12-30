@@ -198,6 +198,60 @@ def save(path, obj):
     part.replace(path)
 
 
+def train_model(cache, train_ids, val_ids, mean, std, epochs, quiet=False):
+    """Trains one U-Net on train_ids, checkpointing the epoch with the highest val IoU at a fixed threshold of 0.5
+    (checkpoint_iou). Returns the per-epoch history, the best epoch, its pretrained flag and its state dict -- the
+    one piece every caller needs, scripts/unet_train.py's main() and scripts/unet_cv.py's folds alike."""
+    val_cache = {b: cache[b] for b in val_ids}
+    train_labels = np.concatenate([cache[b][1].ravel() for b in train_ids])
+    labelled = train_labels[train_labels != IGNORE]
+    pos_weight = torch.tensor(float((labelled == 0).sum() / max((labelled == 1).sum(), 1)), device=DEVICE)
+    if not quiet:
+        print(f"   {labelled.mean():.1%} mangrove of the labelled train pixels; pos_weight {pos_weight:.2f}",
+              flush=True)
+
+    loader = DataLoader(Crops(cache, train_ids, mean, std, SEED), batch_size=BATCH, shuffle=False,
+                        num_workers=WORKERS, persistent_workers=WORKERS > 0)
+
+    try:
+        model = smp.Unet("resnet34", encoder_weights="imagenet", in_channels=len(INPUT_FEATURES), classes=1)
+        pretrained = "imagenet"
+    except Exception as e:  # no network: train the encoder from scratch rather than fail
+        print(f"Could not download the ImageNet weights ({e}); training the encoder from scratch")
+        model = smp.Unet("resnet34", encoder_weights=None, in_channels=len(INPUT_FEATURES), classes=1)
+        pretrained = "none"
+    model.to(DEVICE)
+
+    opt = torch.optim.AdamW(model.parameters(), lr=LR, weight_decay=WEIGHT_DECAY)
+    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=LR, total_steps=epochs * len(loader))
+    if not quiet:
+        print(f"   Device {DEVICE}, pretrained {pretrained}, {epochs} epochs x {len(loader)} steps of {BATCH} crops",
+              flush=True)
+
+    history, best = [], (-1.0, None, None)
+    for epoch in range(1, epochs + 1):
+        t0 = time.time()
+        model.train()
+        total_loss = 0.0
+        for x, y in loader:
+            x, y = x.to(DEVICE), y.to(DEVICE)
+            loss = loss_fn(model(x), y, pos_weight)
+            opt.zero_grad()
+            loss.backward()
+            opt.step()
+            sched.step()
+            total_loss += loss.item()
+        iou_at_half = checkpoint_iou(model, val_cache, mean, std)
+        history.append({"epoch": epoch, "loss_train": total_loss / len(loader), "iou_val_at_0.5": iou_at_half,
+                        "seconds": time.time() - t0})
+        if iou_at_half > best[0]:
+            best = (iou_at_half, epoch, {k: v.cpu().clone() for k, v in model.state_dict().items()})
+        if not quiet:
+            print(f"   epoch {epoch:2d}  loss {total_loss / len(loader):.4f}  IoU val at 0.5 {iou_at_half:.4f}  "
+                  f"({time.time() - t0:.0f} s)", flush=True)
+    return history, best, pretrained
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--epochs", type=int, default=EPOCHS)
@@ -216,52 +270,13 @@ def main():
     mean, std = normalizer(cache, train_ids)
     val_cache = {b: cache[b] for b in val_ids}
 
-    train_labels = np.concatenate([cache[b][1].ravel() for b in train_ids])
-    labelled = train_labels[train_labels != IGNORE]
-    pos_weight = torch.tensor(float((labelled == 0).sum() / max((labelled == 1).sum(), 1)), device=DEVICE)
-    print(f"   {labelled.mean():.1%} mangrove of the labelled train pixels; pos_weight {pos_weight:.2f}", flush=True)
-
-    loader = DataLoader(Crops(cache, train_ids, mean, std, SEED), batch_size=BATCH, shuffle=False,
-                        num_workers=WORKERS, persistent_workers=WORKERS > 0)
-
-    try:
-        model = smp.Unet("resnet34", encoder_weights="imagenet", in_channels=len(INPUT_FEATURES), classes=1)
-        pretrained = "imagenet"
-    except Exception as e:  # no network: train the encoder from scratch rather than fail
-        print(f"Could not download the ImageNet weights ({e}); training the encoder from scratch")
-        model = smp.Unet("resnet34", encoder_weights=None, in_channels=len(INPUT_FEATURES), classes=1)
-        pretrained = "none"
-    model.to(DEVICE)
-
-    opt = torch.optim.AdamW(model.parameters(), lr=LR, weight_decay=WEIGHT_DECAY)
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=LR, total_steps=args.epochs * len(loader))
-    print(f"Device {DEVICE}, pretrained {pretrained}, {args.epochs} epochs x {len(loader)} steps of {BATCH} crops",
-          flush=True)
-
-    history, best = [], (-1.0, None, None)
-    for epoch in range(1, args.epochs + 1):
-        t0 = time.time()
-        model.train()
-        total_loss = 0.0
-        for x, y in loader:
-            x, y = x.to(DEVICE), y.to(DEVICE)
-            loss = loss_fn(model(x), y, pos_weight)
-            opt.zero_grad()
-            loss.backward()
-            opt.step()
-            sched.step()
-            total_loss += loss.item()
-        iou_at_half = checkpoint_iou(model, val_cache, mean, std)
-        history.append({"epoch": epoch, "loss_train": total_loss / len(loader), "iou_val_at_0.5": iou_at_half,
-                        "seconds": time.time() - t0})
-        if iou_at_half > best[0]:
-            best = (iou_at_half, epoch, {k: v.cpu().clone() for k, v in model.state_dict().items()})
-        print(f"   epoch {epoch:2d}  loss {total_loss / len(loader):.4f}  IoU val at 0.5 {iou_at_half:.4f}  "
-              f"({time.time() - t0:.0f} s)", flush=True)
+    history, (best_iou, best_epoch, best_state), pretrained = train_model(cache, train_ids, val_ids, mean, std,
+                                                                          args.epochs)
     write_table("unet_history.csv", history)
 
-    best_iou, best_epoch, best_state = best
+    model = smp.Unet("resnet34", encoder_weights=None, in_channels=len(INPUT_FEATURES), classes=1)
     model.load_state_dict(best_state)
+    model.to(DEVICE)
     threshold, val_scores, counts = best_threshold(model, val_cache, mean, std)
     write_table("unet_threshold.csv", [{"threshold": float(t), **{k: float(v[i]) for k, v in scores(counts).items()}}
                                        for i, t in enumerate(THRESHOLDS)])

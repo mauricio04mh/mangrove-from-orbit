@@ -19,6 +19,9 @@ python scripts/unet_predict.py --season 2017-18
 python scripts/rf_predict.py --season 2024-25     # lo mismo del Random Forest, para compararlos también por temporada
 python scripts/rf_predict.py --season 2017-18
 python scripts/unet_test.py      # comparación pareada en test, y áreas por zona y temporada
+python scripts/unet_strata.py    # dónde caen los falsos positivos de cada modelo
+python scripts/unet_examples.py  # figura de bloques de ejemplo
+python scripts/unet_cv.py        # opcional: valida la partición train/val con una validación cruzada de 4 zonas (~1 h)
 ```
 
 El modelo queda en `models/unet.pt` (fuera de git) y los mapas en `data/processed/predictions/unet/<temporada>/`.
@@ -135,6 +138,44 @@ la forma de un parche de manglar frente a una zona de vegetación similar en ref
 clasificando píxel por píxel, no puede aprovechar igual de bien aunque tenga variables espaciales (elevación,
 distancia al agua). A cambio, el U-Net deja escapar un poco más de manglar real (exhaustividad 98,3 % contra 99,5 %
 del RF) — un balance distinto, no un modelo estrictamente mejor en todo.
+
+### Validación cruzada por zonas: ¿la partición train/val que usamos tuvo suerte?
+
+El Random Forest elige sus hiperparámetros y variables con una validación cruzada de 4 zonas (deja cada zona de
+entrenamiento afuera por turno). La U-Net, en cambio, se entrenó y ajustó con una sola partición fija (26 bloques de
+train, los 8 de la zona de val) — no había una grilla de hiperparámetros que elegir, solo una arquitectura, así que no
+hacía falta esa validación cruzada para *elegir* nada. Pero sí sirve para una pregunta distinta: ¿el resultado de esa
+única partición fue representativo, o nos tocó una zona de val fácil (o difícil) por casualidad?
+
+`scripts/unet_cv.py` repite exactamente la misma receta de entrenamiento, pero dejando afuera cada una de las 4 zonas
+por turno (las 3 de train, más la de val, que es la corrida que ya teníamos) — sin tocar `models/unet.pt` ni sus
+tablas, es solo un chequeo (`reports/tables/unet_cv.csv`):
+
+| Zona dejada afuera | U-Net | Random Forest (validación cruzada, `docs/random-forest.md`) |
+|---|---|---|
+| Norte: Gran Humedal del Norte de Ciego de Ávila | 0,740 | 0,787 |
+| Norte: cayos de Santa María y Caguanes | 0,622 | 0,835 |
+| Zapata: ensenada de la Broa y centro de la Ciénaga | **0,718** | **0,393** |
+| Zapata: oeste de la península (la partición de val oficial) | 0,599 | 0,534 |
+
+Dos lecturas:
+
+1. **El resultado de nuestra partición no fue un golpe de suerte**: en las 4 zonas el U-Net se mueve en un rango
+   razonable (0,599-0,740), sin ningún desplome. Si la zona de val hubiera sido "fácil" por casualidad, esperaríamos
+   ver una caída fuerte en alguna de las otras 3 — no la hay.
+2. **Algo más interesante**: el Random Forest es notablemente mejor en las dos zonas del norte (Gran Humedal, Cayos),
+   pero se desploma en Broa (0,393 — la zona más difícil del RF, documentada en `docs/random-forest.md`: "aprendiendo
+   solo del norte"). El U-Net, en cambio, **no tiene ese problema en Broa** (0,718, su segunda mejor zona) — parece
+   generalizar mucho mejor entre las dos regiones (Zapata y Norte) que el Random Forest, que aprende patrones muy
+   específicos de la región donde entrena. A cambio, el U-Net es claramente peor que el RF en Cayos. No es que el
+   U-Net sea "mejor" en todas las zonas — es más parejo entre regiones, el RF es más fuerte en algunas zonas
+   puntuales y mucho más débil en otras.
+
+Esto es coherente con el hallazgo del punto anterior (el U-Net confunde menos vegetación densa con manglar): Broa es
+justo la zona donde el Random Forest, entrenado sobre todo con datos del norte, más se equivoca al toparse con
+vegetación distinta en Zapata — el U-Net, al mirar el contexto espacial del recorte entero en vez de clasificar cada
+píxel por separado, parece depender menos de "qué tan parecida es esta región a donde entrené" y más de la forma y
+textura real del manglar.
 
 ### Otras temporadas
 
