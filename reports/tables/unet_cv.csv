@@ -1,0 +1,5 @@
+zone,blocks,train_blocks,best_epoch,threshold,iou,f1,precision,recall,overall
+Norte: Gran Humedal del Norte de Ciego de Ávila,9,17,20,0.51,0.7402,0.8507,0.8535,0.8479,0.9378
+Norte: cayos de Santa María y Caguanes,7,19,13,0.64,0.6218,0.7668,0.7861,0.7485,0.9397
+Zapata: ensenada de la Broa y centro de la Ciénaga,10,16,29,0.98,0.7178,0.8357,0.8007,0.8739,0.9711
+Zapata: oeste de la península,8,26,27,0.31,0.5993,0.7494,0.7332,0.7664,0.9419

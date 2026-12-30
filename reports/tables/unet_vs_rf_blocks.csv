@@ -1,0 +1,27 @@
+block_id,zone,model,tn,fp,fn,tp
+17QME_r04_c01,Zapata: costa sur y bahía de Cochinos,unet,825652,34331,193,158664
+17QME_r04_c01,Zapata: costa sur y bahía de Cochinos,rf,835173,24810,29,158828
+17QME_r04_c02,Zapata: costa sur y bahía de Cochinos,unet,677372,106586,40,223909
+17QME_r04_c02,Zapata: costa sur y bahía de Cochinos,rf,715011,68947,58,223891
+17QME_r04_c03,Zapata: costa sur y bahía de Cochinos,unet,659988,88220,201,248598
+17QME_r04_c03,Zapata: costa sur y bahía de Cochinos,rf,659204,89004,46,248753
+17QME_r05_c03,Zapata: costa sur y bahía de Cochinos,unet,869915,9331,346,128629
+17QME_r05_c03,Zapata: costa sur y bahía de Cochinos,rf,872744,6502,54,128921
+17QME_r04_c04,Zapata: costa sur y bahía de Cochinos,unet,795497,107539,72,108136
+17QME_r04_c04,Zapata: costa sur y bahía de Cochinos,rf,783714,119322,16,108192
+17QME_r05_c04,Zapata: costa sur y bahía de Cochinos,unet,1006658,3176,54,31131
+17QME_r05_c04,Zapata: costa sur y bahía de Cochinos,rf,1007515,2319,11,31174
+17QME_r04_c05,Zapata: costa sur y bahía de Cochinos,unet,777200,51529,64,162685
+17QME_r04_c05,Zapata: costa sur y bahía de Cochinos,rf,761542,67187,424,162325
+17QME_r05_c05,Zapata: costa sur y bahía de Cochinos,unet,976006,14864,204,34332
+17QME_r05_c05,Zapata: costa sur y bahía de Cochinos,rf,975944,14926,7,34529
+17QME_r04_c07,Zapata: costa sur y bahía de Cochinos,unet,845687,45246,6823,89901
+17QME_r04_c07,Zapata: costa sur y bahía de Cochinos,rf,807315,83618,3729,92995
+17QME_r05_c07,Zapata: costa sur y bahía de Cochinos,unet,946165,47254,88,24573
+17QME_r05_c07,Zapata: costa sur y bahía de Cochinos,rf,941072,52347,2,24659
+17QQE_r00_c02,Norte: Jardines del Rey,unet,946436,850,2736,84227
+17QQE_r00_c02,Norte: Jardines del Rey,rf,945711,1575,853,86110
+17QQE_r00_c03,Norte: Jardines del Rey,unet,753714,3345,14100,208692
+17QQE_r00_c03,Norte: Jardines del Rey,rf,751893,5166,1859,220933
+17QQE_r00_c04,Norte: Jardines del Rey,unet,840110,21443,2581,126857
+17QQE_r00_c04,Norte: Jardines del Rey,rf,807381,54172,389,129049

@@ -1,0 +1,7 @@
+group,region,name,blocks,pixels,model,iou,iou_low,iou_high,f1,precision,recall,overall
+all,,test,13,13111950,unet,0.7439,0.6654,0.8279,0.8532,0.7534,0.9834,0.9572
+all,,test,13,13111950,rf,0.7342,0.6406,0.8277,0.8468,0.7367,0.9955,0.9544
+zone,Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,10,10106859,unet,0.7011,0.6078,0.7808,0.8243,0.7044,0.9934,0.9489
+zone,Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,10,10106859,rf,0.6948,0.5826,0.7888,0.8199,0.6966,0.9964,0.9472
+zone,Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,3,3005091,unet,0.9031,0.8408,0.9592,0.9491,0.9424,0.9558,0.985
+zone,Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,3,3005091,rf,0.872,0.7028,0.9726,0.9316,0.8774,0.9929,0.9787

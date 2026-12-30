@@ -17,4 +17,23 @@ Fitted models. They are not in git (`.gitignore`): each script writes its own ag
   bundle = joblib.load("models/rf.joblib")
   ```
   The maps record the first 16 hex digits of its sha256 (`mangrove.rf.model_id`) in their `model` tag.
-- `unet.pt` – U-Net weights (PyTorch)
+- `unet.pt` – U-Net (PyTorch), written by `scripts/unet_train.py` (`docs/unet.md`). A dict:
+  - `model_state`: `state_dict` of a `segmentation_models_pytorch.Unet("resnet34", in_channels=len(features),
+    classes=1)` — the architecture itself is not saved, only its weights, so it must be rebuilt first
+    (`scripts/unet_predict.py`'s `load_model()`)
+  - `features`: names of its 17 inputs, in order (`mangrove.rf.FEATURES` + elevation + water distance, the same
+    the Random Forest's own feature selection chose; `mangrove.rf.block_features` computes them for a block)
+  - `mean`, `std`: of each feature over the train blocks, to normalize an input the same way before it goes in
+  - `threshold`: probability of mangrove from which a pixel is mapped as mangrove, chosen on val
+  - `epoch`, `epochs`: the epoch this checkpoint is from, and how many were run in total
+  - `pretrained`: `"imagenet"` if the encoder started from ImageNet weights, `"none"` if trained from scratch
+    (no network when it trained)
+  - `val`: scores on val at `threshold` (iou, f1, precision, recall, overall)
+  - `seed`: to train it again
+
+  ```python
+  import torch
+  bundle = torch.load("models/unet.pt", map_location="cpu", weights_only=False)
+  ```
+  The maps record the first 16 hex digits of its sha256 (`scripts/unet_predict.py`'s own `model_id`) in their
+  `model` tag, the same way `rf.joblib`'s maps do.
