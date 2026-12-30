@@ -8,3 +8,10 @@ data/processed/
 
 # Fitted models: heavy, rebuilt by the scripts
 models/*.joblib
+models/*.pt
+
+# Planning doc shared by the team, not part of the codebase
+lineas-de-trabajo.pdf
+
+# Archived 233/705-block dataset, superseded by the 49-block one
+data/archivo_233_bloques/
