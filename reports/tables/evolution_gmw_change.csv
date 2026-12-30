@@ -1,0 +1,11 @@
+region,zone,split,blocks,comparable_pct,gmw_2018_ha,gmw_2020_ha,gmw_2025_ha,2018_2020_stable_ha,2018_2020_gain_ha,2018_2020_loss_ha,2018_2020_net_pct,2020_2025_stable_ha,2020_2025_gain_ha,2020_2025_loss_ha,2020_2025_net_pct,2018_2025_stable_ha,2018_2025_gain_ha,2018_2025_loss_ha,2018_2025_net_pct
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,98.4,13340,13325,13280,13134,191,206,-0.1,12757,523,568,-0.3,12637,644,703,-0.4
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,100.0,9358,9259,9372,9090,169,268,-1.1,8687,685,572,1.2,8593,779,765,0.2
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,100.0,12984,13139,12955,12856,283,128,1.2,12620,334,519,-1.4,12390,564,594,-0.2
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,89.9,5267,4850,5284,4651,200,616,-7.9,4697,587,153,9.0,4591,694,676,0.3
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,94.4,18557,18521,18810,18041,480,516,-0.2,17733,1076,787,1.6,17598,1212,959,1.4
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,99.2,1140,975,1086,942,33,198,-14.5,957,129,18,11.4,939,147,201,-4.8
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,92.5,2651,2536,2994,2393,143,258,-4.3,2510,484,26,18.1,2423,571,228,12.9
+Ciénaga de Zapata,Total,,28,99.4,35682,35724,35607,35081,643,602,0.1,34064,1543,1659,-0.3,33620,1987,2062,-0.2
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,93.2,27615,26882,28174,26027,856,1589,-2.7,25897,2277,985,4.8,25551,2623,2064,2.0
+,Total,,49,96.8,63297,62606,63781,61107,1499,2190,-1.1,59961,3820,2644,1.9,59171,4610,4126,0.8
