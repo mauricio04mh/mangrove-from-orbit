@@ -86,10 +86,23 @@ todo, y su umbral se barre una sola vez, sobre ese único modelo ya terminado.
 | Zapata: costa sur y bahía de Cochinos (10) | 0,701 (0,608–0,781) | 0,695 (0,583–0,789) |
 | Norte: Jardines del Rey (3) | 0,903 (0,841–0,959) | 0,872 (0,703–0,973) |
 
-El U-Net queda ligeramente por delante del Random Forest en los tres grupos, con intervalos de confianza que se
-solapan bastante: la ventaja es real pero chica, no una diferencia contundente. Dado que gana, el U-Net queda como el
-modelo a llevar a la etapa 5 (Evolución), aunque el Random Forest sigue siendo la referencia más simple e
-interpretable si algo sale mal con la red.
+El U-Net queda ligeramente por delante del Random Forest en los tres grupos, pero los intervalos de cada uno por
+separado se solapan bastante, lo que dice poco por sí solo (los dos modelos se puntúan sobre los mismos bloques, no
+son muestras independientes). La pregunta correcta es sobre la diferencia misma: IoU(U-Net) − IoU(RF) en cada uno de
+los 2000 remuestreos (`reports/tables/unet_vs_rf_diff.csv`):
+
+| Zona | Diferencia (U-Net − RF) | Gana el U-Net en |
+|---|---|---|
+| Todo test | +0,010 (−0,028 a +0,054) | 68,2 % de los remuestreos |
+| Zapata: costa sur y bahía de Cochinos | +0,006 (−0,037 a +0,051) | 63,1 % |
+| Norte: Jardines del Rey | +0,031 (−0,046 a +0,138) | 70,3 % |
+
+El intervalo de la diferencia incluye el cero en los tres grupos, así que, en el sentido estricto, no se puede
+afirmar con un 95 % de confianza que el U-Net sea mejor. Pero gana en bastante más de la mitad de los remuestreos
+(63-70 %, no el 50 % de un empate), así que la evidencia sí inclina hacia el U-Net, solo que sin la fuerza de una
+diferencia contundente. Dado que gana, el U-Net queda como el modelo a llevar a la etapa 5 (Evolución), aunque el
+Random Forest sigue siendo la referencia más simple e interpretable si algo sale mal con la red — y, dada esta
+incertidumbre, no sería descabellado tratarlos como empatados y preferir el RF por simplicidad.
 
 **Áreas** (cada lugar una vez, `reports/tables/unet_area_by_zone.csv`): en las zonas de test, el U-Net mapea 25.479 ha
 de manglar frente a 26.302 del Random Forest, 16.578 de la etiqueta y 17.312 de GMW — los dos modelos sobrestiman por

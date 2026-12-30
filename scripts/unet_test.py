@@ -6,6 +6,10 @@ Writes in reports/tables:
   unet_vs_rf_test.csv    scores over every labelled pixel of the test blocks, all of them and each test zone, for
                         both models
   unet_vs_rf_blocks.csv  confusion of each test block and model, for a closer look
+  unet_vs_rf_diff.csv    IoU(unet) - IoU(rf), its 95 % interval and the share of the resamples where the U-Net wins,
+                        for the same groups as unet_vs_rf_test.csv. The two models are scored on the same blocks, so
+                        this is the honest way to ask which one wins -- not two separate intervals that happen to
+                        overlap, which says less than it looks like it does
   unet_area_by_zone.csv  hectares of mangrove by zone and split, as scripts/rf_test.py's rf_area_by_zone.csv, but with
                         both models' maps next to each other: the U-Net's, the Random Forest's, the 2020 label (GMW
                         and WorldCover agree), GMW 2020, WorldCover 2020, either of them, and hectares without input
@@ -131,6 +135,17 @@ def interval(counts, pick):
     return np.nanpercentile(scores(counts[pick].sum(1))["iou"], [2.5, 97.5])
 
 
+def paired_diff(counts_a, counts_b, pick):
+    """IoU(a) - IoU(b) over every labelled pixel, its 95 % interval, and the share of the resamples pick where a
+    beats b -- the two models are scored on the same blocks, so this (not two separate intervals that happen to
+    overlap) is the honest way to ask whether one beats the other: it looks at the difference itself, resample by
+    resample, instead of at each model's own uncertainty in isolation."""
+    diff = scores(counts_a.sum(0))["iou"] - scores(counts_b.sum(0))["iou"]
+    d = scores(counts_a[pick].sum(1))["iou"] - scores(counts_b[pick].sum(1))["iou"]
+    low, high = np.nanpercentile(d, [2.5, 97.5])
+    return float(diff), float(low), float(high), float(np.nanmean(d > 0))
+
+
 def write(name, rows):
     paths.TABLES.mkdir(parents=True, exist_ok=True)
     with open(paths.TABLES / name, "w", newline="", encoding="utf-8") as f:
@@ -152,11 +167,12 @@ def main():
               *(("zone", region, zone, [r for r in test if r["zone"] == zone])
                 for region, zone in dict.fromkeys((r["region"], r["zone"]) for r in test))]
     rng = np.random.default_rng(SEED)
-    rows, block_rows = [], []
+    rows, block_rows, diff_rows = [], [], []
     for group, region, name, members in groups:
         pick = rng.integers(0, len(members), (BOOTSTRAP, len(members)))
+        by_model = {}
         for model in MODELS:
-            counts = np.array([conf[r["block_id"]][model] for r in members])
+            counts = by_model[model] = np.array([conf[r["block_id"]][model] for r in members])
             total = counts.sum(0)
             s = scores(total)
             low, high = interval(counts, pick)
@@ -166,7 +182,14 @@ def main():
         print(f"   {name} ({len(members)} blocks): IoU "
               + ", ".join(f"{r['model']} {r['iou']:.3f} ({r['iou_low']:.3f}-{r['iou_high']:.3f})"
                           for r in rows[-len(MODELS):]), flush=True)
+
+        diff, low, high, win = paired_diff(by_model["unet"], by_model["rf"], pick)
+        diff_rows.append({"group": group, "region": region, "name": name, "blocks": len(members),
+                          "iou_diff": diff, "iou_diff_low": low, "iou_diff_high": high, "unet_win_share": win})
+        print(f"      unet - rf: {diff:+.3f} ({low:+.3f} to {high:+.3f}); unet wins {win:.1%} of the resamples",
+              flush=True)
     write("unet_vs_rf_test.csv", rows)
+    write("unet_vs_rf_diff.csv", diff_rows)
 
     for r in test:
         for model in MODELS:
