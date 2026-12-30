@@ -14,7 +14,11 @@ Desde la raíz del repositorio, con las etiquetas, los compuestos de 2019-20 y l
 python scripts/unet_train.py     # entrena, ~6-7 minutos en un Apple M5
 python scripts/unet_predict.py   # mapas 2019-20 de los 49 bloques (minutos)
 python scripts/rf_predict.py     # si aún no existen los mapas del RF con el modelo actual
-python scripts/unet_test.py      # comparación pareada en test
+python scripts/unet_predict.py --season 2024-25   # el mismo modelo sobre otra temporada, si están sus compuestos
+python scripts/unet_predict.py --season 2017-18
+python scripts/rf_predict.py --season 2024-25     # lo mismo del Random Forest, para compararlos también por temporada
+python scripts/rf_predict.py --season 2017-18
+python scripts/unet_test.py      # comparación pareada en test, y áreas por zona y temporada
 ```
 
 El modelo queda en `models/unet.pt` (fuera de git) y los mapas en `data/processed/predictions/unet/<temporada>/`.
@@ -87,6 +91,35 @@ solapan bastante: la ventaja es real pero chica, no una diferencia contundente. 
 modelo a llevar a la etapa 5 (Evolución), aunque el Random Forest sigue siendo la referencia más simple e
 interpretable si algo sale mal con la red.
 
+**Áreas** (cada lugar una vez, `reports/tables/unet_area_by_zone.csv`): en las zonas de test, el U-Net mapea 25.479 ha
+de manglar frente a 26.302 del Random Forest, 16.578 de la etiqueta y 17.312 de GMW — los dos modelos sobrestiman por
+igual frente a la etiqueta, como ya se sabía del Random Forest.
+
+### Otras temporadas
+
+El mismo modelo, con su umbral de 2019-20, mapea 2017-18 y 2024-25 a partir de sus propios compuestos (la elevación es
+la misma en todas). `reports/tables/unet_area_by_season.csv` compara las áreas con GMW v4.1 de 2018, 2020 y 2025 sobre
+los píxeles comparables (contados una vez, con dato y al menos 2 fechas limpias en las tres temporadas, igual que
+`docs/random-forest.md`):
+
+| Región | U-Net 2017-18 | U-Net 2019-20 | U-Net 2024-25 | RF 2017-18 | RF 2019-20 | RF 2024-25 | GMW 2018 | GMW 2020 | GMW 2025 |
+|---|---|---|---|---|---|---|---|---|---|
+| Ciénaga de Zapata | 42.032 | 48.652 | 54.878 | 42.101 | 42.754 | 47.561 | 35.682 | 35.724 | 35.607 |
+| Norte de Sancti Spíritus y Ciego de Ávila | 33.055 | 32.507 | 37.310 | 46.319 | 37.415 | 37.679 | 27.615 | 26.882 | 28.174 |
+
+GMW apenas cambia (±2 %) en las dos regiones. El U-Net no: en Zapata crece sin parar, +16 % de 2017-18 a 2019-20 y
++30 % en total hasta 2024-25 — más volátil ahí que el propio Random Forest (+13 % en total). En el norte, en cambio,
+el U-Net es más estable que el Random Forest (−2 % de 2017-18 a 2019-20, frente al +25 % del Random Forest que
+`docs/random-forest.md` ya señala como un cambio que no es real, por el huracán Irma de septiembre de 2017 — si algo,
+debería haber *menos* manglar en 2017-18 en el norte, no más).
+
+**Igual que el Random Forest, estos mapas del U-Net no sirven para medir el cambio real tal como están**: el área
+varía entre temporadas por región bastante más de lo que varía GMW, lo que apunta a que el modelo responde a
+diferencias entre los compuestos (sus fechas, el estado de la vegetación), no al manglar en sí. El patrón ni siquiera
+es el mismo que el del Random Forest (más volátil en Zapata, más estable en el norte), lo que sugiere que no es un
+único sesgo compartido por ambos modelos sino algo más específico de cada uno; no se investigó más a fondo, queda
+para la etapa 5 (Evolución) tenerlo en cuenta.
+
 ## Limitaciones conocidas
 
 - **El umbral elegido en val no sirve del todo bien en test**, igual que le pasa al Random Forest: al umbral que
@@ -98,6 +131,5 @@ interpretable si algo sale mal con la red.
   aumentación — quedan como posibles mejoras futuras, no como parte de esta entrega.
 - La etiqueta es el acuerdo entre GMW y WorldCover, igual que para el Random Forest: las puntuaciones miden acuerdo
   con esos mapas, no exactitud en el terreno (eso lo mide la etapa 7).
-- No se mapearon aún 2017-18 ni 2024-25 con la U-Net (`scripts/unet_predict.py --season ...`), así que no hay todavía
-  una versión de "otras temporadas" como la que tiene `docs/random-forest.md`, con su misma advertencia de que esos
-  mapas no sirven para medir cambio real.
+- **Los mapas de otras temporadas no sirven para medir el cambio** tal como están (ver arriba), ni siquiera con el
+  mismo patrón que el Random Forest: más volátil que él en Zapata, más estable en el norte.
