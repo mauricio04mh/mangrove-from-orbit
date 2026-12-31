@@ -12,7 +12,8 @@ Steps:
    model's threshold and with a threshold per season that takes out the drift found in step 1 (this page, below).
 3. **Filter false changes** (`scripts/evolution_filters.py`, `src/mangrove/change.py`): clear probability on both
    sides of a change, and an HMM decoded with Viterbi (this page, below).
-4. Change tables by zone, compared with the GMW trend, and the maps.
+4. **Maps and tables** (`scripts/evolution_maps.py`): the maps of the three moments, the change map, the change
+   table by zone, the figures, and a check of the timing found in step 3 (this page, below).
 
 ## Run
 
@@ -22,10 +23,13 @@ After mapping every season with both models (`scripts/unet_predict.py --season .
     python scripts/evolution_transfer.py
     python scripts/evolution_change.py
     python scripts/evolution_filters.py
+    python scripts/evolution_maps.py
 
 The first two take a few seconds, the third a few minutes. They write `reports/tables/evolution_transfer.csv`,
 `evolution_gmw_change.csv`, `evolution_thresholds.csv`, `evolution_change.csv`, `evolution_filters.csv` and
-`evolution_choice.csv` (columns described in each script's docstring).
+`evolution_choice.csv`, and the last one `evolution_by_zone.csv`, `evolution_irma.csv`, the change files
+`data/processed/change/unet/<block>.tif` and three figures in `reports/figures/` (columns, bands and figures
+described in each script's docstring).
 
 ## Step 1: temporal transfer
 
@@ -210,9 +214,71 @@ Over all zones, the change where GMW sees none falls from 29,748 ha to 9,306 ha 
   to check with the images and not a result: the 2017-18 composite (November 2017 to April 2018) sees the mangrove
   of the north weeks after Irma, defoliated, which the model reads as no mangrove, and the recovery of the canopy by
   2019-20 as a gain; GMW 2018, from a different method and a whole year of data, may not see that dip. Zapata,
-  away from Irma, shows no such jump.
+  away from Irma, shows no such jump. **Step 4 checks it: it is in good part leftover haze and cloud in the 2017-18
+  composite of the north, not only Irma.**
 - **Pixel by pixel, agreement with GMW's change stays low** (F1 0.12): only ~1 in 6 of our changed pixels is also a
   change in GMW. Part of that is GMW's own noise (step 1), part ours. The trend by zone is reliable; the place of
   each changed pixel is not, and the change map should be read as such.
 
 Step 4 writes the maps of the three moments and the change map with this combination.
+
+## Step 4: maps, change table and figures
+
+`scripts/evolution_maps.py` decodes every block with the recommended combination (regional thresholds, HMM with
+ε = 0.2) and writes `data/processed/change/unet/<block>.tif`: the filtered mangrove of each season (bands 1–3) and
+the change from 2017-18 to 2024-25 (band 4: stable without mangrove, stable mangrove, gain, loss). The change table of
+the plan is `reports/tables/evolution_by_zone.csv`; its totals match step 3's.
+
+| Region | 2017-18 (ha) | 2019-20 (ha) | 2024-25 (ha) | Net 2017-18 → 2024-25 | GMW 2018 → 2025 |
+|---|---:|---:|---:|---:|---:|
+| Ciénaga de Zapata | 45,963 | 46,778 | 46,828 | +1.9 % | −0.2 % |
+| Norte de Sancti Spíritus y Ciego de Ávila | 29,837 | 31,249 | 31,562 | +5.8 % | +2.0 % |
+| All | 75,800 | 78,028 | 78,390 | +3.4 % | +0.8 % |
+
+Figures:
+
+- `reports/figures/evolution_maps.png`: for one block of each zone, the one with the most change, the filtered
+  mangrove of the three moments, our change map and GMW's from 2018 to 2025.
+- `reports/figures/evolution_by_zone.png`: net change by zone, maps as they are against calibrated and filtered
+  against GMW.
+- `reports/figures/evolution_irma.png`: a 2.6 km window of Jardines del Rey (17QQE_r00_c04, test), where the
+  filtered maps gain most between 2017-18 and 2019-20: the composite in false colour, NDVI, the U-Net's probability and
+  GMW, in each season.
+
+Colours: stable mangrove aqua, gain blue, loss orange, no mangrove light gray, not comparable white; never green
+against red, which colour-blind readers cannot tell apart.
+
+### Check of the timing: Irma, or the 2017-18 composite?
+
+Step 3 found the gain of the north between 2017-18 and 2019-20, where GMW puts it between 2020 and 2025, and read it
+as the canopy defoliated by Irma. `reports/tables/evolution_irma.csv` checks that reading on the pixels the filtered
+maps gain between 2017-18 and 2019-20, against the stable mangrove (mangrove in every season):
+
+| Region | Gain 2017-18 → 2019-20 | Already mangrove in GMW 2018 | NDVI of the gain (17-18 / 19-20 / 24-25) | NDVI of stable mangrove | Hazy or cloudy in the composite (17-18 / 19-20 / 24-25) |
+|---|---:|---:|---|---|---|
+| Ciénaga de Zapata | 1,901 ha | 30 % | 0.66 / 0.74 / 0.78 | 0.80 / 0.83 / 0.83 | 2.2 / 0.3 / 0.5 % |
+| Norte | 3,177 ha | 66 % | 0.37 / 0.66 / 0.84 | 0.57 / 0.70 / 0.81 | **27.5** / 2.8 / 2.6 % |
+
+"Hazy or cloudy": blue reflectance above 0.08 (mangrove canopy reflects ~0.02 in blue; leftover cloud and haze raise
+it, a canopy that lost its leaves does not).
+
+- In the north, two thirds of the "gain" is mangrove that GMW already mapped in 2018: the model did not see as
+  mangrove, in 2017-18, mangrove that was there. Something in the 2017-18 composite of the north hides it.
+- **More than a quarter of those pixels are hazy or cloudy in the 2017-18 composite**, against ~3 % in the later
+  seasons and ~2 % in Zapata; the window of `evolution_irma.png` shows the leftover clouds. Even the stable mangrove
+  of the north is darker and hazier in 2017-18 (NDVI 0.57 against 0.81 in 2024-25; Zapata's stays at 0.80–0.83).
+- So the jump of the north in 2017-18 → 2019-20 is in good part the quality of that composite (fewer clear dates,
+  3 against 4, and leftover haze), and only possibly the defoliation by Irma: the two act on the same pixels in the
+  same direction, and these composites cannot separate them. **The +5.8 % of the north from 2017-18 is not a
+  measured recovery after Irma**; from 2019-20 to 2024-25, with clean composites, the north changes +1.0 % (GMW
+  +4.8 %).
+
+### Limitations
+
+- The trend by zone follows GMW once calibrated and filtered; the exact place of each changed pixel does not (change
+  F1 0.12 against GMW, step 3).
+- About 2 points of the season drift remain in Zapata (+1.9 % against GMW's −0.2 %), the control.
+- The 2017-18 composite of the north is hazier than the others; the change that starts there is uncertain. A haze
+  mask (blue > 0.08) treated as a missing observation by the HMM, which then takes the state from the other seasons,
+  would be the next improvement.
+- GMW is a map, not the ground: agreeing with its change is not accuracy, and GMW has its own year-to-year noise.
