@@ -7,11 +7,18 @@ block's grid, uint8:
              comparable (mangrove.evolution) or does not count in this block
   band 4     change from 2017-18 to 2024-25: 0 stable without mangrove, 1 stable mangrove, 2 gain, 3 loss; 255 alike
 
+and the same four bands for each region in one file, data/processed/change/unet_mosaic/<region>.tif (every block of
+the region is in UTM 17N; where blocks overlap, the one each pixel counts in gives it): the maps of the three moments
+and the change map of the plan, whole, to open in a GIS.
+
 Writes in reports/tables:
   evolution_by_zone.csv  by zone and split (with a total by region and in all): hectares of mangrove in each season
                          after the filter, gain, loss and net change in percent between each pair of seasons, and
-                         GMW v4.1's hectares in 2018, 2020 and 2025 and its net change: the change table of the plan
-  evolution_irma.csv     by region, a check of the reading of docs/evolution.md, step 3: the pixels the filtered maps
+                         GMW v4.1's hectares in 2018, 2020 and 2025 and its net change between the matching years:
+                         the change table of the plan. Each net change has its 95 % interval (_low, _high) and so has
+                         its difference from GMW's (diff_low, diff_high), from resampling the blocks of the group
+                         BOOTSTRAP times: neighbouring pixels are alike, so the block is the unit that varies
+  evolution_timing.csv   by region, a check of when the change happens (docs/evolution.md, step 4): the pixels the filtered maps
                          gain between 2017-18 and 2019-20, against the stable mangrove (mangrove in every season):
                          how many of them GMW 2018 already maps as mangrove, their median NDVI and clear dates in each
                          season's composite, and the share of them that look hazy or cloudy in it (blue reflectance
@@ -23,7 +30,8 @@ and in reports/figures:
                          GMW's from 2018 to 2025
   evolution_by_zone.png  net change 2017-18 to 2024-25 by zone: the maps as they are, after calibration and filter,
                          and GMW 2018 to 2025
-  evolution_irma.png     the block of Jardines del Rey with the most gain 2017-18 to 2019-20, around it: the composite
+  evolution_regions.png  the change map of each region, whole
+  evolution_timing.png   the block of Jardines del Rey with the most gain 2017-18 to 2019-20, around it: the composite
                          in false colour (near infrared, red, green: healthy canopy is red), NDVI, the U-Net's
                          probability and GMW, in each season
 
@@ -44,16 +52,23 @@ import numpy as np  # noqa: E402
 import rasterio  # noqa: E402
 from matplotlib.colors import ListedColormap  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
+from rasterio.enums import Resampling  # noqa: E402
+from rasterio.merge import merge  # noqa: E402
+from scipy.ndimage import uniform_filter  # noqa: E402
 
-from evolution_filters import FILTERS, MODEL, SEASON_PAIRS, read_thresholds  # noqa: E402
+from evolution_filters import FILTERS, SEASON_PAIRS, read_thresholds  # noqa: E402
 from mangrove import paths  # noqa: E402
 from mangrove.change import counts, evidence  # noqa: E402
 from mangrove.dataset import BANDS, SEASONS, counted, load_blocks, read  # noqa: E402
-from mangrove.evolution import (GMW_LAYERS, GMW_OF, HAZE, check_maps, grouped, ha, hazy, load, pct,  # noqa: E402
-                                sum_of, write_table)
+from mangrove.evolution import (GMW_LAYERS, GMW_OF, HAZE, MODEL, check_maps, grouped, ha, hazy, load,  # noqa: E402
+                                pct, read_band, sum_of, write_table)
 
 OUT = paths.CHANGE / MODEL
+MOSAIC = paths.CHANGE / f"{MODEL}_mosaic"
 NONE = 255
+BOOTSTRAP = 2000
+SEED = 2020
+OVERVIEW = 1600  # pixels on the long side of each region in evolution_regions.png
 FIRST, LAST = SEASONS[0], SEASONS[-1]
 WORKERS = min(8, os.cpu_count() or 1)
 
@@ -62,7 +77,7 @@ SURFACE, NO_DATA, INK, INK_2 = "#efefef", "#ffffff", "#191919", "#666666"
 MANGROVE, GAIN, LOSS = "#00b894", "#257de0", "#f47230"
 STATE_CMAP = ListedColormap([SURFACE, MANGROVE])
 CHANGE_CMAP = ListedColormap([SURFACE, MANGROVE, GAIN, LOSS])
-CROP = 256  # pixels on a side of the window of evolution_irma.png
+CROP = 256  # pixels on a side of the window of evolution_timing.png
 
 
 def recommended():
@@ -99,12 +114,12 @@ def clear_dates(block_id, season):
 
 def block_change(block_id, region, thresholds, choice):
     """Writes the change file of a block; returns its counts per pair, its mangrove per season, GMW's per year,
-    the per-season pixel counts of its gain 2017-18 to 2019-20 and stable mangrove (with NDVI and clear dates for
-    evolution_irma.csv), and its change 2017-18 to 2024-25 in pixels (gain, loss)."""
+    the per-season pixel counts of its gain 2017-18 to 2019-20 and stable mangrove (with NDVI, clear dates and haze
+    for evolution_timing.csv), and its change 2017-18 to 2024-25 in pixels (gain, loss)."""
     comparable, state, gmw = decode(block_id, region, thresholds, choice)
     with rasterio.open(paths.prediction_path(MODEL, SEASONS[1], block_id)) as src:
         profile = src.profile
-    profile.update(count=4, dtype="uint8", nodata=NONE, compress="deflate")
+    profile.update(count=4, dtype="uint8", nodata=NONE, compress="deflate", photometric="minisblack")
     out = np.full((4, *comparable.shape), NONE, "uint8")
     out[:3, comparable] = state[:, comparable]
     a, b = state[0], state[-1]
@@ -129,47 +144,61 @@ def block_change(block_id, region, thresholds, choice):
             raise AssertionError(f"{block_id}: the change band disagrees with the counts")
     gain = comparable & ~state[0] & state[1]
     stable = comparable & state.all(0)
-    res["irma"] = {"gain": gain.sum(), "gain_gmw_2018": (gain & gmw["gmw_2018"]).sum(), "stable": stable.sum(),
+    res["timing"] = {"gain": gain.sum(), "gain_gmw_2018": (gain & gmw["gmw_2018"]).sum(), "stable": stable.sum(),
                    "ndvi": {}, "clear": {}, "hazy": {}}
     for s in SEASONS:
         x = read(block_id, s)[0]
         v, c, h = ndvi(block_id, s, x), clear_dates(block_id, s), x[BANDS.index("blue")] > HAZE
-        res["irma"]["ndvi"][s] = (v[gain], v[stable])
-        res["irma"]["clear"][s] = (c[gain], c[stable])
-        res["irma"]["hazy"][s] = (h[gain], h[stable])
+        res["timing"]["ndvi"][s] = (v[gain], v[stable])
+        res["timing"]["clear"][s] = (c[gain], c[stable])
+        res["timing"]["hazy"][s] = (h[gain], h[stable])
     return res
 
 
-def zone_rows(blocks, res):
+def nets(c):
+    """Our net change and GMW's, in percent, from counts (..., 9) of mangrove.change.counts."""
+    with np.errstate(invalid="ignore", divide="ignore"):
+        return (100 * (c[..., 1] - c[..., 2]) / (c[..., 0] + c[..., 2]),
+                100 * (c[..., 6] - c[..., 7]) / (c[..., 5] + c[..., 7]))
+
+
+def zone_rows(blocks, res, rng):
     rows = []
     for region, zone, split, members in grouped(blocks):
         ids = [r["block_id"] for r in members]
+        pick = rng.integers(0, len(ids), (BOOTSTRAP, len(ids)))
         m, g = sum_of(res, ids, "mangrove"), sum_of(res, ids, "gmw")
         row = {"region": region, "zone": zone, "split": split, "blocks": len(ids),
-               **{f"mangrove_{s}_ha": ha(v) for s, v in zip(SEASONS, m)}}
+               **{f"mangrove_{s}_ha": ha(v) for s, v in zip(SEASONS, m)},
+               **{f"{layer}_ha": ha(v) for layer, v in zip(GMW_LAYERS, g)}}
         for x, y in SEASON_PAIRS:
-            stable, gain, loss = sum_of(res, ids, (x, y))[:3]
+            per_block = np.array([res[b][x, y] for b in ids], float)
+            stable, gain, loss = per_block.sum(0)[:3]
+            ours, theirs = nets(per_block[pick].sum(1))
             key = f"{x}_{y}"
             row.update({f"{key}_gain_ha": ha(gain), f"{key}_loss_ha": ha(loss),
-                        f"{key}_net_pct": pct(gain - loss, stable + loss)})
-        row.update({f"{layer}_ha": ha(v) for layer, v in zip(GMW_LAYERS, g)})
-        row["gmw_2018_2025_net_pct"] = pct(g[-1] - g[0], g[0])
+                        f"{key}_net_pct": pct(gain - loss, stable + loss),
+                        f"{key}_net_low": round(float(np.nanpercentile(ours, 2.5)), 1),
+                        f"{key}_net_high": round(float(np.nanpercentile(ours, 97.5)), 1),
+                        f"{key}_gmw_net_pct": round(float(nets(per_block.sum(0))[1]), 1),
+                        f"{key}_diff_low": round(float(np.nanpercentile(ours - theirs, 2.5)), 1),
+                        f"{key}_diff_high": round(float(np.nanpercentile(ours - theirs, 97.5)), 1)})
         rows.append(row)
     return rows
 
 
-def irma_rows(blocks, res):
+def timing_rows(blocks, res):
     rows = []
     for region in dict.fromkeys(r["region"] for r in blocks):
         ids = [r["block_id"] for r in blocks if r["region"] == region]
-        gain = sum(res[b]["irma"]["gain"] for b in ids)
+        gain = sum(res[b]["timing"]["gain"] for b in ids)
         row = {"region": region, f"gain_{FIRST}_{SEASONS[1]}_ha": ha(gain),
-               "gain_in_gmw_2018_pct": pct(sum(res[b]["irma"]["gain_gmw_2018"] for b in ids), gain),
-               "stable_mangrove_ha": ha(sum(res[b]["irma"]["stable"] for b in ids))}
+               "gain_in_gmw_2018_pct": pct(sum(res[b]["timing"]["gain_gmw_2018"] for b in ids), gain),
+               "stable_mangrove_ha": ha(sum(res[b]["timing"]["stable"] for b in ids))}
         for what, key in (("ndvi", "ndvi"), ("clear_dates", "clear"), ("hazy_pct", "hazy")):
             for s in SEASONS:
                 for k, label in ((0, "gain"), (1, "stable")):
-                    v = np.concatenate([res[b]["irma"][key][s][k] for b in ids]).astype("float32")
+                    v = np.concatenate([res[b]["timing"][key][s][k] for b in ids]).astype("float32")
                     stat = 100 * np.mean(v) if key == "hazy" else np.nanmedian(v)
                     row[f"{label}_{what}_{s}"] = round(float(stat), 3) if v.size else float("nan")
         rows.append(row)
@@ -202,8 +231,8 @@ def maps_figure(blocks, res):
         with rasterio.open(OUT / f"{b}.tif") as src:
             band = src.read()
         comparable = band[0] != NONE
-        g18 = rasterio.open(paths.label_path("gmw_2018", b)).read(1) == 1
-        g25 = rasterio.open(paths.label_path("gmw_2025", b)).read(1) == 1
+        g18 = read_band(paths.label_path("gmw_2018", b), 1) == 1
+        g25 = read_band(paths.label_path("gmw_2025", b), 1) == 1
         gmw_change = np.select([g18 & g25, ~g18 & g25, g18 & ~g25], [1, 2, 3], 0)
         for j, s in enumerate(SEASONS):
             show(axes[i, j], band[j], STATE_CMAP, comparable)
@@ -230,17 +259,21 @@ def by_zone_figure(rows):
             if (r["version"], r["filter"], float(r["param"]), r["from"], r["to"]) == ("fixed", "hmm", 0.5, FIRST, LAST):
                 raw[r["region"], r["zone"], r["split"]] = float(r["net_pct"])
     zones = [r for r in rows if r["split"] in ("train", "val", "test") or r["zone"] == "Total"]
+    key = f"{FIRST}_{LAST}"
     labels = [textwrap.fill((r["zone"].split(": ")[-1] if r["zone"] != "Total" else f"Total {r['region'] or 'general'}")
                             + (f" ({r['split']})" if r["split"] else ""), 34) for r in zones]
     series = [("Mapas tal cual (umbral fijo, sin filtro)", [raw[r["region"], r["zone"], r["split"]] for r in zones],
                LOSS),
-              ("Calibrados y filtrados (HMM)", [r[f"{FIRST}_{LAST}_net_pct"] for r in zones], GAIN),
-              ("GMW v4.1, 2018 → 2025", [r["gmw_2018_2025_net_pct"] for r in zones], INK_2)]
+              ("Calibrados y filtrados (HMM), con su intervalo del 95 %", [r[f"{key}_net_pct"] for r in zones], GAIN),
+              ("GMW v4.1, 2018 → 2025", [r[f"{key}_gmw_net_pct"] for r in zones], INK_2)]
     y = np.arange(len(zones))
     h = 0.26
     fig, ax = plt.subplots(figsize=(9, 0.6 * len(zones) + 1.6))
     for k, (name, values, color) in enumerate(series):
         ax.barh(y + (k - 1) * h, values, height=h * 0.9, color=color, label=name)
+    net = np.array([r[f"{key}_net_pct"] for r in zones])
+    low, high = np.array([r[f"{key}_net_low"] for r in zones]), np.array([r[f"{key}_net_high"] for r in zones])
+    ax.errorbar(net, y, xerr=[net - low, high - net], fmt="none", ecolor=INK, elinewidth=1, capsize=2)
     ax.axvline(0, color=INK_2, lw=0.8)
     ax.set_yticks(y, labels, fontsize=8, color=INK)
     ax.invert_yaxis()
@@ -251,29 +284,28 @@ def by_zone_figure(rows):
         ax.spines[side].set_visible(False)
     ax.tick_params(axis="x", labelsize=8, colors=INK_2)
     ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3, fontsize=8, frameon=False)
-    fig.suptitle("Cambio neto por zona: los mapas tal cual inventan expansión;\ncalibrados y filtrados se acercan a GMW",
+    fig.suptitle("Cambio neto por zona: los mapas tal cual inventan expansión;\ncalibrados y filtrados son compatibles "
+                 "con GMW dentro de su intervalo",
                  fontsize=10, color=INK, x=0.02, ha="left")
     fig.tight_layout()
     fig.savefig(paths.FIGURES / "evolution_by_zone.png", dpi=150)
     plt.close(fig)
 
 
-def irma_figure(blocks, thresholds, choice):
+def timing_figure(blocks, thresholds, choice):
     candidates = [r for r in blocks if r["zone"].endswith("Jardines del Rey") and r["split"] == "test"]
     best = None
     for r in candidates:
         comparable, state, _ = decode(r["block_id"], r["region"], thresholds, choice)
         gain = (comparable & ~state[0] & state[1]).astype("float32")
-        k = np.ones(CROP // 4)
-        density = np.apply_along_axis(lambda v: np.convolve(v, k, "same"), 0, gain)
-        density = np.apply_along_axis(lambda v: np.convolve(v, k, "same"), 1, density)
+        density = uniform_filter(gain, CROP // 4, mode="constant")
         i, j = np.unravel_index(np.argmax(density), density.shape)
         if best is None or density[i, j] > best[0]:
-            best = (density[i, j], r, i, j)
-    _, r, i, j = best
+            best = (density[i, j], r, i, j, density.shape)
+    _, r, i, j, shape = best
     b = r["block_id"]
-    r0 = int(np.clip(i - CROP // 2, 0, density.shape[0] - CROP))
-    c0 = int(np.clip(j - CROP // 2, 0, density.shape[1] - CROP))
+    r0 = int(np.clip(i - CROP // 2, 0, shape[0] - CROP))
+    c0 = int(np.clip(j - CROP // 2, 0, shape[1] - CROP))
     win = (slice(r0, r0 + CROP), slice(c0, c0 + CROP))
     rows = ["Falso color (IR cercano, rojo, verde)", "NDVI", "Probabilidad U-Net", "GMW v4.1"]
     fig, axes = plt.subplots(len(rows), len(SEASONS), figsize=(3 * len(SEASONS), 3 * len(rows)))
@@ -296,9 +328,60 @@ def irma_figure(blocks, thresholds, choice):
     fig.suptitle(f"Jardines del Rey, {b} (test), {CROP * 10 / 1000:.1f} km de lado: la zona con más ganancia "
                  f"{FIRST} → {SEASONS[1]}", fontsize=10, color=INK)
     fig.tight_layout(rect=(0, 0, 1, 0.97))
-    fig.savefig(paths.FIGURES / "evolution_irma.png", dpi=150)
+    fig.savefig(paths.FIGURES / "evolution_timing.png", dpi=150)
     plt.close(fig)
     return b, (r0, c0)
+
+
+def slug(region):
+    return "zapata" if region.startswith("Ciénaga") else "norte" if region.startswith("Norte") else region.lower()
+
+
+def write_mosaics(blocks):
+    """One file per region with the four bands of every block; {region: path}."""
+    MOSAIC.mkdir(parents=True, exist_ok=True)
+    out = {}
+    for region in dict.fromkeys(r["region"] for r in blocks):
+        files = [OUT / f"{r['block_id']}.tif" for r in blocks if r["region"] == region]
+        data, transform = merge(files, nodata=NONE, method="first")  # a pixel counts in one block, 255 in the rest
+        with rasterio.open(files[0]) as src:
+            profile, descriptions, tags = src.profile, src.descriptions, src.tags()
+        profile.update(width=data.shape[2], height=data.shape[1], transform=transform, tiled=True, blockxsize=512,
+                       blockysize=512, compress="deflate")
+        path = MOSAIC / f"{slug(region)}.tif"
+        with rasterio.open(path, "w", **profile) as dst:
+            dst.write(data)
+            dst.update_tags(**tags, region=region)
+            for i, d in enumerate(descriptions, 1):
+                dst.set_band_description(i, d)
+        out[region] = path
+    return out
+
+
+VERSION_NAMES = {"fixed": "umbral fijo", "calibrated": "un umbral por temporada", "regional": "umbrales por región"}
+FILTER_NAMES = {"margin": "margen", "hmm": "HMM", "hmm_haze": "HMM sin bruma"}
+
+
+def regions_figure(mosaics, choice):
+    fig, axes = plt.subplots(1, len(mosaics), figsize=(7 * len(mosaics), 6))
+    for ax, (region, path) in zip(np.atleast_1d(axes), mosaics.items()):
+        with rasterio.open(path) as src:
+            f = max(src.width, src.height) / OVERVIEW
+            band = src.read(4, out_shape=(round(src.height / f), round(src.width / f)), resampling=Resampling.mode)
+            km = src.width * src.res[0] / 1000
+        show(ax, band, CHANGE_CMAP, band != NONE)
+        ax.set_title(f"{region}\n{km:.0f} km de ancho; cada punto resume {f * src.res[0]:.0f} m (clase más frecuente)",
+                     fontsize=10, color=INK)
+    fig.legend(handles=[Patch(color=SURFACE, label="sin manglar"), Patch(color=MANGROVE, label="manglar estable"),
+                        Patch(color=GAIN, label="ganancia"), Patch(color=LOSS, label="pérdida"),
+                        Patch(facecolor=NO_DATA, edgecolor="#d0d0d0", label="fuera de los bloques o no comparable")],
+               loc="lower center", ncol=5, frameon=False, fontsize=9)
+    fig.suptitle(f"Cambio del manglar {FIRST} → {LAST} por región (U-Net calibrada, {VERSION_NAMES[choice[0]]}, "
+                 f"{FILTER_NAMES[choice[1]]} {choice[2]:g})",
+                 fontsize=11, color=INK)
+    fig.tight_layout(rect=(0, 0.05, 1, 0.95))
+    fig.savefig(paths.FIGURES / "evolution_regions.png", dpi=150)
+    plt.close(fig)
 
 
 def main():
@@ -312,27 +395,33 @@ def main():
         res = dict(zip((r["block_id"] for r in blocks),
                        pool.map(partial(block_change, thresholds=thresholds, choice=choice),
                                 (r["block_id"] for r in blocks), (r["region"] for r in blocks))))
-    zones = zone_rows(blocks, res)
+    zones = zone_rows(blocks, res, np.random.default_rng(SEED))
     write_table("evolution_by_zone.csv", zones)
-    irma = irma_rows(blocks, res)
-    write_table("evolution_irma.csv", irma)
+    timing = timing_rows(blocks, res)
+    write_table("evolution_timing.csv", timing)
+    mosaics = write_mosaics(blocks)
     paths.FIGURES.mkdir(parents=True, exist_ok=True)
     maps_figure(blocks, res)
     by_zone_figure(zones)
-    b, corner = irma_figure(blocks, thresholds, choice)
+    regions_figure(mosaics, choice)
+    b, corner = timing_figure(blocks, thresholds, choice)
 
     for r in zones:
         if r["zone"] == "Total":
+            k = f"{FIRST}_{LAST}"
             print(f"   {r['region'] or 'All':<42} " + ", ".join(f"{s} {r[f'mangrove_{s}_ha']:,}" for s in SEASONS)
-                  + f" ha; net {r[f'{FIRST}_{LAST}_net_pct']:+.1f} % (GMW {r['gmw_2018_2025_net_pct']:+.1f} %)")
-    for r in irma:
+                  + f" ha; net {r[f'{k}_net_pct']:+.1f} % ({r[f'{k}_net_low']:+.1f} to {r[f'{k}_net_high']:+.1f}), "
+                    f"GMW {r[f'{k}_gmw_net_pct']:+.1f} %, difference {r[f'{k}_diff_low']:+.1f} to "
+                    f"{r[f'{k}_diff_high']:+.1f}")
+    for r in timing:
         print(f"   {r['region']}: gain {FIRST} to {SEASONS[1]} {r[f'gain_{FIRST}_{SEASONS[1]}_ha']:,} ha, "
               f"{r['gain_in_gmw_2018_pct']} % already mangrove in GMW 2018; NDVI of the gain "
               + ", ".join(f"{s} {r[f'gain_ndvi_{s}']}" for s in SEASONS) + "; of the stable mangrove "
               + ", ".join(f"{s} {r[f'stable_ndvi_{s}']}" for s in SEASONS) + "; clear dates of the gain "
               + ", ".join(f"{s} {r[f'gain_clear_dates_{s}']}" for s in SEASONS) + "; hazy share of the gain "
               + ", ".join(f"{s} {r[f'gain_hazy_pct_{s}']} %" for s in SEASONS))
-    print(f"   figures in reports/figures (evolution_irma.png: {b}, window at row {corner[0]}, col {corner[1]})")
+    print(f"   mosaics in {MOSAIC}; figures in reports/figures (evolution_timing.png: {b}, window at row "
+          f"{corner[0]}, col {corner[1]})")
 
 
 if __name__ == "__main__":
