@@ -28,7 +28,7 @@ would read L = 0 as no mangrove or as unclear.
 """
 import numpy as np
 
-CLIP = 0.5  # percent: the probabilities are stored in whole percent, so 0 and 100 are clipped to keep logit finite
+CLIP = 0.25  # percent: 0 and 100 are clipped to keep logit finite, off the half-percent steps the thresholds sit on
 
 
 def logit(percent):
