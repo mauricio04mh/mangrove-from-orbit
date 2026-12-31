@@ -11,7 +11,7 @@ import numpy as np
 import rasterio
 
 from mangrove import paths
-from mangrove.dataset import SEASONS, counted
+from mangrove.dataset import NODATA, SEASONS, counted
 
 MODELS = ("unet", "rf")
 GMW_OF = {"2017-18": "gmw_2018", "2019-20": "gmw_2020", "2024-25": "gmw_2025"}  # GMW v4.1 of each season's year
@@ -19,6 +19,7 @@ GMW_LAYERS = tuple(GMW_OF.values())
 NONE = 255  # no input, in band 1 and 2 of the maps
 MIN_CLEAR = 2
 PIXEL_HA = 0.01
+HAZE = 0.08  # blue reflectance above which a pixel of a composite is taken as hazy or cloudy (mangrove canopy: ~0.02)
 
 
 def read_band(path, band):
@@ -47,6 +48,16 @@ def load(block_id):
             comparable &= src.read(src.descriptions.index("clear_dates") + 1) >= MIN_CLEAR
     gmw = {layer: read_band(paths.label_path(layer, block_id), 1) == 1 for layer in GMW_LAYERS}
     return comparable, prob, gmw
+
+
+def hazy(block_id, season):
+    """Pixels of a season's composite that look hazy or cloudy: blue reflectance above HAZE. Leftover cloud and haze
+    raise the blue; a canopy that lost its leaves does not. Bright sand, salt flats and buildings pass it too, in every
+    season alike; they are not mangrove in any."""
+    with rasterio.open(paths.composite_path(season, block_id)) as src:
+        i = src.descriptions.index("blue")
+        blue = src.read(i + 1)
+        return (blue != NODATA) & (blue * src.scales[i] > HAZE)
 
 
 def check_maps(blocks):

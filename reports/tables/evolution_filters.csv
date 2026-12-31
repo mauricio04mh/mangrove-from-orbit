@@ -41,6 +41,30 @@ Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm,0.001,2017-18,2019-20,15883,15883,15883,0,0,0.0,191,206,-0.1,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm,0.001,2019-20,2024-25,15883,15883,15883,0,0,0.0,523,568,-0.3,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm,0.001,2017-18,2024-25,15883,15883,15883,0,0,0.0,644,703,-0.4,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.5,2017-18,2019-20,14531,18198,13930,4268,601,25.2,191,206,-0.1,1.9,42.8,0.6,1.7,4747,0.0324,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.5,2019-20,2024-25,18198,19057,16373,2684,1825,4.7,523,568,-0.3,4.2,21.4,6.2,20.0,4230,0.0806,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.5,2017-18,2024-25,14531,19057,13862,5195,669,31.1,644,703,-0.4,4.9,39.6,9.3,8.8,5444,0.0879,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.2,2017-18,2019-20,15612,16635,15595,1040,17,6.6,191,206,-0.1,3.7,19.9,0.0,0.0,1016,0.0524,1
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.2,2019-20,2024-25,16635,16971,16487,484,148,2.0,523,568,-0.3,8.7,8.1,36.2,9.4,527,0.1112,1
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.2,2017-18,2024-25,15612,16971,15448,1523,164,8.7,644,703,-0.4,8.1,19.2,36.8,8.6,1467,0.1213,1
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.1,2017-18,2019-20,15822,16257,15819,438,3,2.8,191,206,-0.1,4.3,10.0,0.0,0.0,422,0.0455,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.1,2019-20,2024-25,16257,16330,16176,154,82,0.4,523,568,-0.3,10.9,3.2,53.3,7.7,174,0.091,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.1,2017-18,2024-25,15822,16330,15737,593,85,3.2,644,703,-0.4,8.5,7.8,56.2,6.8,571,0.097,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.05,2017-18,2019-20,15880,16069,15879,190,1,1.2,191,206,-0.1,2.9,2.9,0.0,0.0,185,0.019,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.05,2019-20,2024-25,16069,16067,16022,45,47,-0.0,523,568,-0.3,12.2,1.0,72.5,6.0,52,0.0669,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.05,2017-18,2024-25,15880,16067,15832,235,48,1.2,644,703,-0.4,6.4,2.3,75.2,5.1,230,0.0625,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.02,2017-18,2019-20,15894,15946,15894,52,0,0.3,191,206,-0.1,1.5,0.4,nan,0.0,51,0.0035,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.02,2019-20,2024-25,15946,15940,15929,11,18,-0.0,523,568,-0.3,14.5,0.3,86.6,2.7,12,0.0302,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.02,2017-18,2024-25,15894,15940,15877,63,18,0.3,644,703,-0.4,4.0,0.4,91.0,2.3,62,0.026,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.01,2017-18,2019-20,15889,15909,15889,20,0,0.1,191,206,-0.1,0.5,0.1,nan,0.0,20,0.0005,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.01,2019-20,2024-25,15909,15906,15906,0,3,-0.0,523,568,-0.3,nan,0.0,94.2,0.5,0,0.0053,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.01,2017-18,2024-25,15889,15906,15886,20,3,0.1,644,703,-0.4,0.4,0.0,99.0,0.4,20,0.0046,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.005,2017-18,2019-20,15890,15897,15890,7,0,0.0,191,206,-0.1,0.0,0.0,nan,0.0,7,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.005,2019-20,2024-25,15897,15897,15897,0,0,0.0,523,568,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.005,2017-18,2024-25,15890,15897,15890,7,0,0.0,644,703,-0.4,0.0,0.0,nan,0.0,7,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.001,2017-18,2019-20,15892,15892,15892,0,0,0.0,191,206,-0.1,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.001,2019-20,2024-25,15892,15892,15892,0,0,0.0,523,568,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,hmm_haze,0.001,2017-18,2024-25,15892,15892,15892,0,0,0.0,644,703,-0.4,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,margin,0,2017-18,2019-20,14968,18176,14197,3980,771,21.4,191,206,-0.1,2.0,41.2,0.6,2.1,4634,0.0323,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,margin,0,2019-20,2024-25,18176,16479,14985,1494,3192,-9.3,523,568,-0.3,6.1,17.3,5.1,28.9,4349,0.0882,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,margin,0,2017-18,2024-25,14968,16479,13438,3042,1530,10.1,644,703,-0.4,6.1,29.0,6.3,13.8,4215,0.0959,0
@@ -83,6 +107,30 @@ Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm,0.001,2017-18,2019-20,15472,15472,15472,0,0,0.0,191,206,-0.1,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm,0.001,2019-20,2024-25,15472,15472,15472,0,0,0.0,523,568,-0.3,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm,0.001,2017-18,2024-25,15472,15472,15472,0,0,0.0,644,703,-0.4,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.5,2017-18,2019-20,14953,18191,14210,3981,743,21.7,191,206,-0.1,2.0,41.2,0.6,2.0,4608,0.0324,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.5,2019-20,2024-25,18191,16455,14993,1462,3198,-9.5,523,568,-0.3,6.1,17.0,5.2,29.2,4323,0.0887,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.5,2017-18,2024-25,14953,16455,13419,3036,1534,10.0,644,703,-0.4,6.1,29.0,6.5,14.2,4210,0.0968,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.2,2017-18,2019-20,15417,16049,15393,656,24,4.1,191,206,-0.1,3.9,13.5,0.0,0.0,653,0.048,1
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.2,2019-20,2024-25,16049,16096,15856,240,193,0.3,523,568,-0.3,10.4,4.8,29.4,10.0,345,0.1072,1
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.2,2017-18,2024-25,15417,16096,15202,895,215,4.4,644,703,-0.4,8.3,11.5,29.8,9.1,953,0.1127,1
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.1,2017-18,2019-20,15490,15750,15487,263,3,1.7,191,206,-0.1,3.2,4.4,0.0,0.0,258,0.0255,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.1,2019-20,2024-25,15750,15698,15648,50,102,-0.3,523,568,-0.3,13.3,1.3,45.5,8.1,98,0.0852,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.1,2017-18,2024-25,15490,15698,15385,313,105,1.3,644,703,-0.4,6.7,3.3,48.9,7.3,343,0.082,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.05,2017-18,2019-20,15506,15608,15505,103,1,0.7,191,206,-0.1,2.2,1.2,0.0,0.0,101,0.0092,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.05,2019-20,2024-25,15608,15561,15549,13,59,-0.3,523,568,-0.3,16.3,0.4,63.7,6.6,32,0.0682,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.05,2017-18,2024-25,15506,15561,15446,115,60,0.4,644,703,-0.4,4.6,0.8,67.5,5.7,128,0.06,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.02,2017-18,2019-20,15495,15521,15495,27,0,0.2,191,206,-0.1,0.7,0.1,nan,0.0,26,0.0009,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.02,2019-20,2024-25,15521,15499,15499,0,22,-0.1,523,568,-0.3,nan,0.0,81.1,3.2,4,0.0322,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.02,2017-18,2024-25,15495,15499,15472,27,22,0.0,644,703,-0.4,0.7,0.0,85.1,2.7,30,0.0272,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.01,2017-18,2019-20,15483,15491,15483,8,0,0.1,191,206,-0.1,0.0,0.0,nan,0.0,8,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.01,2019-20,2024-25,15491,15486,15486,0,5,-0.0,523,568,-0.3,nan,0.0,91.5,0.7,0,0.0076,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.01,2017-18,2024-25,15483,15486,15478,8,5,0.0,644,703,-0.4,0.0,0.0,97.2,0.6,8,0.0065,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.005,2017-18,2019-20,15479,15482,15479,3,0,0.0,191,206,-0.1,0.0,0.0,nan,0.0,3,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.005,2019-20,2024-25,15482,15482,15482,0,0,0.0,523,568,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.005,2017-18,2024-25,15479,15482,15479,3,0,0.0,644,703,-0.4,0.0,0.0,nan,0.0,3,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.001,2017-18,2019-20,15480,15480,15480,0,0,0.0,191,206,-0.1,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.001,2019-20,2024-25,15480,15480,15480,0,0,0.0,523,568,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,hmm_haze,0.001,2017-18,2024-25,15480,15480,15480,0,0,0.0,644,703,-0.4,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,margin,0,2017-18,2019-20,16681,18176,15151,3025,1530,9.0,191,206,-0.1,2.3,36.4,0.5,3.7,4452,0.0312,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,margin,0,2019-20,2024-25,18176,17369,15568,1801,2608,-4.4,523,568,-0.3,5.4,18.5,5.5,25.4,4095,0.0878,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,margin,0,2017-18,2024-25,16681,17369,14707,2662,1974,4.1,644,703,-0.4,6.3,26.2,5.6,15.7,4288,0.0933,0
@@ -125,6 +173,30 @@ Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm,0.001,2017-18,2019-20,16346,16346,16346,0,0,0.0,191,206,-0.1,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm,0.001,2019-20,2024-25,16346,16346,16346,0,0,0.0,523,568,-0.3,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm,0.001,2017-18,2024-25,16346,16346,16346,0,0,0.0,644,703,-0.4,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.5,2017-18,2019-20,16651,18193,15167,3026,1484,9.3,191,206,-0.1,2.3,36.4,0.5,3.6,4407,0.0314,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.5,2019-20,2024-25,18193,17343,15577,1766,2616,-4.7,523,568,-0.3,5.4,18.3,5.6,25.8,4067,0.0885,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.5,2017-18,2024-25,16651,17343,14683,2660,1968,4.2,644,703,-0.4,6.3,26.2,5.8,16.1,4276,0.0944,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.2,2017-18,2019-20,16440,16846,16294,552,146,2.5,191,206,-0.1,4.5,12.9,0.2,0.1,671,0.0457,1
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.2,2019-20,2024-25,16846,16828,16609,219,237,-0.1,523,568,-0.3,10.1,4.2,24.7,10.3,369,0.1041,1
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.2,2017-18,2024-25,16440,16828,16064,764,376,2.4,644,703,-0.4,8.9,10.6,17.8,9.5,988,0.1085,1
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.1,2017-18,2019-20,16388,16605,16373,232,15,1.3,191,206,-0.1,4.1,4.9,0.0,0.0,238,0.0292,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.1,2019-20,2024-25,16605,16551,16470,82,135,-0.3,523,568,-0.3,12.4,1.9,38.6,9.2,154,0.0952,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.1,2017-18,2024-25,16388,16551,16238,314,150,1.0,644,703,-0.4,7.9,3.9,39.0,8.3,378,0.0921,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.05,2017-18,2019-20,16390,16479,16387,92,3,0.5,191,206,-0.1,2.6,1.3,0.0,0.0,93,0.0097,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.05,2019-20,2024-25,16479,16437,16399,38,80,-0.3,523,568,-0.3,10.1,0.7,53.4,7.5,72,0.0772,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.05,2017-18,2024-25,16390,16437,16307,130,83,0.3,644,703,-0.4,5.5,1.1,55.8,6.6,159,0.0689,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.02,2017-18,2019-20,16385,16407,16384,23,1,0.1,191,206,-0.1,0.7,0.1,0.0,0.0,24,0.0008,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.02,2019-20,2024-25,16407,16364,16364,0,43,-0.3,523,568,-0.3,nan,0.0,76.5,5.8,10,0.058,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.02,2017-18,2024-25,16385,16364,16342,23,44,-0.1,644,703,-0.4,0.6,0.0,79.3,4.9,32,0.0492,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.01,2017-18,2019-20,16369,16378,16369,8,0,0.1,191,206,-0.1,0.0,0.0,nan,0.0,8,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.01,2019-20,2024-25,16378,16356,16356,0,21,-0.1,523,568,-0.3,nan,0.0,86.4,3.2,3,0.033,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.01,2017-18,2024-25,16369,16356,16348,8,21,-0.1,644,703,-0.4,0.0,0.0,90.4,2.7,10,0.0279,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.005,2017-18,2019-20,16358,16359,16358,1,0,0.0,191,206,-0.1,0.0,0.0,nan,0.0,1,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.005,2019-20,2024-25,16359,16354,16354,0,5,-0.0,523,568,-0.3,nan,0.0,94.2,0.9,0,0.0089,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.005,2017-18,2024-25,16358,16354,16352,1,5,-0.0,644,703,-0.4,0.0,0.0,100.0,0.7,1,0.0077,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.001,2017-18,2019-20,16354,16354,16354,0,0,0.0,191,206,-0.1,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.001,2019-20,2024-25,16354,16354,16354,0,0,0.0,523,568,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,hmm_haze,0.001,2017-18,2024-25,16354,16354,16354,0,0,0.0,644,703,-0.4,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,margin,0,2017-18,2019-20,9599,10191,7809,2382,1790,6.2,169,268,-1.1,1.5,21.5,0.4,2.7,4073,0.019,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,margin,0,2019-20,2024-25,10191,12802,8681,4120,1510,25.6,685,572,1.2,5.7,34.0,1.7,4.4,5119,0.0749,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,margin,0,2017-18,2024-25,9599,12802,7589,5213,2010,33.4,779,765,0.2,7.5,49.9,1.9,4.9,6513,0.0972,0
@@ -167,6 +239,30 @@ Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm,0.005,2017-18,
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm,0.001,2017-18,2019-20,9415,9415,9415,0,0,0.0,169,268,-1.1,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm,0.001,2019-20,2024-25,9415,9415,9415,0,0,0.0,685,572,1.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm,0.001,2017-18,2024-25,9415,9415,9415,0,0,0.0,779,765,0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.5,2017-18,2019-20,9597,10191,7810,2381,1787,6.2,169,268,-1.1,1.5,21.5,0.4,2.7,4069,0.0189,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.5,2019-20,2024-25,10191,12802,8681,4120,1510,25.6,685,572,1.2,5.7,34.0,1.7,4.4,5119,0.0749,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.5,2017-18,2024-25,9597,12802,7589,5212,2008,33.4,779,765,0.2,7.5,49.9,1.9,4.9,6509,0.0973,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.2,2017-18,2019-20,9085,9864,8923,941,162,8.6,169,268,-1.1,2.7,15.3,0.8,0.5,1070,0.0352,1
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.2,2019-20,2024-25,9864,10800,9602,1198,262,9.5,685,572,1.2,5.5,9.6,2.2,1.0,1263,0.0525,1
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.2,2017-18,2024-25,9085,10800,8707,2093,377,18.9,779,765,0.2,9.7,26.0,2.9,1.4,2105,0.1064,1
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.1,2017-18,2019-20,9112,9690,9078,612,34,6.3,169,268,-1.1,3.4,12.3,0.2,0.0,622,0.0385,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.1,2019-20,2024-25,9690,9965,9626,339,64,2.8,685,572,1.2,2.7,1.3,3.5,0.4,342,0.0135,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.1,2017-18,2024-25,9112,9965,9024,941,88,9.4,779,765,0.2,12.8,15.5,5.7,0.7,830,0.0977,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.05,2017-18,2019-20,9196,9575,9194,381,2,4.1,169,268,-1.1,3.8,8.6,0.0,0.0,367,0.0353,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.05,2019-20,2024-25,9575,9595,9565,30,10,0.2,685,572,1.2,0.2,0.0,8.3,0.1,37,0.0014,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.05,2017-18,2024-25,9196,9595,9184,411,12,4.3,779,765,0.2,20.0,10.6,18.5,0.3,319,0.086,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.02,2017-18,2019-20,9319,9479,9319,160,0,1.7,169,268,-1.1,4.8,4.6,nan,0.0,152,0.0258,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.02,2019-20,2024-25,9479,9478,9478,0,1,-0.0,685,572,1.2,nan,0.0,19.4,0.0,1,0.0003,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.02,2017-18,2024-25,9319,9478,9318,160,1,1.7,779,765,0.2,24.9,5.1,30.1,0.0,114,0.0471,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.01,2017-18,2019-20,9369,9441,9369,72,0,0.8,169,268,-1.1,6.9,2.9,nan,0.0,67,0.0195,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.01,2019-20,2024-25,9441,9441,9441,0,0,-0.0,685,572,1.2,nan,0.0,38.9,0.0,0,0.0001,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.01,2017-18,2024-25,9369,9441,9369,72,0,0.8,779,765,0.2,25.9,2.4,55.6,0.0,51,0.0233,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.005,2017-18,2019-20,9404,9424,9404,20,0,0.2,169,268,-1.1,8.8,1.1,nan,0.0,19,0.0079,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.005,2019-20,2024-25,9424,9424,9424,0,0,0.0,685,572,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.005,2017-18,2024-25,9404,9424,9404,20,0,0.2,779,765,0.2,25.3,0.7,nan,0.0,14,0.0066,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.001,2017-18,2019-20,9416,9416,9416,0,0,0.0,169,268,-1.1,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.001,2019-20,2024-25,9416,9416,9416,0,0,0.0,685,572,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,hmm_haze,0.001,2017-18,2024-25,9416,9416,9416,0,0,0.0,779,765,0.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,margin,0,2017-18,2019-20,9997,10191,7986,2205,2011,1.9,169,268,-1.1,1.6,21.0,0.4,3.0,4120,0.0187,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,margin,0,2019-20,2024-25,10191,10600,7793,2808,2398,4.0,685,572,1.2,5.7,23.4,1.8,7.5,4747,0.0628,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,margin,0,2017-18,2024-25,9997,10600,6929,3671,3068,6.0,779,765,0.2,8.3,39.0,2.1,8.5,6080,0.0891,0
@@ -209,6 +305,30 @@ Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm,0.005,201
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm,0.001,2017-18,2019-20,9064,9064,9064,0,0,0.0,169,268,-1.1,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm,0.001,2019-20,2024-25,9064,9064,9064,0,0,0.0,685,572,1.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm,0.001,2017-18,2024-25,9064,9064,9064,0,0,0.0,779,765,0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.5,2017-18,2019-20,9995,10191,7986,2205,2008,2.0,169,268,-1.1,1.6,21.0,0.4,3.0,4116,0.0187,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.5,2019-20,2024-25,10191,10600,7793,2807,2398,4.0,685,572,1.2,5.7,23.4,1.8,7.5,4747,0.0628,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.5,2017-18,2024-25,9995,10600,6930,3671,3065,6.1,779,765,0.2,8.3,39.0,2.1,8.5,6076,0.0891,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.2,2017-18,2019-20,9037,9577,8797,779,239,6.0,169,268,-1.1,3.1,14.3,0.9,0.8,987,0.0362,1
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.2,2019-20,2024-25,9577,9739,9164,575,413,1.7,685,572,1.2,4.0,3.3,2.0,1.5,862,0.0278,1
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.2,2017-18,2024-25,9037,9739,8419,1319,617,7.8,779,765,0.2,11.4,19.2,2.8,2.3,1652,0.0961,1
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.1,2017-18,2019-20,8895,9345,8853,492,41,5.1,169,268,-1.1,3.8,11.0,0.3,0.0,513,0.0384,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.1,2019-20,2024-25,9345,9253,9217,36,128,-1.0,685,572,1.2,0.2,0.0,2.8,0.6,155,0.0052,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.1,2017-18,2024-25,8895,9253,8725,528,170,4.0,779,765,0.2,18.9,12.8,7.4,1.6,554,0.1003,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.05,2017-18,2019-20,8919,9197,8913,284,6,3.1,169,268,-1.1,4.1,6.8,0.0,0.0,277,0.0317,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.05,2019-20,2024-25,9197,9171,9171,0,25,-0.3,685,572,1.2,0.0,0.0,5.9,0.3,24,0.0023,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.05,2017-18,2024-25,8919,9171,8888,284,31,2.8,779,765,0.2,23.3,8.5,15.0,0.6,230,0.0763,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.02,2017-18,2019-20,9003,9113,9003,111,0,1.2,169,268,-1.1,5.8,3.8,nan,0.0,104,0.0234,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.02,2019-20,2024-25,9113,9111,9111,0,2,-0.0,685,572,1.2,nan,0.0,14.2,0.1,2,0.0005,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.02,2017-18,2024-25,9003,9111,9001,111,2,1.2,779,765,0.2,26.1,3.7,24.6,0.1,79,0.0355,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.01,2017-18,2019-20,9046,9082,9046,35,0,0.4,169,268,-1.1,8.7,1.8,nan,0.0,32,0.0131,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.01,2019-20,2024-25,9082,9081,9081,0,0,-0.0,685,572,1.2,nan,0.0,31.9,0.0,0,0.0002,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.01,2017-18,2024-25,9046,9081,9046,35,0,0.4,779,765,0.2,27.5,1.3,51.1,0.0,24,0.0126,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.005,2017-18,2019-20,9058,9072,9058,13,0,0.1,169,268,-1.1,9.5,0.8,nan,0.0,12,0.0056,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.005,2019-20,2024-25,9072,9072,9072,0,0,0.0,685,572,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.005,2017-18,2024-25,9058,9072,9058,13,0,0.1,779,765,0.2,21.3,0.4,nan,0.0,10,0.0037,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.001,2017-18,2019-20,9064,9064,9064,0,0,0.0,169,268,-1.1,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.001,2019-20,2024-25,9064,9064,9064,0,0,0.0,685,572,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,hmm_haze,0.001,2017-18,2024-25,9064,9064,9064,0,0,0.0,779,765,0.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,margin,0,2017-18,2019-20,11468,10191,8556,1635,2912,-11.1,169,268,-1.1,2.0,19.1,0.5,5.6,4459,0.0189,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,margin,0,2019-20,2024-25,10191,11153,8030,3123,2160,9.4,685,572,1.2,5.8,26.4,1.7,6.5,4806,0.0668,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,margin,0,2017-18,2024-25,11468,11153,7775,3379,3693,-2.7,779,765,0.2,8.9,38.7,2.5,11.9,6406,0.0912,0
@@ -251,6 +371,30 @@ Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm,0.005,2017-
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm,0.001,2017-18,2019-20,9797,9797,9797,0,0,0.0,169,268,-1.1,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm,0.001,2019-20,2024-25,9797,9797,9797,0,0,0.0,685,572,1.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm,0.001,2017-18,2024-25,9797,9797,9797,0,0,0.0,779,765,0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.5,2017-18,2019-20,11465,10191,8557,1634,2908,-11.1,169,268,-1.1,2.0,19.0,0.5,5.6,4455,0.0189,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.5,2019-20,2024-25,10191,11153,8031,3123,2160,9.4,685,572,1.2,5.8,26.4,1.7,6.5,4806,0.0668,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.5,2017-18,2024-25,11465,11153,7775,3378,3690,-2.7,779,765,0.2,8.9,38.7,2.5,11.9,6402,0.0912,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.2,2017-18,2019-20,10269,10186,9531,655,738,-0.8,169,268,-1.1,3.2,12.3,0.5,1.4,1361,0.0268,1
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.2,2019-20,2024-25,10186,10183,9664,519,523,-0.0,685,572,1.2,4.1,3.1,1.5,1.4,923,0.0256,1
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.2,2017-18,2024-25,10269,10183,9051,1132,1218,-0.8,779,765,0.2,11.9,17.3,1.9,3.0,2076,0.0811,1
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.1,2017-18,2019-20,9798,10049,9659,390,139,2.6,169,268,-1.1,3.5,8.0,0.8,0.4,512,0.0304,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.1,2019-20,2024-25,10049,9964,9828,136,221,-0.8,685,572,1.2,1.1,0.2,1.6,0.6,325,0.0061,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.1,2017-18,2024-25,9798,9964,9440,524,358,1.7,779,765,0.2,15.2,10.3,4.8,2.3,741,0.0801,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.05,2017-18,2019-20,9738,9911,9709,203,29,1.8,169,268,-1.1,4.3,5.1,0.2,0.0,222,0.0261,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.05,2019-20,2024-25,9911,9869,9848,21,64,-0.4,685,572,1.2,0.3,0.0,2.6,0.3,81,0.0026,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.05,2017-18,2024-25,9738,9869,9645,224,93,1.3,779,765,0.2,21.3,6.1,8.3,1.0,251,0.0595,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.02,2017-18,2019-20,9761,9823,9759,64,2,0.6,169,268,-1.1,6.5,2.5,0.0,0.0,62,0.0166,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.02,2019-20,2024-25,9823,9818,9818,0,5,-0.1,685,572,1.2,nan,0.0,8.9,0.1,5,0.0007,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.02,2017-18,2024-25,9761,9818,9753,64,7,0.6,779,765,0.2,26.3,2.2,24.2,0.2,50,0.023,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.01,2017-18,2019-20,9778,9800,9778,22,0,0.2,169,268,-1.1,8.4,1.1,nan,0.0,20,0.008,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.01,2019-20,2024-25,9800,9799,9799,0,1,-0.0,685,572,1.2,nan,0.0,19.5,0.0,1,0.0003,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.01,2017-18,2024-25,9778,9799,9778,22,1,0.2,779,765,0.2,25.8,0.7,28.0,0.0,16,0.0075,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.005,2017-18,2019-20,9795,9797,9795,2,0,0.0,169,268,-1.1,8.4,0.1,nan,0.0,2,0.0007,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.005,2019-20,2024-25,9797,9797,9797,0,0,-0.0,685,572,1.2,nan,0.0,53.8,0.0,0,0.0001,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.005,2017-18,2024-25,9795,9797,9795,2,0,0.0,779,765,0.2,12.1,0.0,61.5,0.0,2,0.0004,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.001,2017-18,2019-20,9797,9797,9797,0,0,0.0,169,268,-1.1,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.001,2019-20,2024-25,9797,9797,9797,0,0,0.0,685,572,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,hmm_haze,0.001,2017-18,2024-25,9797,9797,9797,0,0,0.0,779,765,0.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,margin,0,2017-18,2019-20,17891,20285,17067,3218,824,13.4,283,128,1.2,1.1,12.0,0.3,2.0,3984,0.0164,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,margin,0,2019-20,2024-25,20285,22988,19314,3674,971,13.3,334,519,-1.4,0.3,3.6,2.1,4.0,4551,0.0119,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,margin,0,2017-18,2024-25,17891,22988,17241,5747,650,28.5,564,594,-0.2,1.9,19.7,3.1,3.4,6175,0.0348,0
@@ -293,6 +437,30 @@ Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm,0.00
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm,0.001,2017-18,2019-20,18922,18922,18922,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm,0.001,2019-20,2024-25,18922,18922,18922,0,0,0.0,334,519,-1.4,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm,0.001,2017-18,2024-25,18922,18922,18922,0,0,0.0,564,594,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.5,2017-18,2019-20,18081,20174,17277,2897,805,11.6,283,128,1.2,1.0,10.4,0.3,1.9,3649,0.0156,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.5,2019-20,2024-25,20174,22762,19145,3617,1029,12.8,334,519,-1.4,0.3,3.4,2.9,5.8,4544,0.0151,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.5,2017-18,2024-25,18081,22762,17224,5538,857,25.9,564,594,-0.2,1.8,18.0,3.7,5.3,6169,0.0352,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.2,2017-18,2019-20,18561,19705,18539,1166,22,6.2,283,128,1.2,1.1,4.4,0.1,0.0,1167,0.0156,1
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.2,2019-20,2024-25,19705,20301,19664,637,41,3.0,334,519,-1.4,0.8,1.4,8.6,0.7,668,0.0109,1
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.2,2017-18,2024-25,18561,20301,18503,1798,58,9.4,564,594,-0.2,3.5,11.2,9.3,0.9,1750,0.0454,1
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.1,2017-18,2019-20,18821,19349,18819,531,2,2.8,283,128,1.2,1.6,3.1,0.0,0.0,519,0.0183,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.1,2019-20,2024-25,19349,19455,19340,115,10,0.5,334,519,-1.4,1.4,0.5,15.9,0.3,121,0.0065,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.1,2017-18,2024-25,18821,19455,18809,646,12,3.4,564,594,-0.2,7.1,8.2,21.1,0.4,586,0.0536,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.05,2017-18,2019-20,18943,19121,18943,179,0,0.9,283,128,1.2,2.5,1.6,0.0,0.0,173,0.0151,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.05,2019-20,2024-25,19121,19124,19119,5,2,0.0,334,519,-1.4,0.0,0.0,10.6,0.0,6,0.0005,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.05,2017-18,2024-25,18943,19124,18941,183,2,1.0,564,594,-0.2,14.8,4.8,21.8,0.1,156,0.0411,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.02,2017-18,2019-20,19008,19031,19008,24,0,0.1,283,128,1.2,4.8,0.4,nan,0.0,23,0.0052,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.02,2019-20,2024-25,19031,19031,19031,0,0,-0.0,334,519,-1.4,nan,0.0,0.0,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.02,2017-18,2024-25,19008,19031,19007,24,0,0.1,564,594,-0.2,34.0,1.4,0.0,0.0,16,0.0136,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.01,2017-18,2019-20,19014,19015,19014,2,0,0.0,283,128,1.2,13.2,0.1,nan,0.0,1,0.001,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.01,2019-20,2024-25,19015,19015,19015,0,0,-0.0,334,519,-1.4,nan,0.0,0.0,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.01,2017-18,2024-25,19014,19015,19014,2,0,0.0,564,594,-0.2,69.5,0.2,0.0,0.0,0,0.0018,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.005,2017-18,2019-20,19014,19014,19014,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.005,2019-20,2024-25,19014,19014,19014,0,0,0.0,334,519,-1.4,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.005,2017-18,2024-25,19014,19014,19014,0,0,0.0,564,594,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.001,2017-18,2019-20,19014,19014,19014,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.001,2019-20,2024-25,19014,19014,19014,0,0,0.0,334,519,-1.4,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,hmm_haze,0.001,2017-18,2024-25,19014,19014,19014,0,0,0.0,564,594,-0.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,margin,0,2017-18,2019-20,18261,20285,17269,3016,992,11.1,283,128,1.2,1.0,10.9,0.3,2.2,3953,0.0152,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,margin,0,2019-20,2024-25,20285,20975,18753,2223,1532,3.4,334,519,-1.4,0.4,3.0,2.2,6.4,3667,0.0187,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,margin,0,2017-18,2024-25,18261,20975,17062,3913,1199,14.9,564,594,-0.2,2.5,17.5,3.3,6.7,4903,0.0441,0
@@ -335,6 +503,30 @@ Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm,0.001,2017-18,2019-20,18570,18570,18570,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm,0.001,2019-20,2024-25,18570,18570,18570,0,0,0.0,334,519,-1.4,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm,0.001,2017-18,2024-25,18570,18570,18570,0,0,0.0,564,594,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.5,2017-18,2019-20,18423,20165,17454,2710,969,9.5,283,128,1.2,1.0,9.4,0.3,2.2,3630,0.0144,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.5,2019-20,2024-25,20165,20804,18615,2189,1549,3.2,334,519,-1.4,0.4,2.9,2.6,7.7,3645,0.0217,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.5,2017-18,2024-25,18423,20804,17032,3773,1391,12.9,564,594,-0.2,2.4,16.1,3.5,8.3,4949,0.0442,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.2,2017-18,2019-20,18425,19185,18389,796,36,4.1,283,128,1.2,1.4,3.9,0.2,0.0,814,0.018,1
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.2,2019-20,2024-25,19185,19340,19104,236,81,0.8,334,519,-1.4,1.4,1.0,6.3,1.0,307,0.0143,1
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.2,2017-18,2024-25,18425,19340,18315,1025,110,5.0,564,594,-0.2,5.5,10.1,7.2,1.3,1038,0.0565,1
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.1,2017-18,2019-20,18560,18853,18557,296,3,1.6,283,128,1.2,2.5,2.6,0.0,0.0,289,0.0209,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.1,2019-20,2024-25,18853,18840,18833,6,20,-0.1,334,519,-1.4,0.2,0.0,13.3,0.5,23,0.006,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.1,2017-18,2024-25,18560,18840,18538,302,23,1.5,564,594,-0.2,12.0,6.4,19.2,0.7,276,0.0546,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.05,2017-18,2019-20,18637,18722,18637,86,0,0.5,283,128,1.2,3.6,1.1,0.0,0.0,83,0.0125,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.05,2019-20,2024-25,18722,18717,18717,0,6,-0.0,334,519,-1.4,0.0,0.0,18.2,0.2,5,0.0024,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.05,2017-18,2024-25,18637,18717,18631,86,6,0.4,564,594,-0.2,21.2,3.2,30.0,0.3,71,0.0318,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.02,2017-18,2019-20,18664,18669,18664,5,0,0.0,283,128,1.2,8.9,0.2,nan,0.0,5,0.0023,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.02,2019-20,2024-25,18669,18669,18669,0,0,-0.0,334,519,-1.4,nan,0.0,0.0,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.02,2017-18,2024-25,18664,18669,18664,5,0,0.0,564,594,-0.2,55.3,0.5,5.0,0.0,3,0.0051,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.01,2017-18,2019-20,18665,18665,18665,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.01,2019-20,2024-25,18665,18665,18665,0,0,-0.0,334,519,-1.4,nan,0.0,0.0,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.01,2017-18,2024-25,18665,18665,18665,0,0,-0.0,564,594,-0.2,nan,0.0,0.0,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.005,2017-18,2019-20,18665,18665,18665,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.005,2019-20,2024-25,18665,18665,18665,0,0,0.0,334,519,-1.4,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.005,2017-18,2024-25,18665,18665,18665,0,0,0.0,564,594,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.001,2017-18,2019-20,18665,18665,18665,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.001,2019-20,2024-25,18665,18665,18665,0,0,0.0,334,519,-1.4,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,hmm_haze,0.001,2017-18,2024-25,18665,18665,18665,0,0,0.0,564,594,-0.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,margin,0,2017-18,2019-20,19886,20285,17941,2343,1944,2.0,283,128,1.2,0.9,7.2,0.3,4.5,4240,0.0112,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,margin,0,2019-20,2024-25,20285,21585,18936,2649,1348,6.4,334,519,-1.4,0.4,3.1,2.2,5.7,3909,0.0164,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,margin,0,2017-18,2024-25,19886,21585,17933,3652,1952,8.5,564,594,-0.2,2.2,14.1,2.6,8.7,5405,0.0389,0
@@ -377,6 +569,30 @@ Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm,0.001,2017-18,2019-20,19325,19325,19325,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm,0.001,2019-20,2024-25,19325,19325,19325,0,0,0.0,334,519,-1.4,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm,0.001,2017-18,2024-25,19325,19325,19325,0,0,0.0,564,594,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.5,2017-18,2019-20,19953,20167,18061,2106,1892,1.1,283,128,1.2,0.8,6.3,0.3,4.5,3954,0.0107,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.5,2019-20,2024-25,20167,21401,18791,2610,1376,6.1,334,519,-1.4,0.4,3.0,2.7,7.1,3892,0.0193,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.5,2017-18,2024-25,19953,21401,17858,3543,2096,7.3,564,594,-0.2,2.1,13.2,2.9,10.2,5432,0.0397,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.2,2017-18,2019-20,19304,19781,19126,655,178,2.5,283,128,1.2,1.3,3.0,0.3,0.4,817,0.0145,1
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.2,2019-20,2024-25,19781,19897,19674,223,106,0.6,334,519,-1.4,1.4,1.0,4.9,1.0,320,0.0143,1
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.2,2017-18,2024-25,19304,19897,19040,857,264,3.1,564,594,-0.2,5.6,8.5,3.6,1.6,1034,0.0503,1
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.1,2017-18,2019-20,19323,19523,19306,218,17,1.0,283,128,1.2,1.7,1.3,0.1,0.0,230,0.0114,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.1,2019-20,2024-25,19523,19526,19497,29,26,0.0,334,519,-1.4,2.2,0.2,10.5,0.5,51,0.0074,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.1,2017-18,2024-25,19323,19526,19280,246,43,1.1,564,594,-0.2,11.7,5.1,10.3,0.7,247,0.0458,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.05,2017-18,2019-20,19372,19426,19370,56,2,0.3,283,128,1.2,3.1,0.6,0.0,0.0,56,0.0074,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.05,2019-20,2024-25,19426,19421,19419,2,8,-0.0,334,519,-1.4,0.0,0.0,15.3,0.2,9,0.0027,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.05,2017-18,2024-25,19372,19421,19363,58,10,0.3,564,594,-0.2,30.8,3.2,20.0,0.3,48,0.0324,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.02,2017-18,2019-20,19384,19389,19384,5,0,0.0,283,128,1.2,7.2,0.1,0.0,0.0,5,0.0018,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.02,2019-20,2024-25,19389,19388,19388,0,1,-0.0,334,519,-1.4,nan,0.0,1.2,0.0,1,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.02,2017-18,2024-25,19384,19388,19383,5,1,0.0,564,594,-0.2,74.3,0.7,7.2,0.0,2,0.0067,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.01,2017-18,2019-20,19385,19385,19385,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.01,2019-20,2024-25,19385,19384,19384,0,0,-0.0,334,519,-1.4,nan,0.0,0.0,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.01,2017-18,2024-25,19385,19384,19384,0,0,-0.0,564,594,-0.2,nan,0.0,0.0,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.005,2017-18,2019-20,19385,19385,19385,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.005,2019-20,2024-25,19385,19385,19385,0,0,-0.0,334,519,-1.4,nan,0.0,0.0,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.005,2017-18,2024-25,19385,19385,19385,0,0,-0.0,564,594,-0.2,nan,0.0,0.0,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.001,2017-18,2019-20,19385,19385,19385,0,0,0.0,283,128,1.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.001,2019-20,2024-25,19385,19385,19385,0,0,0.0,334,519,-1.4,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,hmm_haze,0.001,2017-18,2024-25,19385,19385,19385,0,0,0.0,564,594,-0.2,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,margin,0,2017-18,2019-20,7407,8138,6569,1569,838,9.9,200,616,-7.9,3.5,27.7,3.4,4.7,2224,0.0523,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,margin,0,2019-20,2024-25,8138,8525,7685,840,453,4.8,587,153,9.0,7.4,10.6,2.2,6.5,1214,0.0708,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,margin,0,2017-18,2024-25,7407,8525,6682,1843,726,15.1,694,676,0.3,11.1,29.5,4.6,5.0,2246,0.1208,0
@@ -419,6 +635,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Cagua
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm,0.001,2017-18,2019-20,7974,7974,7974,0,0,0.0,200,616,-7.9,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm,0.001,2019-20,2024-25,7974,7974,7974,0,0,0.0,587,153,9.0,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm,0.001,2017-18,2024-25,7974,7974,7974,0,0,0.0,694,676,0.3,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.5,2017-18,2019-20,7793,8026,7042,984,751,3.0,200,616,-7.9,3.4,16.9,3.7,4.5,1597,0.0482,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.5,2019-20,2024-25,8026,8197,7499,698,527,2.1,587,153,9.0,8.1,9.6,2.8,9.5,1143,0.0724,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.5,2017-18,2024-25,7793,8197,6944,1253,849,5.2,694,676,0.3,11.6,21.0,7.9,10.0,1817,0.1229,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.2,2017-18,2019-20,7936,8149,7830,319,107,2.7,200,616,-7.9,5.3,8.4,2.3,0.4,383,0.0311,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.2,2019-20,2024-25,8149,8192,8093,100,56,0.5,587,153,9.0,21.9,3.7,1.9,0.7,132,0.0511,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.2,2017-18,2024-25,7936,8192,7787,405,149,3.2,694,676,0.3,14.8,8.7,2.4,0.5,464,0.0662,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.1,2017-18,2019-20,7985,8131,7968,163,17,1.8,200,616,-7.9,6.5,5.3,7.6,0.2,157,0.024,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.1,2019-20,2024-25,8131,8130,8103,27,28,-0.0,587,153,9.0,32.6,1.5,1.2,0.2,46,0.023,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.1,2017-18,2024-25,7985,8130,7943,188,43,1.8,694,676,0.3,16.9,4.6,1.9,0.1,184,0.0407,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.05,2017-18,2019-20,8042,8110,8041,68,1,0.8,200,616,-7.9,7.4,2.5,0.0,0.0,61,0.0115,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.05,2019-20,2024-25,8110,8102,8095,7,15,-0.1,587,153,9.0,43.6,0.5,0.5,0.0,18,0.008,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.05,2017-18,2024-25,8042,8102,8027,75,15,0.7,694,676,0.3,16.9,1.8,1.0,0.0,74,0.0176,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.02,2017-18,2019-20,8068,8084,8068,17,0,0.2,200,616,-7.9,10.0,0.8,nan,0.0,14,0.004,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.02,2019-20,2024-25,8084,8080,8080,1,5,-0.0,587,153,9.0,76.7,0.1,0.0,0.0,5,0.0018,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.02,2017-18,2024-25,8068,8080,8063,17,5,0.2,694,676,0.3,14.5,0.4,0.0,0.0,19,0.0036,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.01,2017-18,2019-20,8072,8078,8072,5,0,0.1,200,616,-7.9,3.0,0.1,nan,0.0,5,0.0004,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.01,2019-20,2024-25,8078,8075,8075,0,2,-0.0,587,153,9.0,nan,0.0,0.0,0.0,2,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.01,2017-18,2024-25,8072,8075,8070,5,2,0.0,694,676,0.3,4.7,0.0,0.0,0.0,7,0.0004,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.005,2017-18,2019-20,8074,8075,8074,1,0,0.0,200,616,-7.9,0.0,0.0,nan,0.0,1,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.005,2019-20,2024-25,8075,8074,8074,0,1,-0.0,587,153,9.0,nan,0.0,0.0,0.0,1,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.005,2017-18,2024-25,8074,8074,8073,1,1,-0.0,694,676,0.3,0.0,0.0,0.0,0.0,2,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.001,2017-18,2019-20,8074,8074,8074,0,0,0.0,200,616,-7.9,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.001,2019-20,2024-25,8074,8074,8074,0,0,0.0,587,153,9.0,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,hmm_haze,0.001,2017-18,2024-25,8074,8074,8074,0,0,0.0,694,676,0.3,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,margin,0,2017-18,2019-20,7596,8138,6691,1447,905,7.1,200,616,-7.9,3.6,25.8,3.3,4.9,2179,0.0515,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,margin,0,2019-20,2024-25,8138,7838,7330,508,808,-3.7,587,153,9.0,10.4,9.0,2.1,10.9,1236,0.0675,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,margin,0,2017-18,2024-25,7596,7838,6480,1357,1116,3.2,694,676,0.3,12.9,25.3,5.8,9.5,2172,0.125,0
@@ -461,6 +701,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Cagua
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm,0.001,2017-18,2019-20,7800,7800,7800,0,0,0.0,200,616,-7.9,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm,0.001,2019-20,2024-25,7800,7799,7799,0,0,-0.0,587,153,9.0,nan,0.0,0.0,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm,0.001,2017-18,2024-25,7800,7799,7799,0,0,-0.0,694,676,0.3,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.5,2017-18,2019-20,7906,7997,7101,897,806,1.2,200,616,-7.9,3.5,15.6,3.6,4.7,1573,0.0475,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.5,2019-20,2024-25,7997,7576,7155,421,843,-5.3,587,153,9.0,11.5,8.3,2.5,13.7,1180,0.0694,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.5,2017-18,2024-25,7906,7576,6682,894,1224,-4.2,694,676,0.3,13.8,17.8,7.7,14.0,1848,0.1249,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.2,2017-18,2019-20,7869,7944,7690,254,180,0.9,200,616,-7.9,5.9,7.5,1.5,0.4,399,0.0282,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.2,2019-20,2024-25,7944,7914,7858,56,85,-0.4,587,153,9.0,32.6,3.1,2.3,1.3,120,0.0457,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.2,2017-18,2024-25,7869,7914,7618,296,252,0.6,694,676,0.3,16.5,7.1,2.7,1.0,472,0.0583,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.1,2017-18,2019-20,7835,7937,7812,125,22,1.3,200,616,-7.9,7.0,4.4,5.8,0.2,131,0.0209,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.1,2019-20,2024-25,7937,7912,7900,12,37,-0.3,587,153,9.0,52.1,1.0,1.4,0.3,42,0.0167,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.1,2017-18,2024-25,7835,7912,7777,135,58,1.0,694,676,0.3,17.0,3.3,3.1,0.3,158,0.0316,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.05,2017-18,2019-20,7875,7914,7873,41,2,0.5,200,616,-7.9,7.3,1.5,0.0,0.0,39,0.0071,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.05,2019-20,2024-25,7914,7895,7893,1,21,-0.2,587,153,9.0,70.6,0.1,0.8,0.1,21,0.0026,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.05,2017-18,2024-25,7875,7895,7852,43,23,0.3,694,676,0.3,14.1,0.9,1.4,0.0,58,0.0088,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.02,2017-18,2019-20,7881,7890,7881,9,0,0.1,200,616,-7.9,5.4,0.3,nan,0.0,8,0.0012,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.02,2019-20,2024-25,7890,7884,7884,0,6,-0.1,587,153,9.0,nan,0.0,0.2,0.0,6,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.02,2017-18,2024-25,7881,7884,7875,9,6,0.0,694,676,0.3,8.7,0.1,0.2,0.0,14,0.0012,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.01,2017-18,2019-20,7882,7884,7882,2,0,0.0,200,616,-7.9,1.2,0.0,nan,0.0,2,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.01,2019-20,2024-25,7884,7881,7881,0,3,-0.0,587,153,9.0,nan,0.0,0.0,0.0,3,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.01,2017-18,2024-25,7882,7881,7880,2,3,-0.0,694,676,0.3,1.2,0.0,0.0,0.0,5,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.005,2017-18,2019-20,7882,7882,7882,0,0,0.0,200,616,-7.9,0.0,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.005,2019-20,2024-25,7882,7881,7881,0,1,-0.0,587,153,9.0,nan,0.0,0.0,0.0,1,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.005,2017-18,2024-25,7882,7881,7881,0,1,-0.0,694,676,0.3,0.0,0.0,0.0,0.0,2,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.001,2017-18,2019-20,7881,7881,7881,0,0,0.0,200,616,-7.9,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.001,2019-20,2024-25,7881,7881,7881,0,0,-0.0,587,153,9.0,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,hmm_haze,0.001,2017-18,2024-25,7881,7881,7881,0,0,-0.0,694,676,0.3,nan,0.0,0.0,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,margin,0,2017-18,2019-20,6988,8138,6282,1856,707,16.4,200,616,-7.9,3.5,32.2,3.8,4.3,2352,0.054,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,margin,0,2019-20,2024-25,8138,7385,7025,360,1113,-9.2,587,153,9.0,12.8,7.9,2.1,14.9,1388,0.0625,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,margin,0,2017-18,2024-25,6988,7385,5899,1487,1090,5.7,694,676,0.3,14.2,30.5,7.0,11.2,2217,0.1455,0
@@ -503,6 +767,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Cagua
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm,0.001,2017-18,2019-20,7442,7442,7442,0,0,0.0,200,616,-7.9,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm,0.001,2019-20,2024-25,7442,7442,7442,0,0,-0.0,587,153,9.0,nan,0.0,0.0,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm,0.001,2017-18,2024-25,7442,7442,7442,0,0,-0.0,694,676,0.3,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.5,2017-18,2019-20,7440,7980,6798,1182,642,7.3,200,616,-7.9,3.4,20.4,4.0,4.2,1668,0.0503,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.5,2019-20,2024-25,7980,7170,6867,303,1113,-10.1,587,153,9.0,14.2,7.3,2.4,17.4,1326,0.0646,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.5,2017-18,2024-25,7440,7170,6206,964,1234,-3.6,694,676,0.3,15.5,21.5,8.4,15.4,1885,0.142,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.2,2017-18,2019-20,7500,7695,7390,305,110,2.6,200,616,-7.9,5.8,8.9,2.1,0.4,376,0.0328,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.2,2019-20,2024-25,7695,7632,7598,34,98,-0.8,587,153,9.0,43.5,2.5,2.8,1.8,113,0.0405,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.2,2017-18,2024-25,7500,7632,7305,327,195,1.8,694,676,0.3,16.8,7.9,4.4,1.3,437,0.0671,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.1,2017-18,2019-20,7511,7650,7499,151,12,1.8,200,616,-7.9,6.8,5.2,9.5,0.2,144,0.0235,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.1,2019-20,2024-25,7650,7625,7612,12,38,-0.3,587,153,9.0,51.8,1.1,1.7,0.4,43,0.0179,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.1,2017-18,2024-25,7511,7625,7463,162,48,1.5,694,676,0.3,17.7,4.1,3.9,0.3,170,0.0386,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.05,2017-18,2019-20,7552,7604,7549,55,3,0.7,200,616,-7.9,7.7,2.1,0.0,0.0,51,0.0096,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.05,2019-20,2024-25,7604,7587,7586,1,18,-0.2,587,153,9.0,70.6,0.1,1.0,0.1,18,0.0027,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.05,2017-18,2024-25,7552,7587,7531,56,21,0.5,694,676,0.3,16.4,1.3,1.6,0.1,64,0.0131,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.02,2017-18,2019-20,7568,7577,7568,10,0,0.1,200,616,-7.9,5.2,0.3,nan,0.0,8,0.0012,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.02,2019-20,2024-25,7577,7572,7572,0,5,-0.1,587,153,9.0,nan,0.0,0.8,0.0,5,0.0001,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.02,2017-18,2024-25,7568,7572,7563,10,5,0.1,694,676,0.3,10.0,0.1,1.1,0.0,14,0.0015,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.01,2017-18,2019-20,7569,7572,7569,3,0,0.0,200,616,-7.9,1.5,0.0,nan,0.0,2,0.0001,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.01,2019-20,2024-25,7572,7570,7570,0,2,-0.0,587,153,9.0,nan,0.0,0.0,0.0,2,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.01,2017-18,2024-25,7569,7570,7567,3,2,0.0,694,676,0.3,4.4,0.0,0.0,0.0,5,0.0002,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.005,2017-18,2019-20,7569,7570,7569,0,0,0.0,200,616,-7.9,0.0,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.005,2019-20,2024-25,7570,7568,7568,0,1,-0.0,587,153,9.0,nan,0.0,0.0,0.0,1,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.005,2017-18,2024-25,7569,7568,7568,0,1,-0.0,694,676,0.3,0.0,0.0,0.0,0.0,1,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.001,2017-18,2019-20,7569,7569,7569,0,0,0.0,200,616,-7.9,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.001,2019-20,2024-25,7569,7569,7569,0,0,-0.0,587,153,9.0,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,hmm_haze,0.001,2017-18,2024-25,7569,7569,7569,0,0,-0.0,694,676,0.3,nan,0.0,0.0,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,margin,0,2017-18,2019-20,20586,18125,13908,4216,6677,-12.0,480,516,-0.2,3.4,30.3,1.3,16.4,10492,0.0386,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,margin,0,2019-20,2024-25,18125,22467,17016,5451,1109,24.0,1076,787,1.6,7.0,35.7,5.7,8.0,5852,0.1062,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,margin,0,2017-18,2024-25,20586,22467,15804,6663,4782,9.1,1212,959,1.4,8.3,45.8,4.7,23.2,10468,0.1143,0
@@ -545,6 +833,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Cie
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm,0.001,2017-18,2019-20,19039,19039,19039,0,0,0.0,480,516,-0.2,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm,0.001,2019-20,2024-25,19039,19039,19039,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm,0.001,2017-18,2024-25,19039,19039,19039,0,0,0.0,1212,959,1.4,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.5,2017-18,2019-20,20790,18414,14504,3910,6286,-11.4,480,516,-0.2,3.3,27.2,1.3,15.5,9831,0.0376,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.5,2019-20,2024-25,18414,22375,17297,5078,1117,21.5,1076,787,1.6,6.9,32.7,6.0,8.5,5546,0.1039,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.5,2017-18,2024-25,20790,22375,16041,6335,4749,7.6,1212,959,1.4,8.1,42.3,4.8,23.9,10152,0.1119,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.2,2017-18,2019-20,19483,19598,17796,1802,1688,0.6,480,516,-0.2,4.9,18.2,1.0,3.4,3297,0.0469,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.2,2019-20,2024-25,19598,20761,19348,1413,250,5.9,1076,787,1.6,17.4,22.9,12.4,3.9,1335,0.157,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.2,2017-18,2024-25,19483,20761,17694,3067,1789,6.6,1212,959,1.4,12.2,30.9,7.4,13.8,4245,0.1443,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.1,2017-18,2019-20,19248,19662,18533,1129,715,2.2,480,516,-0.2,5.4,12.8,1.0,1.4,1708,0.0482,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.1,2019-20,2024-25,19662,20217,19586,631,77,2.8,1076,787,1.6,32.7,19.2,14.1,1.4,484,0.1691,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.1,2017-18,2024-25,19248,20217,18459,1758,789,5.0,1212,959,1.4,16.3,23.6,8.2,6.7,2127,0.1486,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.05,2017-18,2019-20,19259,19666,19031,635,228,2.1,480,516,-0.2,5.7,7.5,0.8,0.4,780,0.0409,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.05,2019-20,2024-25,19666,19905,19643,263,23,1.2,1076,787,1.6,41.3,10.1,13.0,0.4,172,0.1039,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.05,2017-18,2024-25,19259,19905,19008,897,251,3.4,1212,959,1.4,17.6,13.0,7.4,1.9,929,0.1062,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.02,2017-18,2019-20,19427,19653,19366,286,60,1.2,480,516,-0.2,5.8,3.5,0.6,0.1,308,0.0254,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.02,2019-20,2024-25,19653,19676,19650,25,3,0.1,1076,787,1.6,51.7,1.2,12.8,0.0,14,0.0142,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.02,2017-18,2024-25,19427,19676,19364,312,63,1.3,1212,959,1.4,12.6,3.2,6.1,0.4,310,0.034,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.01,2017-18,2019-20,19465,19617,19465,152,0,0.8,480,516,-0.2,3.9,1.2,nan,0.0,138,0.0103,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.01,2019-20,2024-25,19617,19617,19617,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.01,2017-18,2024-25,19465,19617,19465,152,0,0.8,1212,959,1.4,4.3,0.5,nan,0.0,138,0.0057,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.005,2017-18,2019-20,19543,19588,19543,45,0,0.2,480,516,-0.2,4.4,0.4,nan,0.0,42,0.0038,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.005,2019-20,2024-25,19588,19588,19588,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.005,2017-18,2024-25,19543,19588,19543,45,0,0.2,1212,959,1.4,4.5,0.2,nan,0.0,42,0.0018,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.001,2017-18,2019-20,19567,19567,19567,0,0,0.0,480,516,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.001,2019-20,2024-25,19567,19567,19567,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,hmm_haze,0.001,2017-18,2024-25,19567,19567,19567,0,0,0.0,1212,959,1.4,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,margin,0,2017-18,2019-20,21454,18125,14248,3876,7206,-15.5,480,516,-0.2,3.6,29.1,1.2,17.3,10687,0.0379,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,margin,0,2019-20,2024-25,18125,20556,16510,4047,1615,13.4,1076,787,1.6,9.0,34.0,5.7,11.6,4993,0.1216,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,margin,0,2017-18,2024-25,21454,20556,15223,5333,6231,-4.2,1212,959,1.4,9.7,42.9,4.9,31.7,10567,0.1199,0
@@ -587,6 +899,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Cie
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm,0.001,2017-18,2019-20,18464,18464,18464,0,0,0.0,480,516,-0.2,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm,0.001,2019-20,2024-25,18464,18464,18464,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm,0.001,2017-18,2024-25,18464,18464,18464,0,0,0.0,1212,959,1.4,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.5,2017-18,2019-20,21611,18356,14801,3555,6810,-15.1,480,516,-0.2,3.5,26.0,1.2,16.4,10007,0.0369,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.5,2019-20,2024-25,18356,20491,16748,3743,1608,11.6,1076,787,1.6,9.0,31.2,5.8,11.9,4733,0.1189,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.5,2017-18,2024-25,21611,20491,15447,5044,6164,-5.2,1212,959,1.4,9.5,39.5,5.0,32.2,10251,0.1177,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.2,2017-18,2019-20,19569,19130,17547,1583,2022,-2.2,480,516,-0.2,5.1,16.9,1.0,4.1,3418,0.0443,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.2,2019-20,2024-25,19130,19710,18807,902,322,3.0,1076,787,1.6,25.3,21.2,12.8,5.2,916,0.1744,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.2,2017-18,2024-25,19569,19710,17313,2396,2256,0.7,1212,959,1.4,14.3,28.4,7.6,18.0,4035,0.1513,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.1,2017-18,2019-20,18956,19135,18159,976,797,0.9,480,516,-0.2,5.7,11.5,1.0,1.5,1647,0.0455,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.1,2019-20,2024-25,19135,19312,19022,290,113,0.9,1076,787,1.6,40.9,11.0,15.5,2.2,261,0.1202,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.1,2017-18,2024-25,18956,19312,18046,1266,910,1.9,1212,959,1.4,16.7,17.4,9.5,9.0,1815,0.1367,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.05,2017-18,2019-20,18878,19139,18623,516,255,1.4,480,516,-0.2,5.8,6.2,0.8,0.4,703,0.0361,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.05,2019-20,2024-25,19139,19128,19095,33,43,-0.1,1076,787,1.6,49.0,1.5,14.9,0.8,52,0.0234,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.05,2017-18,2024-25,18878,19128,18579,549,299,1.3,1212,959,1.4,12.5,5.7,9.5,3.0,715,0.0643,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.02,2017-18,2019-20,18926,19083,18863,219,63,0.8,480,516,-0.2,4.4,2.0,0.6,0.1,256,0.0157,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.02,2019-20,2024-25,19083,19077,19077,0,6,-0.0,1076,787,1.6,nan,0.0,13.6,0.1,5,0.0008,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.02,2017-18,2024-25,18926,19077,18858,219,68,0.8,1212,959,1.4,5.9,1.1,6.8,0.5,253,0.0142,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.01,2017-18,2019-20,18951,19035,18951,84,0,0.4,480,516,-0.2,3.6,0.6,nan,0.0,78,0.0055,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.01,2019-20,2024-25,19035,19035,19035,0,0,-0.0,1076,787,1.6,nan,0.0,10.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.01,2017-18,2024-25,18951,19035,18951,84,0,0.4,1212,959,1.4,3.7,0.3,10.0,0.0,78,0.0027,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.005,2017-18,2019-20,18983,19008,18983,24,0,0.1,480,516,-0.2,2.9,0.1,nan,0.0,23,0.0014,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.005,2019-20,2024-25,19008,19008,19008,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.005,2017-18,2024-25,18983,19008,18983,24,0,0.1,1212,959,1.4,3.0,0.1,nan,0.0,23,0.0007,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.001,2017-18,2019-20,18999,18999,18999,0,0,0.0,480,516,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.001,2019-20,2024-25,18999,18999,18999,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,hmm_haze,0.001,2017-18,2024-25,18999,18999,18999,0,0,0.0,1212,959,1.4,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,margin,0,2017-18,2019-20,18772,18125,13123,5001,5648,-3.4,480,516,-0.2,3.2,33.3,1.3,14.6,10232,0.0404,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,margin,0,2019-20,2024-25,18125,19301,16059,3242,2066,6.5,1076,787,1.6,10.8,32.5,5.9,15.4,4649,0.1313,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,margin,0,2017-18,2024-25,18772,19301,13493,5808,5279,2.8,1212,959,1.4,9.8,47.1,6.0,32.9,10014,0.1336,0
@@ -629,6 +965,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Cie
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm,0.001,2017-18,2019-20,17327,17327,17327,0,0,0.0,480,516,-0.2,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm,0.001,2019-20,2024-25,17327,17327,17327,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm,0.001,2017-18,2024-25,17327,17327,17327,0,0,0.0,1212,959,1.4,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.5,2017-18,2019-20,19045,18318,13685,4632,5360,-3.8,480,516,-0.2,3.1,30.1,1.3,13.9,9612,0.0393,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.5,2019-20,2024-25,18318,19250,16270,2980,2048,5.1,1076,787,1.6,10.8,29.8,6.0,15.5,4416,0.1284,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.5,2017-18,2024-25,19045,19250,13749,5501,5296,1.1,1212,959,1.4,9.6,43.4,6.0,33.4,9770,0.1305,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.2,2017-18,2019-20,17897,18264,16420,1844,1477,2.1,480,516,-0.2,4.9,18.8,1.1,3.1,3122,0.0492,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.2,2019-20,2024-25,18264,18561,17964,596,300,1.6,1076,787,1.6,35.3,19.6,13.7,5.2,629,0.1824,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.2,2017-18,2024-25,17897,18561,16157,2404,1740,3.7,1212,959,1.4,14.6,28.9,9.6,17.3,3525,0.1637,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.1,2017-18,2019-20,17621,18185,17015,1170,606,3.2,480,516,-0.2,5.8,14.1,0.9,1.0,1635,0.0525,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.1,2019-20,2024-25,18185,18380,18077,304,109,1.1,1076,787,1.6,40.7,11.5,16.8,2.3,264,0.1247,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.1,2017-18,2024-25,17621,18380,16907,1474,714,4.3,1212,959,1.4,16.3,19.8,11.1,8.3,1801,0.1465,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.05,2017-18,2019-20,17679,18088,17407,681,272,2.3,480,516,-0.2,5.1,7.2,0.9,0.5,871,0.0379,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.05,2019-20,2024-25,18088,18085,18047,38,40,-0.0,1076,787,1.6,48.0,1.7,17.2,0.9,52,0.0258,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.05,2017-18,2024-25,17679,18085,17367,718,313,2.3,1212,959,1.4,12.0,7.1,10.5,3.4,869,0.0745,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.02,2017-18,2019-20,17706,17971,17706,265,0,1.5,480,516,-0.2,3.9,2.2,nan,0.0,237,0.0164,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.02,2019-20,2024-25,17971,17965,17965,0,6,-0.0,1076,787,1.6,nan,0.0,12.9,0.1,5,0.0008,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.02,2017-18,2024-25,17706,17965,17700,265,6,1.5,1212,959,1.4,6.2,1.4,16.7,0.1,239,0.0142,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.01,2017-18,2019-20,17791,17901,17791,110,0,0.6,480,516,-0.2,2.9,0.7,nan,0.0,102,0.0059,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.01,2019-20,2024-25,17901,17901,17901,0,0,-0.0,1076,787,1.6,nan,0.0,6.5,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.01,2017-18,2024-25,17791,17901,17790,110,0,0.6,1212,959,1.4,3.9,0.4,6.5,0.0,102,0.0038,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.005,2017-18,2019-20,17829,17863,17829,34,0,0.2,480,516,-0.2,2.2,0.2,nan,0.0,33,0.0014,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.005,2019-20,2024-25,17863,17863,17863,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.005,2017-18,2024-25,17829,17863,17829,34,0,0.2,1212,959,1.4,2.2,0.1,nan,0.0,33,0.0007,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.001,2017-18,2019-20,17849,17849,17849,0,0,0.0,480,516,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.001,2019-20,2024-25,17849,17849,17849,0,0,0.0,1076,787,1.6,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,hmm_haze,0.001,2017-18,2024-25,17849,17849,17849,0,0,0.0,1212,959,1.4,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,margin,0,2017-18,2019-20,1439,1824,1412,412,27,26.7,33,198,-14.5,1.9,24.3,4.2,0.6,410,0.0273,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,margin,0,2019-20,2024-25,1824,1712,1672,41,152,-6.1,129,18,11.4,2.4,0.8,0.4,2.9,190,0.0089,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,margin,0,2017-18,2024-25,1439,1712,1349,364,91,19.0,147,201,-4.8,9.9,24.5,16.4,7.4,388,0.127,0
@@ -671,6 +1031,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fix
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm,0.001,2017-18,2019-20,1699,1699,1699,0,0,0.0,33,198,-14.5,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm,0.001,2019-20,2024-25,1699,1699,1699,0,0,0.0,129,18,11.4,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm,0.001,2017-18,2024-25,1699,1699,1699,0,0,0.0,147,201,-4.8,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.5,2017-18,2019-20,1586,1769,1553,216,32,11.6,33,198,-14.5,2.6,17.0,13.6,2.2,230,0.0417,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.5,2019-20,2024-25,1769,1623,1585,39,185,-8.3,129,18,11.4,2.4,0.7,0.8,8.0,218,0.0129,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.5,2017-18,2024-25,1586,1623,1411,212,175,2.4,147,201,-4.8,10.6,15.4,23.5,20.4,314,0.1731,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.2,2017-18,2019-20,1641,1729,1639,90,2,5.4,33,198,-14.5,4.1,11.0,2.9,0.0,85,0.0229,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.2,2019-20,2024-25,1729,1725,1717,8,12,-0.2,129,18,11.4,2.1,0.1,0.9,0.6,20,0.0033,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.2,2017-18,2024-25,1641,1725,1627,98,14,5.1,147,201,-4.8,12.9,8.6,11.9,0.8,95,0.062,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.1,2017-18,2019-20,1667,1723,1667,56,0,3.3,33,198,-14.5,5.2,8.8,0.0,0.0,51,0.0202,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.1,2019-20,2024-25,1723,1722,1720,2,3,-0.1,129,18,11.4,2.5,0.0,1.0,0.2,5,0.0011,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.1,2017-18,2024-25,1667,1722,1664,58,3,3.3,147,201,-4.8,15.5,6.1,6.3,0.1,50,0.0446,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.05,2017-18,2019-20,1698,1721,1698,23,0,1.3,33,198,-14.5,8.4,5.8,nan,0.0,20,0.015,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.05,2019-20,2024-25,1721,1721,1720,0,1,-0.0,129,18,11.4,5.3,0.0,0.0,0.0,1,0.0001,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.05,2017-18,2024-25,1698,1721,1698,23,1,1.3,147,201,-4.8,24.3,3.8,0.0,0.0,17,0.0301,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.02,2017-18,2019-20,1711,1720,1711,9,0,0.5,33,198,-14.5,11.8,3.2,nan,0.0,7,0.0088,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.02,2019-20,2024-25,1720,1720,1720,0,0,-0.0,129,18,11.4,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.02,2017-18,2024-25,1711,1720,1711,9,0,0.5,147,201,-4.8,37.7,2.3,0.0,0.0,5,0.0188,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.01,2017-18,2019-20,1715,1719,1715,5,0,0.3,33,198,-14.5,13.5,1.9,nan,0.0,4,0.0053,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.01,2019-20,2024-25,1719,1719,1719,0,0,-0.0,129,18,11.4,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.01,2017-18,2024-25,1715,1719,1715,5,0,0.3,147,201,-4.8,44.9,1.4,0.0,0.0,2,0.0119,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.005,2017-18,2019-20,1719,1719,1719,0,0,0.0,33,198,-14.5,25.5,0.4,nan,0.0,0,0.001,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.005,2019-20,2024-25,1719,1719,1719,0,0,0.0,129,18,11.4,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.005,2017-18,2024-25,1719,1719,1719,0,0,0.0,147,201,-4.8,66.0,0.2,nan,0.0,0,0.0018,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.001,2017-18,2019-20,1719,1719,1719,0,0,0.0,33,198,-14.5,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.001,2019-20,2024-25,1719,1719,1719,0,0,0.0,129,18,11.4,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,hmm_haze,0.001,2017-18,2024-25,1719,1719,1719,0,0,0.0,147,201,-4.8,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,margin,0,2017-18,2019-20,1473,1824,1441,383,32,23.8,33,198,-14.5,2.0,22.7,4.1,0.7,388,0.0272,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,margin,0,2019-20,2024-25,1824,1632,1606,25,218,-10.5,129,18,11.4,2.9,0.6,0.4,5.3,238,0.0087,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,margin,0,2017-18,2024-25,1473,1632,1330,302,143,10.8,147,201,-4.8,10.5,21.7,20.7,14.7,370,0.155,0
@@ -713,6 +1097,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,cal
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm,0.001,2017-18,2019-20,1679,1679,1679,0,0,0.0,33,198,-14.5,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm,0.001,2019-20,2024-25,1679,1679,1679,0,0,0.0,129,18,11.4,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm,0.001,2017-18,2024-25,1679,1679,1679,0,0,0.0,147,201,-4.8,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.5,2017-18,2019-20,1604,1767,1568,200,36,10.2,33,198,-14.5,2.6,15.9,12.7,2.3,218,0.0422,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.5,2019-20,2024-25,1767,1559,1535,24,233,-11.8,129,18,11.4,2.9,0.5,0.8,9.5,250,0.0122,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.5,2017-18,2024-25,1604,1559,1384,175,220,-2.8,147,201,-4.8,11.3,13.5,22.9,25.0,315,0.1885,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.2,2017-18,2019-20,1636,1714,1633,81,2,4.8,33,198,-14.5,4.2,10.3,2.8,0.0,77,0.022,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.2,2019-20,2024-25,1714,1698,1694,4,20,-0.9,129,18,11.4,1.7,0.1,0.7,0.8,24,0.0026,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.2,2017-18,2024-25,1636,1698,1613,85,23,3.8,147,201,-4.8,13.7,7.9,14.9,1.7,90,0.0658,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.1,2017-18,2019-20,1657,1705,1657,48,0,2.9,33,198,-14.5,5.5,8.1,0.0,0.0,44,0.0192,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.1,2019-20,2024-25,1705,1700,1700,0,6,-0.3,129,18,11.4,2.9,0.0,1.8,0.5,6,0.0014,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.1,2017-18,2024-25,1657,1700,1651,49,6,2.6,147,201,-4.8,16.5,5.5,11.9,0.3,45,0.0434,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.05,2017-18,2019-20,1684,1703,1684,18,0,1.1,33,198,-14.5,9.3,5.2,nan,0.0,16,0.0137,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.05,2019-20,2024-25,1703,1701,1701,0,1,-0.1,129,18,11.4,nan,0.0,0.7,0.1,1,0.0001,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.05,2017-18,2024-25,1684,1701,1683,18,1,1.0,147,201,-4.8,27.5,3.4,2.1,0.0,14,0.0276,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.02,2017-18,2019-20,1694,1701,1694,7,0,0.4,33,198,-14.5,12.6,2.8,nan,0.0,6,0.0076,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.02,2019-20,2024-25,1701,1701,1701,0,0,-0.0,129,18,11.4,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.02,2017-18,2024-25,1694,1701,1694,7,0,0.4,147,201,-4.8,38.6,1.9,0.0,0.0,4,0.0158,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.01,2017-18,2019-20,1698,1700,1698,3,0,0.2,33,198,-14.5,16.2,1.3,nan,0.0,2,0.0038,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.01,2019-20,2024-25,1700,1700,1700,0,0,-0.0,129,18,11.4,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.01,2017-18,2024-25,1698,1700,1698,3,0,0.2,147,201,-4.8,50.4,0.9,0.0,0.0,1,0.0078,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.005,2017-18,2019-20,1700,1700,1700,0,0,0.0,33,198,-14.5,13.6,0.1,nan,0.0,0,0.0003,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.005,2019-20,2024-25,1700,1700,1700,0,0,0.0,129,18,11.4,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.005,2017-18,2024-25,1700,1700,1700,0,0,0.0,147,201,-4.8,27.3,0.0,nan,0.0,0,0.0003,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.001,2017-18,2019-20,1700,1700,1700,0,0,0.0,33,198,-14.5,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.001,2019-20,2024-25,1700,1700,1700,0,0,0.0,129,18,11.4,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,hmm_haze,0.001,2017-18,2024-25,1700,1700,1700,0,0,0.0,147,201,-4.8,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,margin,0,2017-18,2019-20,1370,1824,1351,473,19,33.1,33,198,-14.5,1.9,27.5,4.4,0.4,456,0.0274,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,margin,0,2019-20,2024-25,1824,1567,1550,17,274,-14.1,129,18,11.4,3.5,0.5,0.5,7.6,285,0.0091,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,margin,0,2017-18,2024-25,1370,1567,1224,343,146,14.4,147,201,-4.8,11.4,26.6,26.8,19.4,393,0.1866,0
@@ -755,6 +1163,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,reg
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm,0.001,2017-18,2019-20,1638,1638,1638,0,0,0.0,33,198,-14.5,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm,0.001,2019-20,2024-25,1638,1638,1638,0,0,0.0,129,18,11.4,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm,0.001,2017-18,2024-25,1638,1638,1638,0,0,0.0,147,201,-4.8,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.5,2017-18,2019-20,1541,1766,1515,251,26,14.6,33,198,-14.5,2.5,19.1,16.0,2.1,256,0.0413,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.5,2019-20,2024-25,1766,1507,1490,17,276,-14.7,129,18,11.4,3.4,0.4,0.8,11.3,284,0.0121,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.5,2017-18,2024-25,1541,1507,1307,199,234,-2.2,147,201,-4.8,12.2,16.6,24.4,28.3,340,0.2081,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.2,2017-18,2019-20,1592,1688,1591,97,1,6.0,33,198,-14.5,3.9,11.5,0.9,0.0,91,0.023,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.2,2019-20,2024-25,1688,1667,1665,2,23,-1.3,129,18,11.4,2.1,0.0,0.7,0.8,25,0.0022,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.2,2017-18,2024-25,1592,1667,1568,99,24,4.7,147,201,-4.8,13.6,9.1,18.0,2.2,102,0.0754,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.1,2017-18,2019-20,1613,1677,1613,64,0,4.0,33,198,-14.5,4.7,9.2,0.0,0.0,59,0.0205,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.1,2019-20,2024-25,1677,1672,1671,0,6,-0.3,129,18,11.4,2.2,0.0,1.9,0.6,6,0.0016,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.1,2017-18,2024-25,1613,1672,1608,64,6,3.6,147,201,-4.8,15.2,6.7,15.7,0.4,58,0.051,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.05,2017-18,2019-20,1639,1673,1639,34,0,2.0,33,198,-14.5,6.3,6.4,nan,0.0,31,0.016,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.05,2019-20,2024-25,1673,1672,1672,0,1,-0.1,129,18,11.4,nan,0.0,0.7,0.1,1,0.0001,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.05,2017-18,2024-25,1639,1672,1638,34,1,2.0,147,201,-4.8,18.9,4.3,6.5,0.0,28,0.0337,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.02,2017-18,2019-20,1660,1671,1660,11,0,0.7,33,198,-14.5,11.8,3.9,nan,0.0,9,0.0106,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.02,2019-20,2024-25,1671,1671,1671,0,0,-0.0,129,18,11.4,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.02,2017-18,2024-25,1660,1671,1660,11,0,0.7,147,201,-4.8,35.3,2.6,0.0,0.0,7,0.0214,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.01,2017-18,2019-20,1665,1670,1665,5,0,0.3,33,198,-14.5,13.4,2.1,nan,0.0,4,0.0058,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.01,2019-20,2024-25,1670,1670,1670,0,0,-0.0,129,18,11.4,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.01,2017-18,2024-25,1665,1670,1665,5,0,0.3,147,201,-4.8,35.3,1.2,0.0,0.0,3,0.0101,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.005,2017-18,2019-20,1668,1670,1668,2,0,0.1,33,198,-14.5,13.3,0.7,nan,0.0,1,0.0021,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.005,2019-20,2024-25,1670,1670,1670,0,0,0.0,129,18,11.4,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.005,2017-18,2024-25,1668,1670,1668,2,0,0.1,147,201,-4.8,30.6,0.4,nan,0.0,1,0.0031,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.001,2017-18,2019-20,1670,1670,1670,0,0,0.0,33,198,-14.5,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.001,2019-20,2024-25,1670,1670,1670,0,0,0.0,129,18,11.4,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,hmm_haze,0.001,2017-18,2024-25,1670,1670,1670,0,0,0.0,147,201,-4.8,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,margin,0,2017-18,2019-20,3623,4420,3473,947,150,22.0,143,258,-4.3,4.1,27.0,0.3,0.2,1001,0.0522,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,margin,0,2019-20,2024-25,4420,4606,4242,363,178,4.2,484,26,18.1,10.0,7.5,1.3,8.8,499,0.0733,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,margin,0,2017-18,2024-25,3623,4606,3428,1177,195,27.1,571,228,12.9,13.5,27.9,5.9,5.0,1155,0.1575,0
@@ -797,6 +1229,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm,0.001,2017-18,2019-20,4190,4190,4190,0,0,0.0,143,258,-4.3,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm,0.001,2019-20,2024-25,4190,4190,4190,0,0,0.0,484,26,18.1,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm,0.001,2017-18,2024-25,4190,4190,4190,0,0,0.0,571,228,12.9,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.5,2017-18,2019-20,4099,4440,4030,410,69,8.3,143,258,-4.3,4.6,13.1,1.1,0.3,418,0.0444,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.5,2019-20,2024-25,4440,4475,4225,250,214,0.8,484,26,18.1,11.7,6.0,1.3,10.7,427,0.0655,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.5,2017-18,2024-25,4099,4475,3895,580,204,9.2,571,228,12.9,15.6,15.9,8.7,7.8,638,0.1369,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.2,2017-18,2019-20,4308,4420,4306,113,2,2.6,143,258,-4.3,6.3,5.0,1.5,0.0,97,0.0276,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.2,2019-20,2024-25,4420,4460,4399,61,20,0.9,484,26,18.1,17.6,2.2,2.9,2.2,70,0.0381,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.2,2017-18,2024-25,4308,4460,4286,174,22,3.5,571,228,12.9,19.2,5.9,27.2,2.7,147,0.0793,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.1,2017-18,2019-20,4359,4405,4359,46,0,1.1,143,258,-4.3,7.7,2.5,0.0,0.0,41,0.0158,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.1,2019-20,2024-25,4405,4417,4396,21,8,0.3,484,26,18.1,25.9,1.1,3.3,1.0,23,0.0208,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.1,2017-18,2024-25,4359,4417,4350,66,8,1.3,571,228,12.9,24.1,2.8,51.3,1.8,53,0.0462,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.05,2017-18,2019-20,4381,4399,4381,18,0,0.4,143,258,-4.3,8.6,1.1,nan,0.0,16,0.0075,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.05,2019-20,2024-25,4399,4401,4395,6,3,0.1,484,26,18.1,35.3,0.4,5.3,0.7,7,0.009,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.05,2017-18,2024-25,4381,4401,4377,24,3,0.5,571,228,12.9,28.6,1.2,74.9,1.1,18,0.0231,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.02,2017-18,2019-20,4391,4397,4391,6,0,0.1,143,258,-4.3,9.8,0.4,nan,0.0,5,0.0029,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.02,2019-20,2024-25,4397,4396,4395,0,1,-0.0,484,26,18.1,65.1,0.1,3.7,0.2,1,0.0013,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.02,2017-18,2024-25,4391,4396,4389,6,1,0.1,571,228,12.9,30.1,0.3,88.8,0.5,5,0.0078,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.01,2017-18,2019-20,4393,4396,4393,3,0,0.1,143,258,-4.3,6.8,0.1,nan,0.0,3,0.001,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.01,2019-20,2024-25,4396,4396,4396,0,0,-0.0,484,26,18.1,nan,0.0,18.2,0.1,0,0.0001,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.01,2017-18,2024-25,4393,4396,4393,3,0,0.1,571,228,12.9,23.7,0.1,72.7,0.0,2,0.0019,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.005,2017-18,2019-20,4394,4395,4394,1,0,0.0,143,258,-4.3,6.2,0.1,nan,0.0,1,0.0004,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.005,2019-20,2024-25,4395,4395,4395,0,0,0.0,484,26,18.1,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.005,2017-18,2024-25,4394,4395,4394,1,0,0.0,571,228,12.9,17.8,0.0,nan,0.0,1,0.0006,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.001,2017-18,2019-20,4395,4395,4395,0,0,0.0,143,258,-4.3,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.001,2019-20,2024-25,4395,4395,4395,0,0,0.0,484,26,18.1,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,hmm_haze,0.001,2017-18,2024-25,4395,4395,4395,0,0,0.0,571,228,12.9,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,margin,0,2017-18,2019-20,3726,4420,3536,884,190,18.6,143,258,-4.3,4.2,25.7,0.3,0.2,986,0.0506,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,margin,0,2019-20,2024-25,4420,4395,4142,253,279,-0.6,484,26,18.1,11.7,6.1,1.0,11.1,492,0.0625,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,margin,0,2017-18,2024-25,3726,4395,3435,960,292,17.9,571,228,12.9,14.6,24.6,5.3,6.8,1053,0.1522,0
@@ -839,6 +1295,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calib
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm,0.001,2017-18,2019-20,4122,4122,4122,0,0,0.0,143,258,-4.3,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm,0.001,2019-20,2024-25,4122,4122,4122,0,0,0.0,484,26,18.1,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm,0.001,2017-18,2024-25,4122,4122,4122,0,0,0.0,571,228,12.9,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.5,2017-18,2019-20,4143,4421,4060,362,83,6.7,143,258,-4.3,4.8,12.2,1.1,0.3,390,0.0433,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.5,2019-20,2024-25,4421,4292,4121,171,300,-2.9,484,26,18.1,13.5,4.8,1.1,12.8,436,0.0539,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.5,2017-18,2024-25,4143,4292,3857,436,286,3.6,571,228,12.9,17.3,13.2,7.5,9.5,590,0.1275,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.2,2017-18,2019-20,4266,4347,4263,84,3,1.9,143,258,-4.3,7.0,4.1,1.5,0.0,75,0.0243,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.2,2019-20,2024-25,4347,4350,4316,34,31,0.1,484,26,18.1,23.3,1.7,2.4,2.9,57,0.0304,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.2,2017-18,2024-25,4266,4350,4232,118,35,2.0,571,228,12.9,22.3,4.6,21.4,3.3,114,0.0709,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.1,2017-18,2019-20,4295,4329,4295,34,0,0.8,143,258,-4.3,8.4,2.0,0.0,0.0,30,0.0131,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.1,2019-20,2024-25,4329,4324,4316,8,12,-0.1,484,26,18.1,36.9,0.6,3.0,1.4,17,0.0122,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.1,2017-18,2024-25,4295,4324,4282,42,12,0.7,571,228,12.9,26.8,2.0,43.9,2.4,37,0.0391,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.05,2017-18,2019-20,4309,4322,4309,13,0,0.3,143,258,-4.3,9.9,0.9,nan,0.0,12,0.0063,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.05,2019-20,2024-25,4322,4318,4317,1,5,-0.1,484,26,18.1,58.0,0.1,4.1,0.8,6,0.0028,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.05,2017-18,2024-25,4309,4318,4304,14,5,0.2,571,228,12.9,29.1,0.7,65.1,1.5,12,0.0185,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.02,2017-18,2019-20,4315,4319,4315,5,0,0.1,143,258,-4.3,9.5,0.3,nan,0.0,4,0.0022,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.02,2019-20,2024-25,4319,4317,4317,0,2,-0.1,484,26,18.1,nan,0.0,4.6,0.4,2,0.0004,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.02,2017-18,2024-25,4315,4317,4313,5,2,0.1,571,228,12.9,26.2,0.2,83.8,0.8,4,0.0075,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.01,2017-18,2019-20,4316,4318,4316,2,0,0.0,143,258,-4.3,7.7,0.1,nan,0.0,2,0.0007,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.01,2019-20,2024-25,4318,4318,4318,0,0,-0.0,484,26,18.1,nan,0.0,8.2,0.2,0,0.0002,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.01,2017-18,2024-25,4316,4318,4316,2,0,0.0,571,228,12.9,18.9,0.1,85.7,0.2,2,0.002,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.005,2017-18,2019-20,4316,4318,4316,1,0,0.0,143,258,-4.3,7.0,0.1,nan,0.0,1,0.0004,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.005,2019-20,2024-25,4318,4317,4317,0,0,-0.0,484,26,18.1,nan,0.0,25.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.005,2017-18,2024-25,4316,4317,4316,1,0,0.0,571,228,12.9,16.4,0.0,75.0,0.0,1,0.0006,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.001,2017-18,2019-20,4317,4317,4317,0,0,0.0,143,258,-4.3,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.001,2019-20,2024-25,4317,4317,4317,0,0,0.0,484,26,18.1,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,hmm_haze,0.001,2017-18,2024-25,4317,4317,4317,0,0,0.0,571,228,12.9,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,margin,0,2017-18,2019-20,3424,4420,3329,1092,95,29.1,143,258,-4.3,4.0,30.1,0.4,0.1,1071,0.0547,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,margin,0,2019-20,2024-25,4420,4239,4046,194,375,-4.1,484,26,18.1,13.5,5.4,0.9,13.6,527,0.0551,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,margin,0,2017-18,2024-25,3424,4239,3203,1036,221,23.8,571,228,12.9,15.3,27.8,7.9,7.7,1026,0.1715,0
@@ -881,6 +1361,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regio
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm,0.001,2017-18,2019-20,3988,3988,3988,0,0,0.0,143,258,-4.3,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm,0.001,2019-20,2024-25,3988,3988,3988,0,0,0.0,484,26,18.1,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm,0.001,2017-18,2024-25,3988,3988,3988,0,0,0.0,571,228,12.9,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.5,2017-18,2019-20,3940,4408,3892,516,48,11.9,143,258,-4.3,4.3,15.4,1.4,0.3,485,0.047,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.5,2019-20,2024-25,4408,4154,4024,130,384,-5.8,484,26,18.1,15.4,4.1,1.0,15.1,478,0.0468,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.5,2017-18,2024-25,3940,4154,3649,505,291,5.4,571,228,12.9,17.8,15.7,8.0,10.2,636,0.1417,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.2,2017-18,2019-20,4145,4252,4144,108,1,2.6,143,258,-4.3,6.8,5.2,1.7,0.0,93,0.0289,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.2,2019-20,2024-25,4252,4237,4219,19,34,-0.3,484,26,18.1,30.8,1.2,2.6,3.4,45,0.0237,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.2,2017-18,2024-25,4145,4237,4110,127,35,2.2,571,228,12.9,23.8,5.3,23.9,3.6,116,0.0801,1
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.1,2017-18,2019-20,4182,4226,4182,44,0,1.0,143,258,-4.3,8.4,2.6,nan,0.0,37,0.0165,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.1,2019-20,2024-25,4226,4222,4214,8,12,-0.1,484,26,18.1,37.5,0.7,3.4,1.6,17,0.0135,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.1,2017-18,2024-25,4182,4222,4170,52,12,1.0,571,228,12.9,27.9,2.5,49.8,2.6,42,0.0474,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.05,2017-18,2019-20,4198,4217,4198,19,0,0.4,143,258,-4.3,9.7,1.3,nan,0.0,16,0.0086,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.05,2019-20,2024-25,4217,4212,4211,1,6,-0.1,484,26,18.1,58.0,0.1,4.4,1.0,6,0.0032,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.05,2017-18,2024-25,4198,4212,4192,20,6,0.3,571,228,12.9,28.1,1.0,71.2,1.8,15,0.0231,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.02,2017-18,2019-20,4206,4213,4206,6,0,0.2,143,258,-4.3,10.4,0.5,nan,0.0,6,0.0033,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.02,2019-20,2024-25,4213,4211,4211,0,2,-0.1,484,26,18.1,nan,0.0,6.2,0.5,2,0.0005,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.02,2017-18,2024-25,4206,4211,4204,6,2,0.1,571,228,12.9,27.4,0.3,79.6,0.7,5,0.0085,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.01,2017-18,2019-20,4207,4210,4207,3,0,0.1,143,258,-4.3,8.9,0.2,nan,0.0,3,0.0013,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.01,2019-20,2024-25,4210,4210,4210,0,0,-0.0,484,26,18.1,nan,0.0,14.8,0.2,0,0.0002,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.01,2017-18,2024-25,4207,4210,4207,3,0,0.1,571,228,12.9,23.8,0.1,66.7,0.1,2,0.0022,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.005,2017-18,2019-20,4209,4210,4209,1,0,0.0,143,258,-4.3,8.1,0.1,nan,0.0,1,0.0006,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.005,2019-20,2024-25,4210,4210,4210,0,0,-0.0,484,26,18.1,nan,0.0,22.2,0.1,0,0.0001,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.005,2017-18,2024-25,4209,4210,4208,1,0,0.0,571,228,12.9,15.4,0.0,66.7,0.0,1,0.0007,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.001,2017-18,2019-20,4209,4209,4209,0,0,0.0,143,258,-4.3,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.001,2019-20,2024-25,4209,4209,4209,0,0,0.0,484,26,18.1,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,hmm_haze,0.001,2017-18,2024-25,4209,4209,4209,0,0,0.0,571,228,12.9,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Total,,28,fixed,margin,0,2017-18,2019-20,42032,48652,38792,9860,3241,15.7,643,602,0.1,1.5,23.7,0.4,2.2,12822,0.0231,0
 Ciénaga de Zapata,Total,,28,fixed,margin,0,2019-20,2024-25,48652,54878,44358,10520,4294,12.8,1543,1659,-0.3,3.4,23.2,3.7,9.5,13931,0.0572,0
 Ciénaga de Zapata,Total,,28,fixed,margin,0,2017-18,2024-25,42032,54878,38714,16164,3318,30.6,1987,2062,-0.2,4.7,38.0,3.5,5.6,18135,0.074,0
@@ -923,6 +1427,30 @@ Ciénaga de Zapata,Total,,28,fixed,hmm,0.005,2017-18,2024-25,44206,44233,44206,2
 Ciénaga de Zapata,Total,,28,fixed,hmm,0.001,2017-18,2019-20,44220,44220,44220,0,0,0.0,643,602,0.1,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Total,,28,fixed,hmm,0.001,2019-20,2024-25,44220,44220,44220,0,0,0.0,1543,1659,-0.3,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Total,,28,fixed,hmm,0.001,2017-18,2024-25,44220,44220,44220,0,0,0.0,1987,2062,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.5,2017-18,2019-20,42210,48562,39017,9546,3193,15.1,643,602,0.1,1.5,23.0,0.4,2.2,12466,0.023,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.5,2019-20,2024-25,48562,54621,44199,10421,4363,12.5,1543,1659,-0.3,3.4,23.1,3.9,10.2,13893,0.0584,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.5,2017-18,2024-25,42210,54621,38676,15945,3534,29.4,1987,2062,-0.2,4.7,37.5,3.7,6.3,18123,0.0745,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.2,2017-18,2019-20,43258,46205,43057,3147,201,6.8,643,602,0.1,2.4,11.9,0.7,0.2,3253,0.0338,1
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.2,2019-20,2024-25,46205,48073,45754,2319,451,4.0,1543,1659,-0.3,4.9,7.3,13.9,3.8,2458,0.0588,1
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.2,2017-18,2024-25,43258,48073,42659,5414,599,11.1,1987,2062,-0.2,7.2,19.6,12.8,3.7,5321,0.0926,1
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.1,2017-18,2019-20,43755,45297,43716,1580,39,3.5,643,602,0.1,3.1,7.5,0.2,0.0,1562,0.0339,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.1,2019-20,2024-25,45297,45750,45141,608,155,1.0,1543,1659,-0.3,4.5,1.8,30.5,2.9,637,0.0377,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.1,2017-18,2024-25,43755,45750,43570,2180,185,4.6,1987,2062,-0.2,10.0,10.9,29.8,2.7,1987,0.085,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.05,2017-18,2019-20,44018,44765,44015,750,3,1.7,643,602,0.1,3.3,3.8,0.0,0.0,726,0.0245,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.05,2019-20,2024-25,44765,44785,44706,79,59,0.0,1543,1659,-0.3,7.0,0.4,59.7,2.1,96,0.0244,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.05,2017-18,2024-25,44018,44785,43956,829,62,1.7,1987,2062,-0.2,15.0,6.3,62.4,1.9,704,0.066,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.02,2017-18,2019-20,44221,44457,44221,236,0,0.5,643,602,0.1,4.1,1.5,nan,0.0,226,0.013,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.02,2019-20,2024-25,44457,44449,44438,11,19,-0.0,1543,1659,-0.3,14.5,0.1,82.5,0.9,13,0.0106,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.02,2017-18,2024-25,44221,44449,44202,247,19,0.5,1987,2062,-0.2,20.4,2.5,87.2,0.8,192,0.031,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.01,2017-18,2019-20,44272,44366,44272,94,0,0.2,643,602,0.1,5.6,0.8,nan,0.0,88,0.0078,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.01,2019-20,2024-25,44366,44363,44363,0,3,-0.0,1543,1659,-0.3,nan,0.0,90.3,0.2,0,0.0019,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.01,2017-18,2024-25,44272,44363,44269,94,3,0.2,1987,2062,-0.2,21.2,1.0,95.7,0.2,71,0.0111,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.005,2017-18,2019-20,44308,44335,44308,27,0,0.1,643,602,0.1,6.7,0.3,nan,0.0,25,0.0028,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.005,2019-20,2024-25,44335,44335,44335,0,0,0.0,1543,1659,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.005,2017-18,2024-25,44308,44335,44308,27,0,0.1,1987,2062,-0.2,19.0,0.3,nan,0.0,21,0.0025,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.001,2017-18,2019-20,44322,44322,44322,0,0,0.0,643,602,0.1,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.001,2019-20,2024-25,44322,44322,44322,0,0,0.0,1543,1659,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,fixed,hmm_haze,0.001,2017-18,2024-25,44322,44322,44322,0,0,0.0,1987,2062,-0.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Total,,28,calibrated,margin,0,2017-18,2019-20,43225,48652,39451,9201,3774,12.6,643,602,0.1,1.6,22.5,0.4,2.5,12707,0.0225,0
 Ciénaga de Zapata,Total,,28,calibrated,margin,0,2019-20,2024-25,48652,48055,41530,6525,7122,-1.2,1543,1659,-0.3,4.0,16.9,3.4,14.5,12763,0.0594,0
 Ciénaga de Zapata,Total,,28,calibrated,margin,0,2017-18,2024-25,43225,48055,37428,10626,5797,11.2,1987,2062,-0.2,5.5,29.6,3.5,9.8,15197,0.0773,0
@@ -965,6 +1493,30 @@ Ciénaga de Zapata,Total,,28,calibrated,hmm,0.005,2017-18,2024-25,43098,43115,43
 Ciénaga de Zapata,Total,,28,calibrated,hmm,0.001,2017-18,2019-20,43106,43106,43106,0,0,0.0,643,602,0.1,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Total,,28,calibrated,hmm,0.001,2019-20,2024-25,43106,43106,43106,0,0,0.0,1543,1659,-0.3,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Total,,28,calibrated,hmm,0.001,2017-18,2024-25,43106,43106,43106,0,0,0.0,1987,2062,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.5,2017-18,2019-20,43370,48547,39651,8896,3720,11.9,643,602,0.1,1.6,21.9,0.4,2.5,12353,0.0225,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.5,2019-20,2024-25,48547,47859,41401,6458,7146,-1.4,1543,1659,-0.3,4.0,16.8,3.5,15.0,12714,0.0604,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.5,2017-18,2024-25,43370,47859,37380,10479,5990,10.3,1987,2062,-0.2,5.5,29.2,3.6,10.4,15235,0.0775,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.2,2017-18,2019-20,42879,44810,42579,2231,300,4.5,643,602,0.1,2.7,9.5,0.7,0.4,2453,0.0336,1
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.2,2019-20,2024-25,44810,45174,44124,1051,686,0.8,1543,1659,-0.3,4.9,3.3,10.2,4.2,1514,0.0491,1
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.2,2017-18,2024-25,42879,45174,41936,3238,943,5.4,1987,2062,-0.2,8.7,14.1,9.5,4.3,3642,0.09,1
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.1,2017-18,2019-20,42944,43948,42897,1051,47,2.3,643,602,0.1,3.3,5.3,0.2,0.0,1059,0.0294,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.1,2019-20,2024-25,43948,43790,43698,92,250,-0.4,1543,1659,-0.3,7.3,0.4,21.0,3.2,276,0.0334,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.1,2017-18,2024-25,42944,43790,42647,1143,297,2.0,1987,2062,-0.2,13.7,7.9,23.0,3.3,1173,0.0821,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.05,2017-18,2019-20,43061,43527,43055,472,7,1.1,643,602,0.1,3.6,2.6,0.0,0.0,461,0.0196,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.05,2019-20,2024-25,43527,43449,43437,13,90,-0.2,1543,1659,-0.3,16.2,0.1,44.6,2.4,60,0.0255,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.05,2017-18,2024-25,43061,43449,42965,485,97,0.9,1987,2062,-0.2,18.5,4.5,48.4,2.3,429,0.0589,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.02,2017-18,2019-20,43161,43304,43161,143,0,0.3,643,602,0.1,4.9,1.1,nan,0.0,135,0.0102,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.02,2019-20,2024-25,43304,43279,43279,0,25,-0.1,1543,1659,-0.3,nan,0.0,74.1,1.1,6,0.0113,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.02,2017-18,2024-25,43161,43279,43137,143,25,0.3,1987,2062,-0.2,22.5,1.6,78.6,0.9,111,0.0244,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.01,2017-18,2019-20,43194,43238,43194,44,0,0.1,643,602,0.1,7.1,0.5,nan,0.0,41,0.0048,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.01,2019-20,2024-25,43238,43233,43233,0,5,-0.0,1543,1659,-0.3,nan,0.0,84.4,0.3,1,0.0027,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.01,2017-18,2024-25,43194,43233,43189,44,5,0.1,1987,2062,-0.2,22.3,0.5,91.2,0.2,32,0.007,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.005,2017-18,2019-20,43202,43219,43202,16,0,0.0,643,602,0.1,7.7,0.2,nan,0.0,15,0.002,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.005,2019-20,2024-25,43219,43219,43219,0,0,0.0,1543,1659,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.005,2017-18,2024-25,43202,43219,43202,16,0,0.0,1987,2062,-0.2,17.4,0.1,nan,0.0,13,0.0014,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.001,2017-18,2019-20,43210,43210,43210,0,0,0.0,643,602,0.1,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.001,2019-20,2024-25,43210,43210,43210,0,0,0.0,1543,1659,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,calibrated,hmm_haze,0.001,2017-18,2024-25,43210,43210,43210,0,0,0.0,1987,2062,-0.2,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Total,,28,regional,margin,0,2017-18,2019-20,48034,48652,41648,7004,6386,1.3,643,602,0.1,1.7,19.0,0.4,4.7,13151,0.0206,0
 Ciénaga de Zapata,Total,,28,regional,margin,0,2019-20,2024-25,48652,50108,42535,7573,6117,3.0,1543,1659,-0.3,3.8,18.7,3.5,12.7,12811,0.0592,0
 Ciénaga de Zapata,Total,,28,regional,margin,0,2017-18,2024-25,48034,50108,40415,9693,7619,4.3,1987,2062,-0.2,5.7,27.7,3.3,12.3,16098,0.0752,0
@@ -1007,6 +1559,30 @@ Ciénaga de Zapata,Total,,28,regional,hmm,0.005,2017-18,2024-25,45469,45467,4546
 Ciénaga de Zapata,Total,,28,regional,hmm,0.001,2017-18,2019-20,45467,45467,45467,0,0,0.0,643,602,0.1,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Total,,28,regional,hmm,0.001,2019-20,2024-25,45467,45467,45467,0,0,0.0,1543,1659,-0.3,nan,0.0,nan,0.0,0,0.0,0
 Ciénaga de Zapata,Total,,28,regional,hmm,0.001,2017-18,2024-25,45467,45467,45467,0,0,0.0,1987,2062,-0.2,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.5,2017-18,2019-20,48069,48551,41785,6767,6284,1.0,643,602,0.1,1.8,18.6,0.4,4.7,12816,0.0207,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.5,2019-20,2024-25,48551,49897,42398,7498,6153,2.8,1543,1659,-0.3,3.8,18.6,3.6,13.3,12766,0.0602,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.5,2017-18,2024-25,48069,49897,40316,9581,7753,3.8,1987,2062,-0.2,5.7,27.4,3.4,12.9,16110,0.0757,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.2,2017-18,2019-20,46012,46813,44951,1862,1062,1.7,643,602,0.1,2.9,8.4,0.4,0.7,2849,0.0281,1
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.2,2019-20,2024-25,46813,46908,45947,961,866,0.2,1543,1659,-0.3,4.9,3.0,8.3,4.3,1611,0.0471,1
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.2,2017-18,2024-25,46012,46908,44155,2753,1857,1.9,1987,2062,-0.2,9.1,12.6,5.4,4.8,4098,0.0809,1
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.1,2017-18,2019-20,45509,46177,45338,839,171,1.5,643,602,0.1,3.2,4.1,0.7,0.2,979,0.0246,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.1,2019-20,2024-25,46177,46042,45796,246,382,-0.3,1543,1659,-0.3,5.0,0.8,15.3,3.5,530,0.0368,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.1,2017-18,2024-25,45509,46042,44958,1084,551,1.2,1987,2062,-0.2,12.3,6.7,14.6,3.9,1366,0.0752,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.05,2017-18,2019-20,45500,45817,45466,351,34,0.7,643,602,0.1,3.6,2.0,0.2,0.0,371,0.0158,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.05,2019-20,2024-25,45817,45727,45665,62,152,-0.2,1543,1659,-0.3,6.3,0.3,30.2,2.8,162,0.029,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.05,2017-18,2024-25,45500,45727,45314,412,186,0.5,1987,2062,-0.2,17.6,3.7,30.2,2.7,458,0.0555,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.02,2017-18,2019-20,45530,45620,45527,92,3,0.2,643,602,0.1,5.1,0.7,0.0,0.0,90,0.007,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.02,2019-20,2024-25,45620,45570,45570,0,49,-0.1,1543,1659,-0.3,nan,0.0,68.0,2.0,16,0.0205,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.02,2017-18,2024-25,45530,45570,45478,92,52,0.1,1987,2062,-0.2,22.6,1.0,70.4,1.8,84,0.0273,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.01,2017-18,2019-20,45533,45563,45533,30,0,0.1,643,602,0.1,6.1,0.3,nan,0.0,28,0.0029,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.01,2019-20,2024-25,45563,45540,45540,0,22,-0.0,1543,1659,-0.3,nan,0.0,83.1,1.1,4,0.0115,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.01,2017-18,2024-25,45533,45540,45510,30,22,0.0,1987,2062,-0.2,18.7,0.3,87.3,0.9,26,0.0122,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.005,2017-18,2019-20,45537,45541,45537,3,0,0.0,643,602,0.1,4.9,0.0,nan,0.0,3,0.0003,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.005,2019-20,2024-25,45541,45535,45535,0,5,-0.0,1543,1659,-0.3,nan,0.0,92.4,0.3,0,0.0031,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.005,2017-18,2024-25,45537,45535,45532,3,5,-0.0,1987,2062,-0.2,7.1,0.0,98.1,0.3,3,0.0027,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.001,2017-18,2019-20,45535,45535,45535,0,0,0.0,643,602,0.1,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.001,2019-20,2024-25,45535,45535,45535,0,0,0.0,1543,1659,-0.3,nan,0.0,nan,0.0,0,0.0,0
+Ciénaga de Zapata,Total,,28,regional,hmm_haze,0.001,2017-18,2024-25,45535,45535,45535,0,0,0.0,1987,2062,-0.2,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,margin,0,2017-18,2019-20,33055,32507,25363,7144,7693,-1.7,856,1589,-2.7,3.5,28.9,1.5,7.2,14127,0.0419,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,margin,0,2019-20,2024-25,32507,37310,30614,6695,1892,14.8,2277,985,4.8,7.2,21.2,4.0,7.7,7756,0.0944,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,margin,0,2017-18,2024-25,33055,37310,27263,10047,5793,12.9,2623,2064,2.0,9.5,36.4,4.9,13.7,14258,0.1206,0
@@ -1049,6 +1625,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm,0.005,2017-18,20
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm,0.001,2017-18,2019-20,32903,32903,32903,0,0,0.0,856,1589,-2.7,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm,0.001,2019-20,2024-25,32903,32903,32903,0,0,0.0,2277,985,4.8,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm,0.001,2017-18,2024-25,32903,32903,32903,0,0,0.0,2623,2064,2.0,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.5,2017-18,2019-20,34267,32649,27129,5521,7138,-4.7,856,1589,-2.7,3.4,22.1,1.6,7.1,12077,0.04,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.5,2019-20,2024-25,32649,36671,30606,6065,2043,12.3,2277,985,4.8,7.2,19.3,4.2,8.7,7335,0.0922,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.5,2017-18,2024-25,34267,36671,28291,8380,5976,7.0,2623,2064,2.0,9.2,29.4,5.9,17.2,12921,0.1183,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.2,2017-18,2019-20,33369,33895,31571,2324,1798,1.6,856,1589,-2.7,5.0,13.5,1.1,1.3,3862,0.0412,1
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.2,2019-20,2024-25,33895,35138,33557,1581,338,3.7,2277,985,4.8,17.6,12.2,9.7,3.3,1556,0.1202,1
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.2,2017-18,2024-25,33369,35138,31395,3743,1974,5.3,2623,2064,2.0,12.8,18.3,7.3,7.0,4950,0.12,1
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.1,2017-18,2019-20,33259,33921,32527,1394,732,2.0,856,1589,-2.7,5.6,9.2,1.1,0.5,1958,0.038,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.1,2019-20,2024-25,33921,34486,33805,681,116,1.7,2277,985,4.8,32.4,9.7,9.9,1.2,557,0.1145,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.1,2017-18,2024-25,33259,34486,32416,2070,843,3.7,2623,2064,2.0,16.6,13.1,8.3,3.4,2414,0.1085,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.05,2017-18,2019-20,33380,33895,33151,744,228,1.5,856,1589,-2.7,6.0,5.2,0.8,0.1,878,0.0273,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.05,2019-20,2024-25,33895,34129,33853,276,42,0.7,2277,985,4.8,41.2,5.0,7.7,0.3,199,0.0654,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.05,2017-18,2024-25,33380,34129,33109,1020,270,2.2,2623,2064,2.0,17.9,7.0,7.9,1.0,1038,0.0683,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.02,2017-18,2019-20,33596,33854,33536,318,60,0.8,856,1589,-2.7,6.3,2.3,0.6,0.0,335,0.0144,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.02,2019-20,2024-25,33854,33872,33845,27,9,0.1,2277,985,4.8,52.7,0.6,4.5,0.0,21,0.0088,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.02,2017-18,2024-25,33596,33872,33527,345,69,0.8,2623,2064,2.0,13.7,1.8,7.3,0.2,340,0.0205,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.01,2017-18,2019-20,33644,33809,33644,165,0,0.5,856,1589,-2.7,4.2,0.8,nan,0.0,149,0.0053,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.01,2019-20,2024-25,33809,33807,33807,0,2,-0.0,2277,985,4.8,nan,0.0,0.8,0.0,2,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.01,2017-18,2024-25,33644,33807,33642,165,2,0.5,2623,2064,2.0,5.9,0.4,3.3,0.0,150,0.004,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.005,2017-18,2019-20,33730,33778,33730,48,0,0.1,856,1589,-2.7,4.5,0.3,nan,0.0,45,0.0017,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.005,2019-20,2024-25,33778,33776,33776,0,1,-0.0,2277,985,4.8,nan,0.0,0.0,0.0,1,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.005,2017-18,2024-25,33730,33776,33729,48,1,0.1,2623,2064,2.0,5.4,0.1,0.0,0.0,46,0.0011,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.001,2017-18,2019-20,33755,33755,33755,0,0,0.0,856,1589,-2.7,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.001,2019-20,2024-25,33755,33755,33755,0,0,0.0,2277,985,4.8,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,hmm_haze,0.001,2017-18,2024-25,33755,33755,33755,0,0,0.0,2623,2064,2.0,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,margin,0,2017-18,2019-20,34250,32507,25917,6590,8333,-5.1,856,1589,-2.7,3.6,27.5,1.5,7.6,14240,0.041,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,margin,0,2019-20,2024-25,32507,34420,29587,4833,2920,5.9,2277,985,4.8,9.3,19.7,3.8,11.4,6959,0.1019,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,margin,0,2017-18,2024-25,34250,34420,26468,7952,7782,0.5,2623,2064,2.0,10.9,33.1,5.3,20.0,14162,0.1255,0
@@ -1091,6 +1691,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm,0.005,2017-
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm,0.001,2017-18,2019-20,32065,32065,32065,0,0,0.0,856,1589,-2.7,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm,0.001,2019-20,2024-25,32065,32064,32064,0,0,-0.0,2277,985,4.8,nan,0.0,0.0,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm,0.001,2017-18,2024-25,32065,32064,32064,0,0,-0.0,2623,2064,2.0,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.5,2017-18,2019-20,35264,32542,27529,5013,7735,-7.7,856,1589,-2.7,3.6,20.9,1.5,7.5,12188,0.0392,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.5,2019-20,2024-25,32542,33919,29559,4360,2983,4.2,2277,985,4.8,9.4,17.9,4.0,12.1,6599,0.0994,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.5,2017-18,2024-25,35264,33919,27370,6548,7894,-3.8,2623,2064,2.0,10.6,26.6,6.0,23.0,13004,0.1225,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.2,2017-18,2019-20,33340,33134,31133,2001,2207,-0.6,856,1589,-2.7,5.3,12.3,1.1,1.5,3969,0.0388,1
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.2,2019-20,2024-25,33134,33671,32675,996,459,1.6,2277,985,4.8,25.5,11.2,9.6,4.5,1117,0.1265,1
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.2,2017-18,2024-25,33340,33671,30776,2896,2565,1.0,2623,2064,2.0,14.9,16.4,7.4,9.2,4711,0.1223,1
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.1,2017-18,2019-20,32743,33107,31923,1184,820,1.1,856,1589,-2.7,5.9,8.1,1.1,0.6,1852,0.0354,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.1,2019-20,2024-25,33107,33248,32938,310,169,0.4,2277,985,4.8,41.2,5.6,11.0,1.9,326,0.0782,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.1,2017-18,2024-25,32743,33248,31757,1491,986,1.5,2623,2064,2.0,17.0,9.6,9.6,4.6,2054,0.0969,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.05,2017-18,2019-20,32745,33077,32488,589,257,1.0,856,1589,-2.7,6.1,4.2,0.8,0.1,769,0.0231,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.05,2019-20,2024-25,33077,33041,33006,35,71,-0.1,2277,985,4.8,50.0,0.8,9.7,0.7,80,0.0145,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.05,2017-18,2024-25,32745,33041,32417,624,328,0.9,2623,2064,2.0,13.4,3.2,9.8,1.6,798,0.0411,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.02,2017-18,2019-20,32816,32994,32753,241,63,0.5,856,1589,-2.7,4.8,1.3,0.6,0.0,274,0.0087,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.02,2019-20,2024-25,32994,32980,32980,0,14,-0.0,2277,985,4.8,nan,0.0,6.2,0.1,13,0.0005,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.02,2017-18,2024-25,32816,32980,32739,241,77,0.5,2623,2064,2.0,7.4,0.7,8.4,0.3,275,0.0096,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.01,2017-18,2019-20,32847,32938,32847,90,0,0.3,856,1589,-2.7,4.0,0.4,nan,0.0,84,0.0028,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.01,2019-20,2024-25,32938,32934,32934,0,3,-0.0,2277,985,4.8,nan,0.0,1.4,0.0,3,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.01,2017-18,2024-25,32847,32934,32844,90,3,0.3,2623,2064,2.0,5.4,0.2,12.4,0.0,86,0.0022,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.005,2017-18,2019-20,32881,32907,32881,26,0,0.1,856,1589,-2.7,3.2,0.1,nan,0.0,25,0.0007,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.005,2019-20,2024-25,32907,32906,32906,0,1,-0.0,2277,985,4.8,nan,0.0,0.7,0.0,1,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.005,2017-18,2024-25,32881,32906,32880,26,1,0.1,2623,2064,2.0,3.8,0.0,2.1,0.0,26,0.0004,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.001,2017-18,2019-20,32897,32897,32897,0,0,0.0,856,1589,-2.7,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.001,2019-20,2024-25,32897,32897,32897,0,0,-0.0,2277,985,4.8,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,hmm_haze,0.001,2017-18,2024-25,32897,32897,32897,0,0,-0.0,2623,2064,2.0,nan,0.0,0.0,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,margin,0,2017-18,2019-20,30554,32507,24085,8421,6469,6.4,856,1589,-2.7,3.3,32.3,1.6,6.5,14112,0.0438,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,margin,0,2019-20,2024-25,32507,32492,28679,3813,3828,-0.0,2277,985,4.8,11.1,18.6,3.9,15.1,6850,0.1049,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,margin,0,2017-18,2024-25,30554,32492,23819,8674,6735,6.3,2623,2064,2.0,11.3,37.3,6.6,21.7,13650,0.142,0
@@ -1133,6 +1757,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm,0.005,2017-18
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm,0.001,2017-18,2019-20,30394,30394,30394,0,0,0.0,856,1589,-2.7,nan,0.0,nan,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm,0.001,2019-20,2024-25,30394,30394,30394,0,0,-0.0,2277,985,4.8,nan,0.0,0.0,0.0,0,0.0,0
 Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm,0.001,2017-18,2024-25,30394,30394,30394,0,0,-0.0,2623,2064,2.0,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.5,2017-18,2019-20,31966,32471,25890,6582,6077,1.6,856,1589,-2.7,3.2,24.9,1.7,6.4,12020,0.0418,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.5,2019-20,2024-25,32471,32081,28651,3430,3821,-1.2,2277,985,4.8,11.2,16.9,4.0,15.7,6505,0.1025,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.5,2017-18,2024-25,31966,32081,24912,7169,7055,0.4,2623,2064,2.0,11.0,30.1,7.2,24.4,12631,0.1368,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.2,2017-18,2019-20,31134,31900,29545,2354,1589,2.5,856,1589,-2.7,5.1,13.9,1.2,1.2,3682,0.0431,1
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.2,2019-20,2024-25,31900,32097,31446,652,454,0.6,2277,985,4.8,35.5,10.2,9.9,4.6,812,0.1265,1
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.2,2017-18,2024-25,31134,32097,29141,2957,1994,3.1,2623,2064,2.0,15.2,17.1,9.4,9.1,4181,0.1321,1
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.1,2017-18,2019-20,30927,31738,30309,1429,618,2.6,856,1589,-2.7,5.9,9.9,1.0,0.4,1876,0.0405,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.1,2019-20,2024-25,31738,31899,31574,325,164,0.5,2277,985,4.8,41.0,5.9,11.8,2.0,329,0.0814,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.1,2017-18,2024-25,30927,31899,30147,1752,780,3.1,2623,2064,2.0,16.7,11.2,11.3,4.3,2071,0.1055,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.05,2017-18,2019-20,31069,31581,30793,788,276,1.6,856,1589,-2.7,5.4,5.0,0.9,0.2,969,0.0257,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.05,2019-20,2024-25,31581,31556,31516,40,65,-0.1,2277,985,4.8,48.9,0.9,11.4,0.8,77,0.016,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.05,2017-18,2024-25,31069,31556,30728,827,341,1.6,2623,2064,2.0,13.0,4.1,10.9,1.8,977,0.0494,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.02,2017-18,2019-20,31140,31432,31140,292,0,0.9,856,1589,-2.7,4.4,1.5,nan,0.0,260,0.0093,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.02,2019-20,2024-25,31432,31419,31419,0,13,-0.0,2277,985,4.8,nan,0.0,6.8,0.1,12,0.0005,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.02,2017-18,2024-25,31140,31419,31127,292,13,0.9,2623,2064,2.0,7.9,0.9,20.7,0.1,264,0.0103,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.01,2017-18,2019-20,31233,31354,31233,121,0,0.4,856,1589,-2.7,3.5,0.5,nan,0.0,112,0.0033,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.01,2019-20,2024-25,31354,31351,31351,0,3,-0.0,2277,985,4.8,nan,0.0,2.0,0.0,3,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.01,2017-18,2024-25,31233,31351,31230,121,3,0.4,2623,2064,2.0,5.7,0.3,6.8,0.0,112,0.003,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.005,2017-18,2019-20,31275,31312,31275,38,0,0.1,856,1589,-2.7,2.9,0.1,nan,0.0,36,0.0009,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.005,2019-20,2024-25,31312,31311,31311,0,1,-0.0,2277,985,4.8,nan,0.0,1.6,0.0,1,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.005,2017-18,2024-25,31275,31311,31273,38,1,0.1,2623,2064,2.0,4.1,0.1,4.9,0.0,37,0.0007,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.001,2017-18,2019-20,31297,31297,31297,0,0,0.0,856,1589,-2.7,nan,0.0,nan,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.001,2019-20,2024-25,31297,31297,31297,0,0,-0.0,2277,985,4.8,nan,0.0,0.0,0.0,0,0.0,0
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm_haze,0.001,2017-18,2024-25,31297,31297,31297,0,0,-0.0,2623,2064,2.0,nan,0.0,0.0,0.0,0,0.0,0
 ,Total,,49,fixed,margin,0,2017-18,2019-20,75088,81158,64155,17004,10933,8.1,1499,2190,-1.1,2.3,26.6,1.2,5.9,26949,0.0334,0
 ,Total,,49,fixed,margin,0,2019-20,2024-25,81158,92188,74973,17215,6186,13.6,3820,2644,1.9,4.9,22.0,3.8,8.8,21687,0.072,0
 ,Total,,49,fixed,margin,0,2017-18,2024-25,75088,92188,65977,26211,9111,22.8,4610,4126,0.8,6.5,37.1,4.4,9.7,32392,0.0957,0
@@ -1175,6 +1823,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm,0.001,2017-18
 ,Total,,49,fixed,hmm,0.001,2017-18,2019-20,77123,77123,77123,0,0,0.0,1499,2190,-1.1,nan,0.0,nan,0.0,0,0.0,0
 ,Total,,49,fixed,hmm,0.001,2019-20,2024-25,77123,77123,77123,0,0,0.0,3820,2644,1.9,nan,0.0,nan,0.0,0,0.0,0
 ,Total,,49,fixed,hmm,0.001,2017-18,2024-25,77123,77123,77123,0,0,0.0,4610,4126,0.8,nan,0.0,nan,0.0,0,0.0,0
+,Total,,49,fixed,hmm_haze,0.5,2017-18,2019-20,76477,81212,66146,15066,10331,6.2,1499,2190,-1.1,2.2,22.5,1.2,5.8,24543,0.0318,0
+,Total,,49,fixed,hmm_haze,0.5,2019-20,2024-25,81212,91292,74806,16486,6406,12.4,3820,2644,1.9,4.8,20.8,4.0,9.6,21228,0.0715,0
+,Total,,49,fixed,hmm_haze,0.5,2017-18,2024-25,76477,91292,66967,24325,9510,19.4,4610,4126,0.8,6.2,32.9,5.1,11.8,31044,0.0941,0
+,Total,,49,fixed,hmm_haze,0.2,2017-18,2019-20,76627,80100,74628,5471,1999,4.5,1499,2190,-1.1,3.5,12.8,1.1,1.0,7114,0.0382,1
+,Total,,49,fixed,hmm_haze,0.2,2019-20,2024-25,80100,83211,79311,3900,789,3.9,3820,2644,1.9,10.0,10.2,12.1,3.6,4014,0.0873,1
+,Total,,49,fixed,hmm_haze,0.2,2017-18,2024-25,76627,83211,74054,9157,2573,8.6,4610,4126,0.8,9.5,18.9,8.6,5.3,10271,0.1065,1
+,Total,,49,fixed,hmm_haze,0.1,2017-18,2019-20,77015,79217,76243,2974,771,2.9,1499,2190,-1.1,4.3,8.5,1.1,0.4,3520,0.0364,0
+,Total,,49,fixed,hmm_haze,0.1,2019-20,2024-25,79217,80236,78947,1289,271,1.3,3820,2644,1.9,19.3,6.5,21.7,2.2,1194,0.0766,0
+,Total,,49,fixed,hmm_haze,0.1,2017-18,2024-25,77015,80236,75986,4250,1028,4.2,4610,4126,0.8,13.2,12.1,12.1,3.0,4401,0.0978,0
+,Total,,49,fixed,hmm_haze,0.05,2017-18,2019-20,77398,78660,77167,1494,231,1.6,1499,2190,-1.1,4.6,4.6,0.8,0.1,1603,0.0263,0
+,Total,,49,fixed,hmm_haze,0.05,2019-20,2024-25,78660,78915,78560,355,101,0.3,3820,2644,1.9,33.6,3.1,38.1,1.5,294,0.0456,0
+,Total,,49,fixed,hmm_haze,0.05,2017-18,2024-25,77398,78915,77066,1849,332,2.0,4610,4126,0.8,16.6,6.7,18.0,1.5,1742,0.0673,0
+,Total,,49,fixed,hmm_haze,0.02,2017-18,2019-20,77817,78310,77757,554,60,0.6,1499,2190,-1.1,5.3,2.0,0.6,0.0,561,0.0139,0
+,Total,,49,fixed,hmm_haze,0.02,2019-20,2024-25,78310,78321,78283,38,27,0.0,3820,2644,1.9,41.3,0.4,57.7,0.6,34,0.0097,0
+,Total,,49,fixed,hmm_haze,0.02,2017-18,2024-25,77817,78321,77729,592,88,0.6,4610,4126,0.8,16.5,2.1,24.3,0.5,532,0.0253,0
+,Total,,49,fixed,hmm_haze,0.01,2017-18,2019-20,77917,78175,77917,259,0,0.3,1499,2190,-1.1,4.7,0.8,nan,0.0,238,0.0061,0
+,Total,,49,fixed,hmm_haze,0.01,2019-20,2024-25,78175,78170,78170,0,6,-0.0,3820,2644,1.9,nan,0.0,52.3,0.1,3,0.0009,0
+,Total,,49,fixed,hmm_haze,0.01,2017-18,2024-25,77917,78170,77911,259,6,0.3,4610,4126,0.8,11.4,0.6,56.5,0.1,221,0.0073,0
+,Total,,49,fixed,hmm_haze,0.005,2017-18,2019-20,78038,78113,78038,75,0,0.1,1499,2190,-1.1,5.3,0.3,nan,0.0,70,0.0021,0
+,Total,,49,fixed,hmm_haze,0.005,2019-20,2024-25,78113,78112,78112,0,1,-0.0,3820,2644,1.9,nan,0.0,0.0,0.0,1,0.0,0
+,Total,,49,fixed,hmm_haze,0.005,2017-18,2024-25,78038,78112,78037,75,1,0.1,4610,4126,0.8,10.3,0.2,0.0,0.0,66,0.0018,0
+,Total,,49,fixed,hmm_haze,0.001,2017-18,2019-20,78078,78078,78078,0,0,0.0,1499,2190,-1.1,nan,0.0,nan,0.0,0,0.0,0
+,Total,,49,fixed,hmm_haze,0.001,2019-20,2024-25,78078,78078,78078,0,0,0.0,3820,2644,1.9,nan,0.0,nan,0.0,0,0.0,0
+,Total,,49,fixed,hmm_haze,0.001,2017-18,2024-25,78078,78078,78078,0,0,0.0,4610,4126,0.8,nan,0.0,nan,0.0,0,0.0,0
 ,Total,,49,calibrated,margin,0,2017-18,2019-20,77475,81158,65368,15791,12107,4.8,1499,2190,-1.1,2.4,25.4,1.1,6.2,26947,0.0327,0
 ,Total,,49,calibrated,margin,0,2019-20,2024-25,81158,82475,71117,11358,10041,1.6,3820,2644,1.9,6.3,18.6,3.5,13.3,19721,0.0762,0
 ,Total,,49,calibrated,margin,0,2017-18,2024-25,77475,82475,63896,18579,13579,6.5,4610,4126,0.8,7.8,31.6,4.5,14.9,29359,0.1014,0
@@ -1217,6 +1889,30 @@ Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm,0.001,2017-18
 ,Total,,49,calibrated,hmm,0.001,2017-18,2019-20,75170,75170,75170,0,0,0.0,1499,2190,-1.1,nan,0.0,nan,0.0,0,0.0,0
 ,Total,,49,calibrated,hmm,0.001,2019-20,2024-25,75170,75170,75170,0,0,-0.0,3820,2644,1.9,nan,0.0,0.0,0.0,0,0.0,0
 ,Total,,49,calibrated,hmm,0.001,2017-18,2024-25,75170,75170,75170,0,0,-0.0,4610,4126,0.8,nan,0.0,0.0,0.0,0,0.0,0
+,Total,,49,calibrated,hmm_haze,0.5,2017-18,2019-20,78634,81089,67180,13909,11455,3.1,1499,2190,-1.1,2.3,21.3,1.2,6.1,24541,0.0312,0
+,Total,,49,calibrated,hmm_haze,0.5,2019-20,2024-25,81089,81778,70960,10818,10129,0.8,3820,2644,1.9,6.2,17.5,3.6,13.9,19313,0.0755,0
+,Total,,49,calibrated,hmm_haze,0.5,2017-18,2024-25,78634,81778,64750,17027,13884,4.0,4610,4126,0.8,7.5,27.7,5.0,16.7,28239,0.0992,0
+,Total,,49,calibrated,hmm_haze,0.2,2017-18,2019-20,76219,77944,73712,4232,2507,2.3,1499,2190,-1.1,3.9,11.1,1.0,1.2,6423,0.0369,1
+,Total,,49,calibrated,hmm_haze,0.2,2019-20,2024-25,77944,78846,76799,2047,1145,1.2,3820,2644,1.9,14.9,8.0,10.0,4.3,2631,0.0869,1
+,Total,,49,calibrated,hmm_haze,0.2,2017-18,2024-25,76219,78846,72712,6134,3507,3.4,4610,4126,0.8,11.6,15.4,8.0,6.8,8353,0.1078,1
+,Total,,49,calibrated,hmm_haze,0.1,2017-18,2019-20,75687,77055,74820,2235,867,1.8,1499,2190,-1.1,4.6,6.9,1.1,0.4,2911,0.0333,0
+,Total,,49,calibrated,hmm_haze,0.1,2019-20,2024-25,77055,77039,76637,402,418,-0.0,3820,2644,1.9,33.4,3.5,17.0,2.7,602,0.0564,0
+,Total,,49,calibrated,hmm_haze,0.1,2017-18,2024-25,75687,77039,74404,2634,1283,1.8,4610,4126,0.8,15.6,8.9,12.7,3.9,3227,0.0905,0
+,Total,,49,calibrated,hmm_haze,0.05,2017-18,2019-20,75807,76604,75543,1061,264,1.1,1499,2190,-1.1,5.0,3.5,0.8,0.1,1229,0.0219,0
+,Total,,49,calibrated,hmm_haze,0.05,2019-20,2024-25,76604,76491,76443,48,161,-0.1,3820,2644,1.9,41.0,0.5,29.2,1.8,140,0.02,0
+,Total,,49,calibrated,hmm_haze,0.05,2017-18,2024-25,75807,76491,75382,1109,425,0.9,4610,4126,0.8,15.6,3.8,18.6,1.9,1227,0.0492,0
+,Total,,49,calibrated,hmm_haze,0.02,2017-18,2019-20,75977,76297,75914,383,63,0.4,1499,2190,-1.1,4.8,1.2,0.6,0.0,410,0.0092,0
+,Total,,49,calibrated,hmm_haze,0.02,2019-20,2024-25,76297,76259,76259,0,39,-0.1,3820,2644,1.9,nan,0.0,49.6,0.7,19,0.0059,0
+,Total,,49,calibrated,hmm_haze,0.02,2017-18,2024-25,75977,76259,75876,383,101,0.4,4610,4126,0.8,13.0,1.1,25.4,0.6,386,0.0164,0
+,Total,,49,calibrated,hmm_haze,0.01,2017-18,2019-20,76041,76175,76041,134,0,0.2,1499,2190,-1.1,5.0,0.4,nan,0.0,125,0.0035,0
+,Total,,49,calibrated,hmm_haze,0.01,2019-20,2024-25,76175,76167,76167,0,9,-0.0,3820,2644,1.9,nan,0.0,50.9,0.2,4,0.0014,0
+,Total,,49,calibrated,hmm_haze,0.01,2017-18,2024-25,76041,76167,76033,134,9,0.2,4610,4126,0.8,10.9,0.3,59.3,0.1,118,0.0044,0
+,Total,,49,calibrated,hmm_haze,0.005,2017-18,2019-20,76084,76126,76084,42,0,0.1,1499,2190,-1.1,4.9,0.1,nan,0.0,40,0.0011,0
+,Total,,49,calibrated,hmm_haze,0.005,2019-20,2024-25,76126,76125,76125,0,1,-0.0,3820,2644,1.9,nan,0.0,0.7,0.0,1,0.0,0
+,Total,,49,calibrated,hmm_haze,0.005,2017-18,2024-25,76084,76125,76082,42,1,0.1,4610,4126,0.8,9.1,0.1,2.1,0.0,39,0.0009,0
+,Total,,49,calibrated,hmm_haze,0.001,2017-18,2019-20,76107,76107,76107,0,0,0.0,1499,2190,-1.1,nan,0.0,nan,0.0,0,0.0,0
+,Total,,49,calibrated,hmm_haze,0.001,2019-20,2024-25,76107,76107,76107,0,0,-0.0,3820,2644,1.9,nan,0.0,0.0,0.0,0,0.0,0
+,Total,,49,calibrated,hmm_haze,0.001,2017-18,2024-25,76107,76107,76107,0,0,-0.0,4610,4126,0.8,nan,0.0,0.0,0.0,0,0.0,0
 ,Total,,49,regional,margin,0,2017-18,2019-20,78588,81158,65733,15425,12855,3.3,1499,2190,-1.1,2.6,26.6,1.0,6.0,27262,0.0332,0
 ,Total,,49,regional,margin,0,2019-20,2024-25,81158,82600,71214,11386,9945,1.8,3820,2644,1.9,6.2,18.6,3.6,13.6,19661,0.0771,0
 ,Total,,49,regional,margin,0,2017-18,2024-25,78588,82600,64234,18366,14354,5.1,4610,4126,0.8,8.3,33.2,4.9,17.0,29748,0.1076,0
@@ -1259,3 +1955,27 @@ Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,hmm,0.001,2017-18
 ,Total,,49,regional,hmm,0.001,2017-18,2019-20,75862,75862,75862,0,0,0.0,1499,2190,-1.1,nan,0.0,nan,0.0,0,0.0,0
 ,Total,,49,regional,hmm,0.001,2019-20,2024-25,75862,75862,75862,0,0,-0.0,3820,2644,1.9,nan,0.0,0.0,0.0,0,0.0,0
 ,Total,,49,regional,hmm,0.001,2017-18,2024-25,75862,75862,75862,0,0,-0.0,4610,4126,0.8,nan,0.0,0.0,0.0,0,0.0,0
+,Total,,49,regional,hmm_haze,0.5,2017-18,2019-20,80035,81023,67674,13348,12361,1.2,1499,2190,-1.1,2.5,22.2,1.1,6.0,24837,0.0315,0
+,Total,,49,regional,hmm_haze,0.5,2019-20,2024-25,81023,81977,71049,10928,9974,1.2,3820,2644,1.9,6.1,17.6,3.8,14.2,19270,0.0765,0
+,Total,,49,regional,hmm_haze,0.5,2017-18,2024-25,80035,81977,65227,16750,14808,2.4,4610,4126,0.8,8.0,28.9,5.2,18.7,28741,0.1044,0
+,Total,,49,regional,hmm_haze,0.2,2017-18,2019-20,77147,78713,74496,4216,2650,2.0,1499,2190,-1.1,4.1,11.6,0.9,1.0,6531,0.0371,1
+,Total,,49,regional,hmm_haze,0.2,2019-20,2024-25,78713,79005,77393,1612,1320,0.4,3820,2644,1.9,17.2,7.3,8.8,4.4,2424,0.084,1
+,Total,,49,regional,hmm_haze,0.2,2017-18,2024-25,77147,79005,73296,5709,3851,2.4,4610,4126,0.8,12.3,15.2,7.5,7.0,8279,0.1078,1
+,Total,,49,regional,hmm_haze,0.1,2017-18,2019-20,76436,77915,75647,2268,789,1.9,1499,2190,-1.1,4.9,7.4,1.0,0.3,2854,0.0352,0
+,Total,,49,regional,hmm_haze,0.1,2019-20,2024-25,77915,77941,77369,571,546,0.0,3820,2644,1.9,25.5,3.8,14.2,2.9,860,0.0589,0
+,Total,,49,regional,hmm_haze,0.1,2017-18,2024-25,76436,77941,75105,2836,1331,2.0,4610,4126,0.8,15.0,9.2,12.7,4.1,3437,0.0922,0
+,Total,,49,regional,hmm_haze,0.05,2017-18,2019-20,76569,77398,76259,1138,310,1.1,1499,2190,-1.1,4.9,3.7,0.8,0.1,1340,0.0225,0
+,Total,,49,regional,hmm_haze,0.05,2019-20,2024-25,77398,77283,77181,102,217,-0.1,3820,2644,1.9,23.0,0.6,24.5,2.0,238,0.0225,0
+,Total,,49,regional,hmm_haze,0.05,2017-18,2024-25,76569,77283,76043,1240,527,0.9,4610,4126,0.8,14.5,3.9,17.7,2.3,1434,0.0521,0
+,Total,,49,regional,hmm_haze,0.02,2017-18,2019-20,76670,77052,76667,384,3,0.5,1499,2190,-1.1,4.5,1.2,0.0,0.0,350,0.0086,0
+,Total,,49,regional,hmm_haze,0.02,2019-20,2024-25,77052,76990,76990,0,62,-0.1,3820,2644,1.9,nan,0.0,55.3,1.3,28,0.0105,0
+,Total,,49,regional,hmm_haze,0.02,2017-18,2024-25,76670,76990,76605,384,65,0.4,4610,4126,0.8,11.4,1.0,60.5,0.9,348,0.0181,0
+,Total,,49,regional,hmm_haze,0.01,2017-18,2019-20,76765,76917,76765,151,0,0.2,1499,2190,-1.1,4.0,0.4,nan,0.0,140,0.0032,0
+,Total,,49,regional,hmm_haze,0.01,2019-20,2024-25,76917,76891,76891,0,25,-0.0,3820,2644,1.9,nan,0.0,73.7,0.7,7,0.0057,0
+,Total,,49,regional,hmm_haze,0.01,2017-18,2024-25,76765,76891,76740,151,25,0.2,4610,4126,0.8,8.3,0.3,77.9,0.5,138,0.0072,0
+,Total,,49,regional,hmm_haze,0.005,2017-18,2019-20,76812,76853,76812,41,0,0.1,1499,2190,-1.1,3.1,0.1,nan,0.0,39,0.0007,0
+,Total,,49,regional,hmm_haze,0.005,2019-20,2024-25,76853,76846,76846,0,7,-0.0,3820,2644,1.9,nan,0.0,75.6,0.2,2,0.0015,0
+,Total,,49,regional,hmm_haze,0.005,2017-18,2024-25,76812,76846,76805,41,7,0.0,4610,4126,0.8,4.3,0.0,80.9,0.1,40,0.0016,0
+,Total,,49,regional,hmm_haze,0.001,2017-18,2019-20,76833,76833,76833,0,0,0.0,1499,2190,-1.1,nan,0.0,nan,0.0,0,0.0,0
+,Total,,49,regional,hmm_haze,0.001,2019-20,2024-25,76833,76832,76832,0,0,-0.0,3820,2644,1.9,nan,0.0,0.0,0.0,0,0.0,0
+,Total,,49,regional,hmm_haze,0.001,2017-18,2024-25,76833,76832,76832,0,0,-0.0,4610,4126,0.8,nan,0.0,0.0,0.0,0,0.0,0

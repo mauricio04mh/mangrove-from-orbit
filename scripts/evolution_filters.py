@@ -7,6 +7,8 @@ plan (mangrove.change), on the U-Net's maps with the thresholds of each version 
           season's threshold, for each delta of DELTAS (0 is no filter)
   hmm     the states of a hidden Markov model decoded with Viterbi over the three seasons, which changes state from
           one season to the next with probability eps, for each eps of EPSILONS (0.5 is no filter)
+  hmm_haze  the same, with no evidence from a season where the pixel looks hazy or cloudy (mangrove.evolution.hazy):
+          its state there comes from the other seasons
 
 Choice. For each version and filter, the parameter is the one whose change from 2017-18 to 2024-25 agrees best with
 GMW's from 2018 to 2025 on the train and val zones, by F1 of the changed pixels (mangrove.change.change_f1: a gain
@@ -37,7 +39,7 @@ import numpy as np
 from mangrove import paths
 from mangrove.change import change_f1, counts, evidence, margin, viterbi
 from mangrove.dataset import SEASONS, load_blocks
-from mangrove.evolution import GMW_OF, check_maps, grouped, ha, load, pct, sum_of, write_table
+from mangrove.evolution import GMW_OF, check_maps, grouped, ha, hazy, load, pct, sum_of, write_table
 
 MODEL = "unet"
 SEASON_PAIRS = (("2017-18", "2019-20"), ("2019-20", "2024-25"), ("2017-18", "2024-25"))
@@ -45,7 +47,7 @@ FIRST_LAST = SEASON_PAIRS[-1]
 VERSIONS = ("fixed", "calibrated", "regional")
 DELTAS = (0, 0.5, 1, 1.5, 2, 3)
 EPSILONS = (0.5, 0.2, 0.1, 0.05, 0.02, 0.01, 0.005, 0.001)
-FILTERS = {"margin": (margin, DELTAS), "hmm": (viterbi, EPSILONS)}
+FILTERS = {"margin": (margin, DELTAS, False), "hmm": (viterbi, EPSILONS, False), "hmm_haze": (viterbi, EPSILONS, True)}
 CHOICE_SPLITS = ("train", "val")
 RECOMMEND_FROM = ("calibrated", "regional")
 WORKERS = min(8, os.cpu_count() or 1)
@@ -70,13 +72,15 @@ def tally(block_id, region, thresholds):
     keep = comparable.ravel()
     p = [prob[MODEL, s].ravel()[keep] for s in SEASONS]
     g = {s: gmw[GMW_OF[s]].ravel()[keep] for s in SEASONS}
+    unseen = np.stack([hazy(block_id, s).ravel()[keep] for s in SEASONS])
     every = np.ones(keep.sum(), bool)
     out = {}
     for v in VERSIONS:
-        L = evidence(p, [thresholds[v, region][s] for s in SEASONS])
-        for name, (decode, params) in FILTERS.items():
+        t = [thresholds[v, region][s] for s in SEASONS]
+        L = {False: evidence(p, t), True: evidence(p, t, unseen)}
+        for name, (decode, params, haze) in FILTERS.items():
             for param in params:
-                state = dict(zip(SEASONS, decode(L, param)))
+                state = dict(zip(SEASONS, decode(L[haze], param)))
                 for a, b in SEASON_PAIRS:
                     out[v, name, param, a, b] = counts(state[a], state[b], g[a], g[b], every)
     return out
@@ -106,7 +110,7 @@ def main():
     choice_ids = [r["block_id"] for r in blocks if r["split"] in CHOICE_SPLITS]
     choice = []
     for v in VERSIONS:
-        for name, (_, params) in FILTERS.items():
+        for name, (_, params, _) in FILTERS.items():
             scored = [(change_f1(sum_of(tallies, choice_ids, (v, name, param, *FIRST_LAST))), param)
                       for param in params]
             f1, param = max(scored, key=lambda x: x[0])
@@ -125,7 +129,7 @@ def main():
     for region, zone, split, members in grouped(blocks):
         ids = [r["block_id"] for r in members]
         for v in VERSIONS:
-            for name, (_, params) in FILTERS.items():
+            for name, (_, params, _) in FILTERS.items():
                 for param in params:
                     for a, b in SEASON_PAIRS:
                         rows.append({"region": region, "zone": zone, "split": split, "blocks": len(ids),

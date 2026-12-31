@@ -278,7 +278,39 @@ it, a canopy that lost its leaves does not).
 - The trend by zone follows GMW once calibrated and filtered; the exact place of each changed pixel does not (change
   F1 0.12 against GMW, step 3).
 - About 2 points of the season drift remain in Zapata (+1.9 % against GMW's −0.2 %), the control.
-- The 2017-18 composite of the north is hazier than the others; the change that starts there is uncertain. A haze
-  mask (blue > 0.08) treated as a missing observation by the HMM, which then takes the state from the other seasons,
-  would be the next improvement.
+- The 2017-18 composite of the north is hazier than the others; the change that starts there is uncertain (see the
+  sensitivity below).
 - GMW is a map, not the ground: agreeing with its change is not accuracy, and GMW has its own year-to-year noise.
+
+## Sensitivity: an HMM that ignores hazy seasons
+
+To test how much of the change comes from the haze of the 2017-18 composite, `scripts/evolution_filters.py` also
+runs **hmm_haze**: the same HMM, with no evidence from a season where the pixel looks hazy or cloudy
+(`mangrove.evolution.hazy`, blue > 0.08), whose state there comes from the other seasons. It is chosen the same way,
+on train and val, and keeps ε = 0.2. By the rule of step 3 (change F1 against GMW on train and val) it does not
+replace the plain HMM: its F1 is 0.120 against 0.131. Regional thresholds, ε = 0.2:
+
+| | HMM | HMM ignoring haze | GMW |
+|---|---:|---:|---:|
+| Zapata, 2017-18 → 2024-25 | +1.9 % | +1.9 % | −0.2 % |
+| Norte, 2017-18 → 2019-20 | +4.7 % | +2.5 % | −2.7 % |
+| Norte, 2017-18 → 2024-25 | +5.8 % | **+3.1 %** | +2.0 % |
+| Jardines del Rey (test), 2017-18 → 2024-25 | +12.2 % | **+2.2 %** | +12.9 % |
+| Jardines del Rey (test), 2019-20 → 2024-25 | +0.1 % | −0.3 % | +18.1 % |
+| All, 2017-18 → 2024-25 | +3.4 % | +2.4 % | +0.8 % |
+| Change where GMW has none, all | 9,306 ha | 8,279 ha | |
+
+What it shows:
+
+- **Zapata does not move**: its composites are clean, so its result (+1.9 %, almost stable) does not depend on how
+  haze is handled. The control holds either way.
+- **The north's change since 2017-18 roughly halves** (+5.8 % → +3.1 %), nearer GMW's +2.0 %: about half of it was
+  the haze of the 2017-18 composite.
+- **The match in Jardines del Rey was mostly haze**: without the hazy pixels its gain falls from +12.2 % to +2.2 %.
+  The gain GMW sees there is between 2020 and 2025 (+18.1 %), and neither version sees it then. In 2019-20 the U-Net
+  already maps there 74 % more mangrove than GMW (step 1): either GMW catches up by 2025 with mangrove the U-Net
+  already saw, or the U-Net overestimates; these data cannot tell. The agreement of step 3 in that zone should not be
+  claimed as a measured recovery.
+- The F1 against GMW falls because part of the agreement between our change and GMW's came from the same hazy
+  start; a lower F1 here is not a worse map. The rule chose the plain HMM before this was known, and the maps and
+  tables of step 4 keep it; this section is what to read alongside them.

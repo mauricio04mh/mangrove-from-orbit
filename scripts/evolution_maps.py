@@ -49,8 +49,8 @@ from evolution_filters import FILTERS, MODEL, SEASON_PAIRS, read_thresholds  # n
 from mangrove import paths  # noqa: E402
 from mangrove.change import counts, evidence  # noqa: E402
 from mangrove.dataset import BANDS, SEASONS, counted, load_blocks, read  # noqa: E402
-from mangrove.evolution import (GMW_LAYERS, GMW_OF, check_maps, grouped, ha, load, pct, sum_of,  # noqa: E402
-                                write_table)
+from mangrove.evolution import (GMW_LAYERS, GMW_OF, HAZE, check_maps, grouped, ha, hazy, load, pct,  # noqa: E402
+                                sum_of, write_table)
 
 OUT = paths.CHANGE / MODEL
 NONE = 255
@@ -63,7 +63,6 @@ MANGROVE, GAIN, LOSS = "#00b894", "#257de0", "#f47230"
 STATE_CMAP = ListedColormap([SURFACE, MANGROVE])
 CHANGE_CMAP = ListedColormap([SURFACE, MANGROVE, GAIN, LOSS])
 CROP = 256  # pixels on a side of the window of evolution_irma.png
-HAZE = 0.08  # blue reflectance above which a pixel of a composite is taken as hazy or cloudy
 
 
 def recommended():
@@ -77,9 +76,12 @@ def decode(block_id, region, thresholds, choice):
     False where not comparable), with the loaded comparable pixels and GMW."""
     version, name, param = choice
     comparable, prob, gmw = load(block_id)
-    L = evidence([prob[MODEL, s][comparable] for s in SEASONS], [thresholds[version, region][s] for s in SEASONS])
+    decode_states, _, haze = FILTERS[name]
+    unseen = np.stack([hazy(block_id, s)[comparable] for s in SEASONS]) if haze else None
+    L = evidence([prob[MODEL, s][comparable] for s in SEASONS], [thresholds[version, region][s] for s in SEASONS],
+                 unseen)
     state = np.zeros((len(SEASONS), *comparable.shape), bool)
-    state[:, comparable] = FILTERS[name][0](L, param)
+    state[:, comparable] = decode_states(L, param)
     return comparable, state, gmw
 
 
@@ -131,10 +133,10 @@ def block_change(block_id, region, thresholds, choice):
                    "ndvi": {}, "clear": {}, "hazy": {}}
     for s in SEASONS:
         x = read(block_id, s)[0]
-        v, c, hazy = ndvi(block_id, s, x), clear_dates(block_id, s), x[BANDS.index("blue")] > HAZE
+        v, c, h = ndvi(block_id, s, x), clear_dates(block_id, s), x[BANDS.index("blue")] > HAZE
         res["irma"]["ndvi"][s] = (v[gain], v[stable])
         res["irma"]["clear"][s] = (c[gain], c[stable])
-        res["irma"]["hazy"][s] = (hazy[gain], hazy[stable])
+        res["irma"]["hazy"][s] = (h[gain], h[stable])
     return res
 
 

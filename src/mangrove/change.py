@@ -20,6 +20,11 @@ the seasons, in time order, into a state per season (bool, seasons x pixels):
                      flips and flips back, does not make one
 
 margin(L, 0) and viterbi(L, 0.5) are threshold(L).
+
+Unseen seasons. A pixel hidden by leftover haze or cloud in a season's composite (mangrove.evolution.hazy) says little
+about the ground. evidence(..., unseen=...) gives it no evidence there, L = 0: both states explain it equally well,
+so viterbi takes the state of that season from the other seasons. Only viterbi is meant for it; threshold and margin
+would read L = 0 as no mangrove or as unclear.
 """
 import numpy as np
 
@@ -31,9 +36,13 @@ def logit(percent):
     return np.log(p / (100 - p))
 
 
-def evidence(prob, thresholds):
-    """L of each season, seasons x pixels (float32), from probabilities and thresholds in percent, in time order."""
-    return np.stack([logit(p) - logit(t - 0.5) for p, t in zip(prob, thresholds)])
+def evidence(prob, thresholds, unseen=None):
+    """L of each season, seasons x pixels (float32), from probabilities and thresholds in percent, in time order;
+    0 where unseen (bool, seasons x pixels) is True."""
+    L = np.stack([logit(p) - logit(t - 0.5) for p, t in zip(prob, thresholds)])
+    if unseen is not None:
+        L[np.asarray(unseen)] = 0
+    return L
 
 
 def threshold(L):
