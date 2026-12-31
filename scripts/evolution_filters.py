@@ -39,14 +39,13 @@ import numpy as np
 from mangrove import paths
 from mangrove.change import change_f1, counts, evidence, margin, viterbi
 from mangrove.dataset import SEASONS, load_blocks
-from mangrove.evolution import GMW_OF, check_maps, grouped, ha, hazy, load, pct, sum_of, write_table
+from mangrove.evolution import GMW_OF, MODEL, check_maps, grouped, ha, hazy, load, pct, sum_of, write_table
 
-MODEL = "unet"
 SEASON_PAIRS = (("2017-18", "2019-20"), ("2019-20", "2024-25"), ("2017-18", "2024-25"))
 FIRST_LAST = SEASON_PAIRS[-1]
 VERSIONS = ("fixed", "calibrated", "regional")
-DELTAS = (0, 0.5, 1, 1.5, 2, 3)
-EPSILONS = (0.5, 0.2, 0.1, 0.05, 0.02, 0.01, 0.005, 0.001)
+DELTAS = (0, 0.25, 0.5, 0.75, 1, 1.5, 2, 3)
+EPSILONS = (0.5, 0.4, 0.3, 0.2, 0.15, 0.1, 0.07, 0.05, 0.03, 0.02, 0.01, 0.005, 0.001)
 FILTERS = {"margin": (margin, DELTAS, False), "hmm": (viterbi, EPSILONS, False), "hmm_haze": (viterbi, EPSILONS, True)}
 CHOICE_SPLITS = ("train", "val")
 RECOMMEND_FROM = ("calibrated", "regional")
