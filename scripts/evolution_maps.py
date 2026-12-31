@@ -17,7 +17,8 @@ Writes in reports/tables:
                          GMW v4.1's hectares in 2018, 2020 and 2025 and its net change between the matching years:
                          the change table of the plan. Each net change has its 95 % interval (_low, _high) and so has
                          its difference from GMW's (diff_low, diff_high), from resampling the blocks of the group
-                         BOOTSTRAP times: neighbouring pixels are alike, so the block is the unit that varies
+                         BOOTSTRAP times: neighbouring pixels are alike, so the block is the unit that varies.
+                         few_blocks marks groups of fewer than FEW_BLOCKS blocks, whose interval is indicative only
   evolution_timing.csv   by region, a check of when the change happens (docs/evolution.md, step 4): the pixels the filtered maps
                          gain between 2017-18 and 2019-20, against the stable mangrove (mangrove in every season):
                          how many of them GMW 2018 already maps as mangrove, their median NDVI and clear dates in each
@@ -28,8 +29,9 @@ Writes in reports/tables:
 and in reports/figures:
   evolution_maps.png     for one block of each zone with the most change, the three moments, our change map and
                          GMW's from 2018 to 2025
-  evolution_by_zone.png  net change 2017-18 to 2024-25 by zone: the maps as they are, after calibration and filter,
-                         and GMW 2018 to 2025
+  evolution_by_zone.png  net change by zone, 2017-18 to 2024-25 and 2019-20 to 2024-25 (the period to read in the
+                         north, whose 2017-18 composite is hazy): the maps as they are, after calibration and filter,
+                         and GMW over the matching years; each zone labelled with its number of blocks
   evolution_regions.png  the change map of each region, whole
   evolution_timing.png   the block of Jardines del Rey with the most gain 2017-18 to 2019-20, around it: the composite
                          in false colour (near infrared, red, green: healthy canopy is red), NDVI, the U-Net's
@@ -70,6 +72,7 @@ BOOTSTRAP = 2000
 SEED = 2020
 OVERVIEW = 1600  # pixels on the long side of each region in evolution_regions.png
 FIRST, LAST = SEASONS[0], SEASONS[-1]
+FEW_BLOCKS = 4  # below this the block bootstrap has too few units for a reliable interval
 WORKERS = min(8, os.cpu_count() or 1)
 
 # Colours (reference palette of the dataviz guide): identity of each class, never green against red.
@@ -168,7 +171,7 @@ def zone_rows(blocks, res, rng):
         ids = [r["block_id"] for r in members]
         pick = rng.integers(0, len(ids), (BOOTSTRAP, len(ids)))
         m, g = sum_of(res, ids, "mangrove"), sum_of(res, ids, "gmw")
-        row = {"region": region, "zone": zone, "split": split, "blocks": len(ids),
+        row = {"region": region, "zone": zone, "split": split, "blocks": len(ids), "few_blocks": len(ids) < FEW_BLOCKS,
                **{f"mangrove_{s}_ha": ha(v) for s, v in zip(SEASONS, m)},
                **{f"{layer}_ha": ha(v) for layer, v in zip(GMW_LAYERS, g)}}
         for x, y in SEASON_PAIRS:
@@ -253,41 +256,47 @@ def maps_figure(blocks, res):
 
 
 def by_zone_figure(rows):
+    pairs = [(FIRST, LAST), (SEASONS[1], LAST)]
     raw = {}
     with open(paths.TABLES / "evolution_filters.csv", encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            if (r["version"], r["filter"], float(r["param"]), r["from"], r["to"]) == ("fixed", "hmm", 0.5, FIRST, LAST):
-                raw[r["region"], r["zone"], r["split"]] = float(r["net_pct"])
+            if (r["version"], r["filter"], float(r["param"])) == ("fixed", "hmm", 0.5) and (r["from"], r["to"]) in pairs:
+                raw[r["from"], r["to"], r["region"], r["zone"], r["split"]] = float(r["net_pct"])
     zones = [r for r in rows if r["split"] in ("train", "val", "test") or r["zone"] == "Total"]
-    key = f"{FIRST}_{LAST}"
     labels = [textwrap.fill((r["zone"].split(": ")[-1] if r["zone"] != "Total" else f"Total {r['region'] or 'general'}")
-                            + (f" ({r['split']})" if r["split"] else ""), 34) for r in zones]
-    series = [("Mapas tal cual (umbral fijo, sin filtro)", [raw[r["region"], r["zone"], r["split"]] for r in zones],
-               LOSS),
-              ("Calibrados y filtrados (HMM), con su intervalo del 95 %", [r[f"{key}_net_pct"] for r in zones], GAIN),
-              ("GMW v4.1, 2018 → 2025", [r[f"{key}_gmw_net_pct"] for r in zones], INK_2)]
+                            + (f" ({r['split']})" if r["split"] else ""), 34)
+              + f"\n{r['blocks']} bloque{'s' if r['blocks'] > 1 else ''}" + (" (pocos)" if r["few_blocks"] else "")
+              for r in zones]
     y = np.arange(len(zones))
     h = 0.26
-    fig, ax = plt.subplots(figsize=(9, 0.6 * len(zones) + 1.6))
-    for k, (name, values, color) in enumerate(series):
-        ax.barh(y + (k - 1) * h, values, height=h * 0.9, color=color, label=name)
-    net = np.array([r[f"{key}_net_pct"] for r in zones])
-    low, high = np.array([r[f"{key}_net_low"] for r in zones]), np.array([r[f"{key}_net_high"] for r in zones])
-    ax.errorbar(net, y, xerr=[net - low, high - net], fmt="none", ecolor=INK, elinewidth=1, capsize=2)
-    ax.axvline(0, color=INK_2, lw=0.8)
-    ax.set_yticks(y, labels, fontsize=8, color=INK)
-    ax.invert_yaxis()
-    ax.set_xlabel(f"Cambio neto del área de manglar, {FIRST} → {LAST} (%)", fontsize=9, color=INK)
-    ax.grid(axis="x", color="#e5e5e5", lw=0.6)
-    ax.set_axisbelow(True)
-    for side in ("top", "right", "left"):
-        ax.spines[side].set_visible(False)
-    ax.tick_params(axis="x", labelsize=8, colors=INK_2)
-    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, fontsize=8, frameon=False)
-    fig.suptitle("Cambio neto por zona: los mapas tal cual inventan expansión;\ncalibrados y filtrados son compatibles "
-                 "con GMW dentro de su intervalo",
-                 fontsize=10, color=INK, x=0.02, ha="left")
-    fig.tight_layout()
+    fig, axes = plt.subplots(1, 2, figsize=(13, 0.7 * len(zones) + 1.8), sharey=True)
+    for ax, (x0, x1) in zip(axes, pairs):
+        key = f"{x0}_{x1}"
+        series = [("Mapas tal cual (umbral fijo, sin filtro)",
+                   [raw[x0, x1, r["region"], r["zone"], r["split"]] for r in zones], LOSS),
+                  ("Calibrados y filtrados (HMM), con su intervalo del 95 %", [r[f"{key}_net_pct"] for r in zones], GAIN),
+                  ("GMW v4.1 en los años equivalentes", [r[f"{key}_gmw_net_pct"] for r in zones], INK_2)]
+        for k, (name, values, color) in enumerate(series):
+            ax.barh(y + (k - 1) * h, values, height=h * 0.9, color=color, label=name)
+        net = np.array([r[f"{key}_net_pct"] for r in zones])
+        low, high = np.array([r[f"{key}_net_low"] for r in zones]), np.array([r[f"{key}_net_high"] for r in zones])
+        ax.errorbar(net, y, xerr=[net - low, high - net], fmt="none", ecolor=INK, elinewidth=1, capsize=2)
+        ax.axvline(0, color=INK_2, lw=0.8)
+        ax.set_title(f"{x0} → {x1} (GMW {GMW_OF[x0][4:]} → {GMW_OF[x1][4:]})", fontsize=9, color=INK, loc="left")
+        ax.set_xlabel("Cambio neto del área de manglar (%)", fontsize=9, color=INK)
+        ax.grid(axis="x", color="#e5e5e5", lw=0.6)
+        ax.set_axisbelow(True)
+        for side in ("top", "right", "left"):
+            ax.spines[side].set_visible(False)
+        ax.tick_params(axis="x", labelsize=8, colors=INK_2)
+    axes[0].set_yticks(y, labels, fontsize=8, color=INK)
+    axes[0].invert_yaxis()
+    handles, names = axes[0].get_legend_handles_labels()
+    fig.legend(handles, names, loc="upper center", bbox_to_anchor=(0.5, 0.94), ncol=3, fontsize=8, frameon=False)
+    fig.suptitle("Cambio neto por zona: los mapas tal cual inventan expansión; calibrados y filtrados la reducen a pocos "
+                 f"puntos.\nEn el Norte el periodo fiable es {SEASONS[1]} → {LAST} (bruma en {FIRST}); ahí GMW ve una "
+                 "ganancia en los cayos que el modelo no ve.", fontsize=10, color=INK, x=0.02, y=0.985, ha="left")
+    fig.subplots_adjust(left=0.17, right=0.98, top=0.86, bottom=0.07, wspace=0.06)
     fig.savefig(paths.FIGURES / "evolution_by_zone.png", dpi=150)
     plt.close(fig)
 
