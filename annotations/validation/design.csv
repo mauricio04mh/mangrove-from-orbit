@@ -1,0 +1,401 @@
+id,region,stratum,stratum_pixels,stratum_points,block_id,row,col,lon,lat,unet_2017-18,unet_2019-20,unet_2024-25,gmw_2018,gmw_2020,gmw_2025
+P001,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r02_c01,602,381,-78.921754,22.35425,0,1,0,0,0,0
+P002,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r02_c01,209,958,-78.865211,22.389001,1,1,1,1,0,1
+P003,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c04,896,512,-78.612935,22.230994,1,1,1,1,1,1
+P004,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QPE_r00_c08,824,1012,-79.132802,22.521722,0,0,0,0,0,0
+P005,Ciénaga de Zapata,gain,139591,40,17QME_r04_c03,142,143,-81.658691,22.222794,0,0,1,0,0,0
+P006,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r00_c03,924,660,-78.693344,22.506995,1,1,0,0,0,0
+P007,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QQE_r03_c03,744,435,-78.719463,22.246247,0,0,0,0,0,0
+P008,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r02_c08,12,618,-82.087197,22.417234,1,1,1,0,0,1
+P009,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c04,599,205,-78.642251,22.258237,1,1,1,0,0,0
+P010,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r00_c03,726,360,-81.639084,22.540137,1,1,1,1,1,1
+P011,Ciénaga de Zapata,gain,139591,40,17QME_r04_c03,134,41,-81.668591,22.223476,0,0,1,0,0,0
+P012,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c03,413,575,-81.616669,22.198476,1,1,1,0,0,0
+P013,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QLE_r01_c08,331,382,-82.110632,22.480757,0,0,0,0,0,0
+P014,Ciénaga de Zapata,gain,139591,40,17QME_r01_c04,272,771,-81.499348,22.489139,0,0,1,1,1,0
+P015,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r04_c06,139,315,-78.433927,22.204162,0,0,1,1,1,1
+P016,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r04_c02,716,26,-81.769113,22.170455,0,0,0,0,0,0
+P017,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QPF_r09_c08,435,207,-79.20967,22.628707,1,1,1,1,1,0
+P018,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPF_r09_c09,537,408,-79.09065,22.618123,0,0,0,0,0,0
+P019,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r04_c06,551,372,-78.42908,22.166891,1,0,1,0,0,0
+P020,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r02_c00,633,427,-81.930119,22.362118,0,0,0,0,0,0
+P021,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r00_c04,851,441,-78.615028,22.512445,0,0,1,0,0,0
+P022,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,939,746,-78.391781,22.223714,1,1,0,1,0,0
+P023,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c04,689,265,-78.636569,22.250029,0,0,1,0,0,1
+P024,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPF_r09_c08,664,743,-79.157811,22.60744,0,0,0,0,0,0
+P025,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,225,792,-82.070146,22.398108,1,1,0,1,1,1
+P026,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r03_c03,74,267,-78.73478,22.306957,1,1,1,0,0,1
+P027,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,872,248,-78.439944,22.230528,1,1,0,0,0,0
+P028,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,475,150,-82.032873,22.375768,1,1,0,0,0,0
+P029,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QPF_r09_c08,835,51,-79.225307,22.592758,1,1,1,1,1,1
+P030,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r02_c00,506,193,-81.952922,22.373458,0,0,0,0,0,0
+P031,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,209,49,-82.042862,22.399731,1,1,0,0,0,0
+P032,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r00_c02,613,918,-78.767312,22.536118,1,1,0,1,0,0
+P033,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,918,835,-78.383119,22.225471,1,1,0,0,0,0
+P034,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,248,289,-78.732899,22.29122,0,0,1,0,0,1
+P035,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c03,404,1016,-81.573891,22.199446,1,1,1,1,1,1
+P036,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,552,266,-82.021556,22.368884,1,1,0,0,0,0
+P037,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r04_c04,80,933,-78.572442,22.211615,0,0,1,1,0,1
+P038,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,890,278,-78.437066,22.228858,1,1,0,0,0,0
+P039,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPE_r02_c08,358,577,-79.176948,22.379361,0,0,0,0,0,0
+P040,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r03_c00,606,322,-81.939713,22.272,0,0,0,0,0,0
+P041,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQF_r09_c00,521,578,-78.998242,22.618441,0,0,0,0,0,0
+P042,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QLE_r02_c09,990,513,-81.997287,22.32947,0,0,0,0,0,0
+P043,Ciénaga de Zapata,stable_mangrove,4405846,40,17QLE_r02_c08,717,250,-82.122437,22.353311,1,1,1,1,1,1
+P044,Ciénaga de Zapata,stable_mangrove,4405846,40,17QLE_r02_c08,96,192,-82.128521,22.409363,1,1,1,1,1,1
+P045,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r00_c00,433,837,-78.973977,22.555108,1,1,0,1,1,1
+P046,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r04_c06,507,849,-78.382788,22.170126,0,0,1,0,0,0
+P047,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r01_c04,28,665,-81.509734,22.511149,0,0,0,0,0,0
+P048,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r00_c04,990,536,-81.522297,22.516709,0,0,0,0,0,0
+P049,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,463,353,-82.013165,22.376976,1,1,0,0,0,0
+P050,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQF_r09_c00,401,766,-78.979801,22.629046,0,0,0,0,0,0
+P051,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r04_c04,142,511,-81.52363,22.223284,0,0,0,0,0,0
+P052,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c04,731,293,-78.633918,22.246198,1,1,1,1,1,1
+P053,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c03,194,286,-81.644795,22.218152,1,1,1,0,0,0
+P054,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r01_c02,22,501,-78.808451,22.497587,1,1,0,0,0,0
+P055,Ciénaga de Zapata,gmw_change,293595,40,17QME_r04_c07,499,694,-81.207748,22.191742,1,1,1,0,1,0
+P056,Ciénaga de Zapata,gmw_change,293595,40,17QME_r00_c03,75,3,-81.674086,22.598802,1,1,1,0,0,1
+P057,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c04,466,198,-78.638044,22.547544,0,1,1,0,0,0
+P058,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c03,424,656,-78.692983,22.552134,1,1,1,0,0,0
+P059,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QPF_r09_c09,125,639,-79.067664,22.655052,1,1,1,0,0,0
+P060,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c08,11,411,-82.107308,22.417188,0,0,1,0,1,0
+P061,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,198,886,-82.061034,22.400607,1,1,0,0,0,0
+P062,Ciénaga de Zapata,gain,139591,40,17QME_r02_c00,1016,854,-81.888431,22.327754,0,0,1,0,0,0
+P063,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QPF_r09_c09,565,132,-79.117526,22.615912,0,0,0,0,0,0
+P064,Ciénaga de Zapata,gmw_change,293595,40,17QME_r00_c04,503,342,-81.541332,22.56064,1,1,1,1,1,0
+P065,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c09,894,98,-82.037643,22.337888,0,0,1,0,0,0
+P066,Ciénaga de Zapata,loss,103547,40,17QME_r04_c04,179,317,-81.54244,22.21988,1,1,0,0,0,0
+P067,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r01_c00,876,920,-81.882686,22.432934,1,1,1,1,1,1
+P068,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c08,103,123,-82.135219,22.408684,0,0,1,1,1,1
+P069,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPF_r09_c09,308,527,-79.078789,22.638661,0,0,0,0,0,0
+P070,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r05_c07,61,619,-81.214943,22.138791,0,0,0,0,0,0
+P071,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQF_r09_c00,136,958,-78.960775,22.652734,1,1,0,0,0,0
+P072,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,917,436,-78.421794,22.226179,1,1,0,0,0,0
+P073,Ciénaga de Zapata,gain,139591,40,17QME_r04_c03,18,33,-81.669417,22.233952,0,0,1,0,0,0
+P074,Ciénaga de Zapata,loss,103547,40,17QME_r01_c04,728,51,-81.569173,22.447713,1,1,0,1,1,0
+P075,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c07,394,782,-81.199224,22.201238,1,1,1,1,1,1
+P076,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r03_c05,464,395,-78.524316,22.26867,1,1,1,1,1,0
+P077,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r02_c08,614,743,-82.074636,22.36294,1,1,1,1,1,0
+P078,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r01_c00,922,642,-81.909671,22.428629,0,0,0,0,0,0
+P079,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPE_r00_c08,716,939,-79.139766,22.531556,0,0,0,0,0,0
+P080,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c05,591,674,-78.497465,22.256793,1,1,1,0,0,0
+P081,Ciénaga de Zapata,loss,103547,40,17QME_r01_c04,707,39,-81.570347,22.449606,1,1,0,1,1,1
+P082,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r03_c06,905,268,-78.43806,22.227519,1,1,1,1,1,0
+P083,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c05,47,123,-78.551646,22.214283,1,1,1,0,0,1
+P084,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,230,967,-82.053144,22.397768,1,1,0,0,0,0
+P085,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r04_c06,448,492,-78.417283,22.176003,1,1,1,1,1,1
+P086,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r01_c08,1013,635,-82.085562,22.419323,0,1,1,0,0,1
+P087,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,227,839,-82.065579,22.397957,1,1,0,0,0,0
+P088,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QME_r05_c04,559,733,-81.501627,22.093172,0,0,0,0,0,0
+P089,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c03,822,928,-78.667154,22.515827,0,0,0,0,0,1
+P090,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r01_c02,11,318,-78.826214,22.498821,0,0,0,0,0,0
+P091,Ciénaga de Zapata,loss,103547,40,17QME_r02_c00,20,409,-81.932236,22.41748,1,1,0,0,0,0
+P092,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c04,456,246,-81.549232,22.194833,1,1,1,0,0,0
+P093,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c08,93,113,-82.136198,22.409581,0,0,1,1,1,1
+P094,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c05,1009,736,-78.492125,22.218973,1,1,1,1,1,1
+P095,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c05,845,479,-78.516777,22.234158,1,1,1,1,1,1
+P096,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c03,242,298,-81.643611,22.21382,1,1,1,0,0,0
+P097,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r00_c04,521,687,-81.50777,22.559124,0,0,0,0,0,0
+P098,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r00_c04,938,391,-78.62002,22.504664,0,0,1,0,0,0
+P099,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r04_c06,389,330,-78.432884,22.181576,1,0,0,1,1,1
+P100,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QQE_r03_c03,762,981,-78.666545,22.243871,0,0,0,0,0,0
+P101,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QPE_r00_c08,386,1,-79.230558,22.562382,1,1,1,1,1,0
+P102,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r00_c04,840,222,-81.552882,22.530158,1,1,1,1,1,1
+P103,Ciénaga de Zapata,loss,103547,40,17QME_r01_c04,749,50,-81.569262,22.445816,1,1,0,1,1,0
+P104,Ciénaga de Zapata,gain,139591,40,17QME_r04_c03,113,151,-81.657927,22.225416,0,0,1,0,0,0
+P105,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r00_c03,726,888,-81.587737,22.540333,0,0,0,0,0,0
+P106,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,700,330,-82.114681,22.354901,1,1,0,0,0,0
+P107,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r00_c04,164,853,-81.491739,22.591424,0,0,0,0,0,0
+P108,Ciénaga de Zapata,gmw_change,293595,40,17QLF_r08_c07,743,422,-82.208174,22.698822,1,1,1,1,1,0
+P109,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c00,173,540,-79.002508,22.578943,1,1,1,1,1,1
+P110,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r05_c04,949,177,-81.555388,22.057764,1,1,1,1,1,1
+P111,Ciénaga de Zapata,gain,139591,40,17QME_r02_c00,992,532,-81.919709,22.329748,0,0,1,0,0,0
+P112,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QPE_r02_c09,303,76,-79.126104,22.383746,0,0,1,0,0,1
+P113,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c03,120,920,-78.673029,22.209473,1,1,1,0,0,1
+P114,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c05,965,922,-78.474024,22.222665,1,1,1,1,1,1
+P115,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c04,733,218,-78.641193,22.246123,0,0,1,0,0,1
+P116,Ciénaga de Zapata,gain,139591,40,17QME_r01_c03,547,308,-81.643787,22.463784,0,0,1,0,0,0
+P117,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c09,946,122,-82.035278,22.333206,0,0,1,0,0,0
+P118,Ciénaga de Zapata,gmw_change,293595,40,17QME_r03_c00,359,554,-81.917342,22.294441,1,1,1,1,1,0
+P119,Ciénaga de Zapata,gain,139591,40,17QME_r04_c03,232,377,-81.63595,22.214753,0,0,1,0,0,0
+P120,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c03,581,685,-78.690401,22.537921,1,1,1,0,0,1
+P121,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c08,286,189,-82.128674,22.3922,0,0,1,1,1,1
+P122,Ciénaga de Zapata,gain,139591,40,17QMF_r09_c02,169,34,-81.771039,22.660876,0,0,1,0,0,0
+P123,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r04_c06,529,1016,-78.366644,22.16788,0,0,0,0,0,0
+P124,Ciénaga de Zapata,stable_mangrove,4405846,40,17QLE_r02_c08,382,31,-82.14395,22.383421,1,1,1,1,1,1
+P125,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QPF_r09_c08,892,0,-79.230332,22.587666,0,0,0,1,1,0
+P126,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r02_c01,253,998,-78.861389,22.384977,1,1,1,1,1,1
+P127,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r01_c00,946,643,-81.909559,22.426462,0,0,0,0,0,0
+P128,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c03,890,892,-78.670754,22.509739,1,1,1,0,0,1
+P129,Ciénaga de Zapata,gmw_change,293595,40,17QME_r01_c00,959,506,-81.922863,22.425212,1,1,1,0,0,1
+P130,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QQE_r03_c06,482,115,-78.4522,22.26593,0,0,0,0,0,0
+P131,Ciénaga de Zapata,gmw_change,293595,40,17QMF_r08_c01,839,695,-81.806556,22.692679,0,0,0,0,0,1
+P132,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QMF_r08_c01,320,606,-81.815498,22.739515,0,0,0,0,0,0
+P133,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r03_c06,800,61,-78.457955,22.237311,0,0,0,0,0,0
+P134,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c03,245,510,-78.711457,22.29119,1,1,1,1,1,1
+P135,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c05,122,950,-78.471603,22.206287,1,1,1,0,0,1
+P136,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,292,777,-82.071557,22.392046,1,1,0,1,1,1
+P137,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r04_c05,522,999,-78.467501,22.170111,0,0,0,1,1,1
+P138,Ciénaga de Zapata,gmw_change,293595,40,17QME_r04_c05,629,549,-81.420454,22.179587,1,1,1,0,0,1
+P139,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QPF_r09_c08,738,96,-79.220818,22.601468,1,1,1,1,1,0
+P140,Ciénaga de Zapata,gain,139591,40,17QME_r04_c01,96,426,-81.829962,22.226165,0,0,1,0,0,0
+P141,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r04_c03,100,695,-78.694812,22.211589,1,1,0,1,1,1
+P142,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c03,63,232,-78.738159,22.307998,0,1,1,1,1,1
+P143,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c03,519,208,-78.736661,22.544177,0,1,1,0,0,1
+P144,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,986,741,-78.392344,22.21948,1,1,0,1,1,0
+P145,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c06,558,507,-78.416011,22.166053,0,0,0,0,0,1
+P146,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r02_c01,188,613,-78.898676,22.391336,1,1,0,1,0,0
+P147,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c02,670,516,-81.72161,22.174828,1,1,1,1,1,1
+P148,Ciénaga de Zapata,gain,139591,40,17QLE_r01_c09,977,38,-82.044103,22.422848,0,0,1,0,0,0
+P149,Ciénaga de Zapata,loss,103547,40,17QME_r01_c04,748,104,-81.564015,22.445925,1,1,0,1,0,0
+P150,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QPF_r09_c09,468,77,-79.122756,22.624733,1,1,1,1,1,1
+P151,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r02_c01,406,86,-78.950128,22.372311,0,0,0,0,0,0
+P152,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c04,409,281,-78.629891,22.55257,1,1,1,0,0,1
+P153,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c00,828,696,-78.988199,22.519618,1,1,1,1,1,1
+P154,Ciénaga de Zapata,gain,139591,40,17QME_r02_c00,492,211,-81.951182,22.374733,0,0,1,0,0,0
+P155,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QPF_r09_c08,818,68,-79.223634,22.594274,1,1,1,0,0,0
+P156,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c09,893,152,-82.032401,22.338012,0,0,1,0,0,0
+P157,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r04_c05,500,271,-78.538012,22.173178,0,0,1,0,0,0
+P158,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r02_c01,586,384,-78.921442,22.355691,1,1,0,0,0,0
+P159,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c06,559,180,-78.447697,22.166462,1,0,0,1,1,0
+P160,Ciénaga de Zapata,gain,139591,40,17QME_r04_c05,488,754,-81.400605,22.192375,0,0,1,0,0,0
+P161,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c05,633,921,-78.475238,22.16021,0,0,0,1,1,0
+P162,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r04_c06,375,710,-78.396037,22.182255,1,1,1,1,1,1
+P163,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r01_c04,401,578,-81.518067,22.477426,1,1,1,1,1,1
+P164,Ciénaga de Zapata,loss,103547,40,17QME_r03_c00,424,900,-81.883719,22.288756,0,1,0,0,0,0
+P165,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r02_c09,140,254,-82.022994,22.406091,0,0,0,0,0,1
+P166,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r01_c03,608,95,-81.664463,22.45819,1,1,1,1,1,1
+P167,Ciénaga de Zapata,gmw_change,293595,40,17QME_r00_c03,173,226,-81.65235,22.590039,0,0,0,0,0,1
+P168,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r00_c04,819,515,-78.607789,22.515226,0,0,1,0,0,0
+P169,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r00_c03,420,1016,-78.657992,22.551989,1,1,0,0,0,0
+P170,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c04,860,1012,-78.559572,22.510801,1,1,1,1,1,1
+P171,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,497,461,-78.71658,22.268509,0,0,1,0,0,0
+P172,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r04_c06,302,770,-78.390101,22.18875,1,1,1,1,1,1
+P173,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c00,780,946,-78.963842,22.523646,1,1,1,1,1,0
+P174,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,519,533,-78.709629,22.266425,0,0,1,1,1,1
+P175,Ciénaga de Zapata,stable_mangrove,4405846,40,17QLF_r08_c07,953,979,-82.153795,22.680255,1,1,1,1,1,1
+P176,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QPF_r09_c09,118,534,-79.077869,22.655807,1,1,1,0,0,1
+P177,Ciénaga de Zapata,gmw_change,293595,40,17QME_r04_c07,66,718,-81.205477,22.230863,1,1,1,0,0,1
+P178,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r05_c05,481,56,-81.468013,22.100318,0,0,0,0,0,0
+P179,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r04_c06,421,780,-78.38933,22.177995,1,1,1,1,1,1
+P180,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r04_c04,205,499,-81.524773,22.217589,0,0,0,0,0,0
+P181,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QPF_r09_c09,107,655,-79.066085,22.656659,1,1,1,0,0,1
+P182,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r04_c07,454,241,-81.251701,22.195745,0,0,0,0,0,0
+P183,Ciénaga de Zapata,gmw_change,293595,40,17QME_r00_c04,157,1017,-81.475786,22.592104,0,0,0,1,1,0
+P184,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c06,596,909,-78.377124,22.162001,1,1,1,1,1,0
+P185,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r01_c09,912,730,-81.976912,22.42914,1,1,1,0,0,1
+P186,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c03,288,141,-81.658823,22.209603,1,1,1,1,1,1
+P187,Ciénaga de Zapata,gain,139591,40,17QME_r02_c00,494,225,-81.949821,22.37456,0,0,1,0,0,0
+P188,Ciénaga de Zapata,gmw_change,293595,40,17QMF_r08_c01,930,392,-81.836003,22.684307,1,1,1,0,0,1
+P189,Ciénaga de Zapata,stable_mangrove,4405846,40,17QMF_r09_c02,405,302,-81.74484,22.639681,1,1,1,1,1,1
+P190,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c03,87,905,-78.674434,22.212473,0,0,0,0,0,1
+P191,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,106,966,-82.053325,22.408968,1,1,0,0,0,0
+P192,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QLF_r08_c07,349,332,-82.217249,22.73434,0,0,0,0,0,0
+P193,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QLF_r08_c07,364,212,-82.228921,22.732896,0,0,0,0,0,0
+P194,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPE_r02_c08,353,391,-79.195001,22.380015,0,0,0,0,0,0
+P195,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c03,648,618,-78.701576,22.254663,0,1,1,0,1,1
+P196,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QQE_r00_c02,685,235,-78.833786,22.530526,0,0,0,0,0,0
+P197,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QLE_r02_c09,425,519,-81.997067,22.380509,0,0,0,0,0,0
+P198,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r04_c03,338,760,-78.688862,22.190015,1,1,0,0,0,0
+P199,Ciénaga de Zapata,gmw_change,293595,40,17QME_r00_c04,756,910,-81.486006,22.537962,0,0,0,0,0,1
+P200,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQF_r09_c00,127,226,-79.031966,22.654437,1,1,0,0,0,0
+P201,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,276,157,-82.032326,22.393747,1,1,0,0,0,0
+P202,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c05,368,809,-78.485665,22.184296,0,0,0,1,0,1
+P203,Ciénaga de Zapata,gain,139591,40,17QME_r00_c04,462,749,-81.501759,22.564473,0,0,1,1,1,1
+P204,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r04_c06,88,188,-78.446153,22.208959,1,1,1,1,1,1
+P205,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,324,820,-82.067358,22.389184,1,1,0,1,1,1
+P206,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c04,597,1002,-78.566557,22.16485,1,1,1,0,0,1
+P207,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r03_c00,321,322,-81.939885,22.297744,0,0,0,0,0,0
+P208,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r03_c03,969,901,-78.67461,22.225296,1,1,1,0,0,1
+P209,Ciénaga de Zapata,gain,139591,40,17QME_r04_c01,360,989,-81.775206,22.202587,0,0,1,0,0,0
+P210,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,45,450,-78.716984,22.309326,0,0,1,0,0,1
+P211,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QLF_r09_c08,766,74,-82.141588,22.60474,0,0,0,0,0,0
+P212,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c03,465,608,-78.697709,22.5485,1,1,1,1,1,1
+P213,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c00,756,970,-78.961478,22.525783,1,1,1,1,0,1
+P214,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,440,11,-82.046397,22.378842,1,1,0,0,0,0
+P215,Ciénaga de Zapata,gain,139591,40,17QME_r04_c03,63,124,-81.660568,22.229923,0,0,1,0,0,0
+P216,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c05,918,75,-78.556059,22.228162,0,0,1,0,1,1
+P217,Ciénaga de Zapata,loss,103547,40,17QME_r04_c07,1019,540,-81.222613,22.144744,1,1,0,0,0,0
+P218,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c02,395,368,-81.736094,22.199606,1,1,1,1,1,1
+P219,Ciénaga de Zapata,gmw_change,293595,40,17QME_r01_c00,893,218,-81.950885,22.431011,1,1,1,0,0,1
+P220,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,940,733,-78.393043,22.223644,1,1,0,1,1,0
+P221,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QQE_r03_c05,386,593,-78.504991,22.275416,0,0,0,0,0,0
+P222,Ciénaga de Zapata,loss,103547,40,17QME_r04_c03,742,107,-81.66193,22.168577,1,1,0,1,1,1
+P223,Ciénaga de Zapata,gain,139591,40,17QME_r02_c00,502,132,-81.958849,22.373784,0,0,1,0,0,0
+P224,Ciénaga de Zapata,loss,103547,40,17QLF_r09_c08,59,969,-82.05501,22.669194,1,1,0,0,0,0
+P225,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c01,829,269,-78.930187,22.518792,1,1,1,1,0,1
+P226,Ciénaga de Zapata,stable_mangrove,4405846,40,17QLE_r02_c09,837,175,-82.030205,22.343085,1,1,1,0,0,0
+P227,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c04,29,199,-78.64197,22.309697,1,1,0,0,0,0
+P228,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQF_r09_c00,124,216,-79.032935,22.65472,1,1,0,0,0,0
+P229,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r04_c03,138,704,-78.693995,22.208146,1,1,0,1,1,0
+P230,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c04,998,777,-78.5874,22.221408,0,0,1,1,0,1
+P231,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,449,20,-82.045517,22.378035,1,1,0,0,0,0
+P232,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r02_c01,163,440,-78.915437,22.39381,0,0,1,0,0,1
+P233,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c01,348,323,-81.83982,22.20335,1,1,1,1,1,1
+P234,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c06,367,846,-78.382845,22.182766,1,1,1,0,1,0
+P235,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c02,271,788,-81.695406,22.210987,1,1,1,0,0,0
+P236,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r01_c03,446,528,-81.622445,22.472992,0,0,0,0,0,0
+P237,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r04_c03,170,683,-78.696078,22.205287,1,1,0,1,1,1
+P238,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,819,30,-78.460991,22.235643,1,1,0,1,1,0
+P239,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c03,80,924,-78.672582,22.213078,1,1,1,1,0,1
+P240,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,238,10,-82.04663,22.397087,1,1,0,1,1,1
+P241,Ciénaga de Zapata,gmw_change,293595,40,17QME_r01_c03,632,125,-81.661537,22.456034,1,1,1,0,0,1
+P242,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c08,162,87,-82.138673,22.40333,1,0,1,1,1,0
+P243,Ciénaga de Zapata,loss,103547,40,17QME_r04_c07,928,613,-81.215547,22.152974,1,1,0,1,0,0
+P244,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r04_c06,405,866,-78.38097,22.179305,1,0,1,0,0,0
+P245,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r00_c03,281,30,-78.753611,22.565904,0,0,0,0,0,0
+P246,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,211,68,-82.041015,22.399563,1,1,0,0,0,0
+P247,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQF_r09_c00,117,200,-79.034483,22.655371,1,1,0,0,0,0
+P248,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c05,856,105,-78.553054,22.233715,0,0,1,1,1,1
+P249,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QME_r00_c02,916,936,-81.682565,22.522795,0,0,0,0,0,0
+P250,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QLE_r03_c09,204,620,-81.986747,22.308035,0,0,0,0,0,0
+P251,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c04,711,274,-78.63573,22.24803,0,0,1,0,1,1
+P252,Ciénaga de Zapata,stable_mangrove,4405846,40,17QMF_r09_c02,424,402,-81.7351,22.63801,1,1,1,0,0,0
+P253,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r03_c06,612,106,-78.453285,22.25421,0,0,0,0,0,0
+P254,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c03,606,250,-81.648117,22.180919,1,1,1,1,1,1
+P255,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,365,44,-82.043242,22.385637,1,1,0,0,0,0
+P256,Ciénaga de Zapata,stable_mangrove,4405846,40,17QLF_r08_c07,916,781,-82.173095,22.683457,1,1,1,1,1,1
+P257,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r03_c05,411,431,-78.520741,22.273401,0,0,0,0,0,0
+P258,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c01,994,1002,-78.85919,22.502965,1,1,1,1,1,1
+P259,Ciénaga de Zapata,stable_mangrove,4405846,40,17QLE_r02_c08,768,585,-82.089871,22.348927,1,1,1,1,1,1
+P260,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r01_c03,35,525,-81.622903,22.510118,1,1,1,1,1,1
+P261,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c03,960,860,-78.673969,22.503466,1,1,1,0,0,1
+P262,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,924,426,-78.422775,22.225562,1,1,0,0,0,0
+P263,Ciénaga de Zapata,gmw_change,293595,40,17QMF_r08_c01,889,569,-81.818796,22.6881,1,1,1,1,1,0
+P264,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c01,468,697,-81.803477,22.192693,1,1,1,1,1,1
+P265,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c03,131,468,-78.710816,22.578843,0,1,1,0,0,0
+P266,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c08,248,19,-82.145214,22.395516,0,0,1,1,1,1
+P267,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c06,629,277,-78.438413,22.159997,1,1,1,1,1,0
+P268,Ciénaga de Zapata,gain,139591,40,17QME_r05_c05,171,947,-81.38171,22.128549,0,0,1,0,0,0
+P269,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r00_c03,797,858,-78.673917,22.518182,1,1,0,0,0,0
+P270,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QPF_r09_c09,311,294,-79.101456,22.63866,0,0,1,1,1,1
+P271,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r04_c04,133,956,-78.570295,22.206798,0,0,1,1,0,1
+P272,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c06,667,54,-78.460081,22.156905,0,0,0,1,1,0
+P273,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QMF_r09_c02,850,713,-81.704639,22.599664,0,0,0,0,0,0
+P274,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r05_c05,786,336,-81.440783,22.072839,0,0,0,0,0,0
+P275,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c03,705,536,-81.620336,22.172083,1,1,1,1,1,1
+P276,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c06,986,21,-78.462135,22.220584,1,1,1,1,1,1
+P277,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,133,186,-78.742723,22.301741,0,0,1,0,0,0
+P278,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QPF_r09_c09,276,518,-79.079624,22.641561,1,1,1,1,1,1
+P279,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,945,877,-78.379093,22.222968,1,1,0,0,0,0
+P280,Ciénaga de Zapata,gain,139591,40,17QME_r02_c00,536,294,-81.943094,22.370805,0,0,1,0,0,0
+P281,Ciénaga de Zapata,gmw_change,293595,40,17QME_r00_c03,916,977,-81.579011,22.5232,1,1,1,0,0,1
+P282,Ciénaga de Zapata,gain,139591,40,17QME_r02_c00,984,781,-81.895537,22.330606,0,0,1,0,0,0
+P283,Ciénaga de Zapata,gmw_change,293595,40,17QME_r04_c02,272,583,-81.715294,22.210811,1,1,1,1,1,0
+P284,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c04,138,574,-78.60576,22.299325,1,1,0,1,1,1
+P285,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r00_c01,1007,589,-78.899335,22.50232,1,1,0,1,0,0
+P286,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c05,869,173,-78.546482,22.232442,0,0,1,1,0,1
+P287,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPE_r02_c08,202,926,-79.142877,22.393061,0,0,0,0,0,0
+P288,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r04_c03,65,680,-78.696214,22.214769,1,1,0,1,1,0
+P289,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c03,703,37,-78.753547,22.5278,1,1,1,1,0,1
+P290,Ciénaga de Zapata,gmw_change,293595,40,17QME_r01_c04,801,64,-81.567883,22.441123,0,0,0,1,1,0
+P291,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r02_c08,362,447,-82.10356,22.385508,0,0,0,0,0,1
+P292,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r02_c08,554,707,-82.078174,22.368336,0,0,0,1,1,0
+P293,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c04,217,947,-78.571297,22.199229,0,1,1,1,0,1
+P294,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c04,933,625,-78.602036,22.227493,1,1,1,1,1,1
+P295,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQF_r09_c00,42,836,-78.972517,22.661371,1,1,0,0,0,0
+P296,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r02_c08,344,375,-82.110566,22.387086,0,0,0,0,0,1
+P297,Ciénaga de Zapata,loss,103547,40,17QME_r01_c04,690,58,-81.568507,22.451149,1,1,0,1,1,0
+P298,Ciénaga de Zapata,gmw_change,293595,40,17QME_r01_c04,580,27,-81.57156,22.461075,1,1,1,0,0,1
+P299,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r04_c05,339,299,-78.535045,22.187669,0,0,1,0,0,0
+P300,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,316,781,-82.071152,22.389881,1,1,0,1,1,1
+P301,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,998,634,-78.402736,22.218563,1,1,0,0,0,0
+P302,Ciénaga de Zapata,stable_mangrove,4405846,40,17QMF_r08_c01,970,780,-81.798213,22.680887,1,1,1,1,1,1
+P303,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r02_c01,214,454,-78.914147,22.389188,0,0,1,1,1,1
+P304,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c04,638,49,-78.657438,22.254936,1,1,1,1,1,1
+P305,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r03_c05,1020,943,-78.472078,22.21767,1,1,1,1,0,1
+P306,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r04_c03,232,706,-78.69394,22.199658,1,1,0,0,0,0
+P307,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPF_r09_c09,615,367,-79.094734,22.611128,0,0,0,0,0,0
+P308,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c08,134,136,-82.133933,22.405893,0,0,1,1,1,1
+P309,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c05,846,187,-78.545088,22.234497,0,0,1,0,0,1
+P310,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r05_c07,945,593,-81.217342,22.058924,0,0,0,0,0,0
+P311,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c02,347,685,-81.705364,22.204079,1,1,1,1,1,1
+P312,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QME_r04_c07,74,37,-81.271557,22.230044,0,0,0,0,0,0
+P313,Ciénaga de Zapata,gmw_change,293595,40,17QME_r01_c04,350,98,-81.564744,22.481877,1,1,1,1,1,0
+P314,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPE_r00_c08,596,844,-79.148855,22.542497,0,0,0,0,0,0
+P315,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r04_c05,146,236,-78.540848,22.205182,1,1,1,1,1,1
+P316,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,212,895,-82.06015,22.399348,1,1,0,0,0,0
+P317,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c04,276,406,-81.533772,22.211146,1,1,1,0,0,0
+P318,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r04_c02,454,679,-81.705898,22.19441,0,0,0,0,0,0
+P319,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r04_c03,542,939,-78.671815,22.171353,0,0,0,0,0,0
+P320,Ciénaga de Zapata,gain,139591,40,17QME_r04_c01,220,522,-81.820582,22.215011,0,0,1,0,0,0
+P321,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,941,466,-78.418926,22.223967,1,1,0,1,1,0
+P322,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r00_c01,971,716,-78.886946,22.505408,1,1,0,0,0,0
+P323,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,226,292,-78.732576,22.293202,0,0,1,1,1,1
+P324,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r01_c09,944,20,-82.045874,22.425817,1,1,1,0,0,1
+P325,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r00_c01,808,631,-78.894982,22.520232,0,0,0,0,0,0
+P326,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r04_c06,561,232,-78.442662,22.166202,1,0,0,1,1,0
+P327,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r04_c02,669,290,-81.743531,22.17482,0,0,0,0,0,0
+P328,Ciénaga de Zapata,loss,103547,40,17QLF_r08_c07,907,659,-82.184976,22.684182,1,1,0,0,0,0
+P329,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QLE_r03_c09,170,690,-81.979973,22.311148,0,0,0,0,0,0
+P330,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r04_c06,1001,749,-78.393299,22.125698,0,0,0,0,0,0
+P331,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c03,942,613,-81.612775,22.150701,1,1,1,1,1,1
+P332,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QQE_r00_c03,223,1008,-78.658469,22.569782,0,1,1,0,0,1
+P333,Ciénaga de Zapata,gain,139591,40,17QME_r00_c04,526,921,-81.485009,22.558742,0,0,1,0,0,0
+P334,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,521,644,-78.698867,22.266092,0,0,1,0,0,0
+P335,Ciénaga de Zapata,gmw_change,293595,40,17QME_r04_c02,435,746,-81.699407,22.196154,1,1,1,0,0,1
+P336,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c01,169,283,-81.843797,22.2195,1,1,1,1,1,1
+P337,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r04_c04,131,964,-78.569516,22.206967,0,0,1,0,0,1
+P338,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QQE_r01_c02,384,909,-78.769338,22.464365,0,0,0,0,0,0
+P339,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r02_c01,193,500,-78.909653,22.391026,0,0,1,1,0,1
+P340,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPF_r09_c08,824,276,-79.203414,22.593508,0,0,0,0,0,0
+P341,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QPF_r09_c09,288,40,-79.126134,22.641027,1,1,0,1,0,0
+P342,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPE_r02_c09,331,955,-79.040799,22.380207,0,0,0,0,0,0
+P343,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QLE_r02_c08,407,846,-82.064776,22.381703,0,0,0,0,0,0
+P344,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,523,330,-82.01536,22.371542,1,1,0,1,1,1
+P345,Ciénaga de Zapata,gmw_change,293595,40,17QME_r00_c03,995,600,-81.615637,22.515928,1,1,1,0,0,1
+P346,Norte de Sancti Spíritus y Ciego de Ávila,gmw_change,289218,40,17QPF_r09_c09,1002,301,-79.101632,22.576262,1,1,1,0,0,1
+P347,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,482,180,-82.029955,22.375154,1,1,0,0,0,0
+P348,Ciénaga de Zapata,gmw_change,293595,40,17QMF_r08_c01,885,661,-81.809842,22.688507,1,1,1,1,1,0
+P349,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r00_c03,248,592,-78.698939,22.56811,0,0,0,0,0,0
+P350,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r00_c03,462,342,-78.723555,22.549139,0,0,0,0,0,0
+P351,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r03_c05,797,190,-78.54472,22.238916,1,1,1,0,0,0
+P352,Ciénaga de Zapata,gmw_change,293595,40,17QME_r00_c03,823,939,-81.582741,22.531588,1,1,1,0,0,1
+P353,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QPF_r09_c09,46,683,-79.063284,22.662133,1,1,0,0,0,0
+P354,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,230,257,-78.735977,22.292888,0,0,1,0,1,1
+P355,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QQE_r00_c01,516,561,-78.901385,22.546682,0,0,0,0,0,0
+P356,Ciénaga de Zapata,gmw_change,293595,40,17QME_r04_c07,862,661,-81.2109,22.158943,1,1,1,1,1,0
+P357,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c02,878,889,-81.685341,22.156194,1,1,1,0,1,1
+P358,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QPE_r00_c08,474,78,-79.223173,22.554353,0,0,0,0,0,0
+P359,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r02_c01,221,492,-78.910467,22.388509,0,0,1,0,0,1
+P360,Ciénaga de Zapata,gmw_change,293595,40,17QME_r04_c04,486,167,-81.556884,22.192097,1,1,1,0,0,1
+P361,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QPF_r09_c08,350,925,-79.13973,22.635587,1,1,1,1,1,1
+P362,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,334,859,-82.063563,22.388305,1,1,0,1,1,1
+P363,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c08,403,290,-82.118779,22.3817,0,0,1,0,0,0
+P364,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQF_r09_c00,512,589,-78.99716,22.619241,0,0,0,0,0,0
+P365,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r04_c04,247,946,-78.571441,22.196522,1,1,1,1,1,1
+P366,Ciénaga de Zapata,gain,139591,40,17QLE_r02_c09,905,87,-82.038704,22.336888,0,0,1,0,0,0
+P367,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r02_c09,193,2,-82.047438,22.401147,0,0,0,0,0,1
+P368,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c05,855,213,-78.542582,22.233647,0,0,1,0,0,1
+P369,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r01_c03,246,232,-81.651301,22.490945,0,0,0,0,0,0
+P370,Ciénaga de Zapata,stable_mangrove,4405846,40,17QMF_r09_c02,891,983,-81.678354,22.596074,1,1,1,1,1,1
+P371,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c08,147,884,-82.061263,22.405212,1,1,0,0,0,0
+P372,Norte de Sancti Spíritus y Ciego de Ávila,far_no_mangrove,11438338,10,17QQF_r09_c00,447,532,-79.002618,22.625178,0,0,0,0,0,0
+P373,Ciénaga de Zapata,gain,139591,40,17QME_r00_c04,474,751,-81.501561,22.563389,0,0,1,0,0,0
+P374,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r03_c06,897,897,-78.377074,22.227269,1,1,0,1,1,1
+P375,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r01_c04,463,283,-81.54672,22.471731,1,1,1,1,1,1
+P376,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r02_c01,269,650,-78.895194,22.383976,0,0,1,1,1,1
+P377,Ciénaga de Zapata,gmw_change,293595,40,17QLE_r02_c08,15,578,-82.091081,22.416937,1,1,1,0,0,1
+P378,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c04,746,188,-78.644122,22.244992,0,0,1,0,0,1
+P379,Ciénaga de Zapata,stable_mangrove,4405846,40,17QME_r04_c07,285,782,-81.199238,22.211086,1,1,1,0,0,0
+P380,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,402,428,-82.005921,22.382532,1,1,0,0,0,0
+P381,Ciénaga de Zapata,gmw_change,293595,40,17QMF_r09_c02,337,125,-81.762099,22.645743,1,1,1,0,0,1
+P382,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r04_c05,210,655,-81.410282,22.217466,0,0,0,0,0,0
+P383,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,491,459,-78.716765,22.269053,0,0,1,0,1,1
+P384,Ciénaga de Zapata,near_no_mangrove,6739217,30,17QME_r05_c05,713,200,-81.453986,22.079398,0,0,0,0,0,0
+P385,Ciénaga de Zapata,gain,139591,40,17QME_r00_c04,499,926,-81.484531,22.561183,0,0,1,0,0,0
+P386,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r04_c06,434,869,-78.380728,22.176683,1,1,1,1,1,1
+P387,Norte de Sancti Spíritus y Ciego de Ávila,near_no_mangrove,5093553,30,17QQE_r00_c00,377,866,-78.971084,22.560128,0,0,0,0,0,0
+P388,Ciénaga de Zapata,stable_mangrove,4405846,40,17QLE_r02_c08,269,921,-82.057586,22.394216,1,1,1,1,1,1
+P389,Ciénaga de Zapata,gain,139591,40,17QMF_r09_c02,320,169,-81.757825,22.647299,0,0,1,0,0,0
+P390,Ciénaga de Zapata,far_no_mangrove,16521383,10,17QME_r04_c01,978,917,-81.781882,22.146726,0,0,0,0,0,0
+P391,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c03,491,447,-78.717929,22.26907,0,0,1,0,0,0
+P392,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c01,825,454,-78.912204,22.518921,1,1,1,0,0,0
+P393,Ciénaga de Zapata,gmw_change,293595,40,17QME_r04_c01,494,989,-81.775139,22.190482,0,1,1,0,0,1
+P394,Ciénaga de Zapata,loss,103547,40,17QME_r04_c07,980,526,-81.223977,22.148265,1,1,0,1,0,0
+P395,Ciénaga de Zapata,loss,103547,40,17QLE_r02_c09,627,155,-82.032286,22.362041,1,1,0,0,0,0
+P396,Norte de Sancti Spíritus y Ciego de Ávila,gain,100467,40,17QQE_r03_c04,784,182,-78.644761,22.24157,0,0,1,0,0,0
+P397,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c02,906,430,-78.81515,22.510319,1,1,1,0,0,0
+P398,Norte de Sancti Spíritus y Ciego de Ávila,loss,56793,40,17QQE_r02_c01,618,369,-78.92294,22.352821,1,1,0,0,0,0
+P399,Norte de Sancti Spíritus y Ciego de Ávila,stable_mangrove,2861470,40,17QQE_r00_c02,582,295,-78.82781,22.539746,1,1,1,1,1,1
+P400,Ciénaga de Zapata,gain,139591,40,17QME_r04_c03,63,14,-81.671241,22.229879,0,0,1,0,0,0
