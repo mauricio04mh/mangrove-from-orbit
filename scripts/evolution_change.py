@@ -6,7 +6,8 @@ matching years. No filter of false changes yet (step 3): this is the change the 
 that the filters must improve on.
 
 Two versions of the maps (docs/evolution.md, step 1 explains why):
-  fixed       the model's threshold (77 %) in every season, the maps of scripts/unet_predict.py as they are
+  fixed       the model's threshold in every season (41 % of the calibrated probability, the 77 % of the raw one):
+              the maps of scripts/unet_predict.py as they are
   calibrated  a threshold per season, so that the mapped area on the calibration pixels is the same in every season
               as in 2019-20 with the model's threshold. The U-Net's probabilities rise as a whole from season to
               season (step 1); this takes that shift out before crossing the maps.
@@ -42,9 +43,8 @@ import numpy as np
 
 from mangrove.change import counts
 from mangrove.dataset import SEASON, SEASONS, load_blocks
-from mangrove.evolution import GMW_OF, check_maps, grouped, ha, load, map_threshold, pct, sum_of, write_table
+from mangrove.evolution import GMW_OF, MODEL, check_maps, grouped, ha, load, map_threshold, pct, sum_of, write_table
 
-MODEL = "unet"
 SEASON_PAIRS = (("2017-18", "2019-20"), ("2019-20", "2024-25"), ("2017-18", "2024-25"))
 VERSIONS = ("fixed", "calibrated", "regional")
 CALIBRATION_SPLITS = ("train", "val")

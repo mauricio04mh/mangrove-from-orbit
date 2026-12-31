@@ -1,9 +1,13 @@
-"""What the evolution scripts (stage 5, docs/evolution.md) share: the maps of every season of a block over the pixels
-that can be compared, GMW v4.1 of the matching years, and the grouping and writing of the tables.
+"""What the evolution scripts (stage 5, docs/evolution.md) share: the U-Net's maps of every season of a block over the
+pixels that can be compared, GMW v4.1 of the matching years, and the grouping and writing of the tables.
 
-Comparable pixels: counted once (mangrove.dataset.counted), with inputs in every season for both models and at least
-MIN_CLEAR clear dates in the composite of every season, as in scripts/rf_test.py's rf_area_by_season.csv. Every table
-of stage 5 is computed over these same pixels, so seasons, models and GMW years compare directly.
+The maps are the U-Net's (scripts/unet_predict.py), with calibrated probabilities (scripts/unet_calibrate.py): the
+HMM of step 3 reads band 1 as a probability. The Random Forest's maps (scripts/rf_predict.py) are only compared in
+step 1, when they exist; nothing else depends on them.
+
+Comparable pixels: counted once (mangrove.dataset.counted), with inputs in every season of the U-Net's maps and at
+least MIN_CLEAR clear dates in the composite of every season, as in scripts/rf_test.py's rf_area_by_season.csv. Every
+table of stage 5 is computed over these same pixels, so seasons and GMW years compare directly.
 """
 import csv
 
@@ -13,7 +17,8 @@ import rasterio
 from mangrove import paths
 from mangrove.dataset import NODATA, SEASONS, counted
 
-MODELS = ("unet", "rf")
+MODEL = "unet"
+OTHER = "rf"  # compared in step 1 when its maps exist
 GMW_OF = {"2017-18": "gmw_2018", "2019-20": "gmw_2020", "2024-25": "gmw_2025"}  # GMW v4.1 of each season's year
 GMW_LAYERS = tuple(GMW_OF.values())
 NONE = 255  # no input, in band 1 and 2 of the maps
@@ -28,21 +33,23 @@ def read_band(path, band):
 
 
 def map_threshold(model, season, block_id):
-    """The threshold of a model's map, in percent as band 1 stores the probability."""
+    """The threshold of a model's map in percent, on the scale of band 1: the calibrated one for a calibrated map."""
     with rasterio.open(paths.prediction_path(model, season, block_id)) as src:
-        return round(100 * float(src.tags()["threshold"]))
+        tags = src.tags()
+    return round(100 * float(tags.get("threshold_calibrated", tags["threshold"])))
 
 
-def load(block_id):
+def load(block_id, models=(MODEL,)):
     """(comparable, prob, gmw) of a block: the comparable pixels (bool), the probability of mangrove in percent of
-    each model and season ({(model, season): uint8}, NONE where an input is missing) and GMW of each year
-    ({layer: bool})."""
+    each of models and season ({(model, season): uint8}, NONE where an input is missing) and GMW of each year
+    ({layer: bool}). Only the U-Net's maps define the comparable pixels."""
     comparable = counted(block_id).copy()
     prob = {}
-    for model in MODELS:
+    for model in models:
         for s in SEASONS:
             prob[model, s] = read_band(paths.prediction_path(model, s, block_id), 1)
-            comparable &= prob[model, s] != NONE
+            if model == MODEL:
+                comparable &= prob[model, s] != NONE
     for s in SEASONS:
         with rasterio.open(paths.composite_path(s, block_id)) as src:
             comparable &= src.read(src.descriptions.index("clear_dates") + 1) >= MIN_CLEAR
@@ -60,20 +67,29 @@ def hazy(block_id, season):
         return (blue != NODATA) & (blue * src.scales[i] > HAZE)
 
 
+def mapped_by(model, blocks):
+    """The tags of a model's maps if it has mapped every season of every block with a single model, else None."""
+    tags = {}
+    for s in SEASONS:
+        for r in blocks:
+            path = paths.prediction_path(model, s, r["block_id"])
+            if not path.exists():
+                return None
+            with rasterio.open(path) as src:
+                t = src.tags()
+            tags.setdefault(t.get("model"), t)
+    return next(iter(tags.values())) if len(tags) == 1 else None
+
+
 def check_maps(blocks):
-    """Exit unless both models have mapped every season of every block, each with a single model."""
-    for model in MODELS:
-        tags = set()
-        for s in SEASONS:
-            for r in blocks:
-                path = paths.prediction_path(model, s, r["block_id"])
-                if not path.exists():
-                    raise SystemExit(f"No {model} map of {r['block_id']} for {s}: run scripts/{model}_predict.py "
-                                     f"--season {s} first")
-                with rasterio.open(path) as src:
-                    tags.add(src.tags().get("model"))
-        if len(tags) != 1:
-            raise SystemExit(f"The {model} maps come from {len(tags)} different models: map every season again")
+    """Exit unless the U-Net has mapped every season of every block, with a single calibrated model."""
+    tags = mapped_by(MODEL, blocks)
+    if tags is None:
+        raise SystemExit(f"The {MODEL} maps are missing for some block or season, or come from different models: run "
+                         f"scripts/{MODEL}_predict.py --season ... for every season")
+    if "calibration" not in tags:
+        raise SystemExit(f"The {MODEL} maps are not calibrated: run scripts/unet_calibrate.py, then "
+                         f"scripts/{MODEL}_predict.py for every season again")
 
 
 def grouped(blocks):
