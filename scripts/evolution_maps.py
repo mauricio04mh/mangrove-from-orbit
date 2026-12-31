@@ -283,7 +283,7 @@ def by_zone_figure(rows):
     for side in ("top", "right", "left"):
         ax.spines[side].set_visible(False)
     ax.tick_params(axis="x", labelsize=8, colors=INK_2)
-    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=3, fontsize=8, frameon=False)
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, fontsize=8, frameon=False)
     fig.suptitle("Cambio neto por zona: los mapas tal cual inventan expansión;\ncalibrados y filtrados son compatibles "
                  "con GMW dentro de su intervalo",
                  fontsize=10, color=INK, x=0.02, ha="left")

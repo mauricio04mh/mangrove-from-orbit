@@ -13,8 +13,10 @@ plan (mangrove.change), on the U-Net's maps with the thresholds of each version 
 Choice. For each version and filter, the parameter is the one whose change from 2017-18 to 2024-25 agrees best with
 GMW's from 2018 to 2025 on the train and val zones, by F1 of the changed pixels (mangrove.change.change_f1: a gain
 matching a gain, a loss a loss). The recommended combination is chosen among the calibrated versions (RECOMMEND_FROM;
-fixed stays as the reference that shows the drift of step 1 left in), by that F1 to two decimals, and on a tie by
-the net change nearest to GMW's on train and val: differences in the third decimal of the F1 are not differences. The test zones take no
+fixed stays as the reference that shows the drift of step 1 left in), by that F1 to two decimals (differences in the
+third decimal are not differences), and on a tie by region_gap: the mean over the regions of how far the net change
+of its train and val zones is from GMW's. Region by region, because the drift differs between them (step 2) and the
+plan summarizes by region: pooled over both regions, errors of opposite sign cancel out. The test zones take no
 part in the choice, so their rows score it on ground it never saw. GMW's own change is in part noise (step 1), so the
 F1 stays low even for a good map; it is a ranking, not an accuracy. The net trend by zone, and how near Zapata (the
 control, −0.2 % in GMW) stays to stable, are the checks the plan asks for.
@@ -24,7 +26,7 @@ Writes in reports/tables:
                          region and in all): the columns of evolution_change.csv, the F1 of the change against
                          GMW's, and chosen (1 on the rows of the parameter chosen for that version and filter)
   evolution_choice.csv   per version and filter, the parameter chosen and, on train and val, its change F1, net
-                         change and change where GMW has none; recommended is 1 on the best
+                         change, region_gap and change where GMW has none; recommended is 1 on the best
 
 Run from the repository root after scripts/evolution_change.py:
     python scripts/evolution_filters.py
@@ -114,11 +116,17 @@ def main():
                       for param in params]
             f1, param = max(scored, key=lambda x: x[0])
             c = row(sum_of(tallies, choice_ids, (v, name, param, *FIRST_LAST)))
+            gaps = []
+            for region in regions:
+                ids = [r["block_id"] for r in blocks if r["split"] in CHOICE_SPLITS and r["region"] == region]
+                g = row(sum_of(tallies, ids, (v, name, param, *FIRST_LAST)))
+                gaps.append(abs(g["net_pct"] - g["gmw_net_pct"]))
             choice.append({"version": v, "filter": name, "param": param, "change_f1": round(float(f1), 4),
+                           "region_gap": round(float(np.mean(gaps)), 2),
                            "net_pct": c["net_pct"], "gmw_net_pct": c["gmw_net_pct"], "gain_ha": c["gain_ha"],
                            "loss_ha": c["loss_ha"], "change_on_gmw_stable_ha": c["change_on_gmw_stable_ha"]})
     best = max((r for r in choice if r["version"] in RECOMMEND_FROM),
-               key=lambda r: (round(r["change_f1"], 2), -abs(r["net_pct"] - r["gmw_net_pct"])))
+               key=lambda r: (round(r["change_f1"], 2), -r["region_gap"]))
     for r in choice:
         r["recommended"] = int(r is best)
     write_table("evolution_choice.csv", choice)
@@ -141,7 +149,7 @@ def main():
     for r in choice:
         print(f"   {r['version']:<10} {r['filter']:<6} {r['param']:<6}: change F1 {r['change_f1']:.3f}, net "
               f"{r['net_pct']:+.1f} % (GMW {r['gmw_net_pct']:+.1f} %), gain {r['gain_ha']:,} ha, loss "
-              f"{r['loss_ha']:,} ha, change where GMW has none {r['change_on_gmw_stable_ha']:,} ha"
+              f"{r['loss_ha']:,} ha, region gap {r['region_gap']:.2f}, change where GMW has none {r['change_on_gmw_stable_ha']:,} ha"
               + ("  <- recommended" if r["recommended"] else ""))
     print(f"   {best['version']} {best['filter']} {best['param']}, {FIRST_LAST[0]} to {FIRST_LAST[1]}, by zone:")
     for r in rows:
