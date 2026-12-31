@@ -1,91 +1,91 @@
 region,zone,split,blocks,version,from,to,from_ha,to_ha,stable_ha,gain_ha,loss_ha,net_pct,gmw_gain_ha,gmw_loss_ha,gmw_net_pct,gain_in_gmw_pct,gmw_gain_found_pct,loss_in_gmw_pct,gmw_loss_found_pct,change_on_gmw_stable_ha
-Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,2017-18,2019-20,14542,18176,13916,4261,626,25.0,191,206,-0.1,1.9,42.9,0.6,1.8,4765
-Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,2019-20,2024-25,18176,19089,16363,2726,1813,5.0,523,568,-0.3,4.2,21.7,6.1,19.6,4261
-Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,2017-18,2024-25,14542,19089,13884,5205,658,31.3,644,703,-0.4,4.9,39.6,8.9,8.3,5447
-Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,2017-18,2019-20,14968,18176,14197,3980,771,21.4,191,206,-0.1,2.0,41.2,0.6,2.1,4634
-Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,2019-20,2024-25,18176,16479,14985,1494,3192,-9.3,523,568,-0.3,6.1,17.3,5.1,28.9,4349
-Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,2017-18,2024-25,14968,16479,13438,3042,1530,10.1,644,703,-0.4,6.1,29.0,6.3,13.8,4215
-Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,2017-18,2019-20,16681,18176,15151,3025,1530,9.0,191,206,-0.1,2.3,36.4,0.5,3.7,4452
-Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,2019-20,2024-25,18176,17369,15568,1801,2608,-4.4,523,568,-0.3,5.4,18.5,5.5,25.4,4095
-Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,2017-18,2024-25,16681,17369,14707,2662,1974,4.1,644,703,-0.4,6.3,26.2,5.6,15.7,4288
-Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,2017-18,2019-20,9599,10191,7809,2382,1790,6.2,169,268,-1.1,1.5,21.5,0.4,2.7,4073
-Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,2019-20,2024-25,10191,12802,8681,4120,1510,25.6,685,572,1.2,5.7,34.0,1.7,4.4,5119
-Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,2017-18,2024-25,9599,12802,7589,5213,2010,33.4,779,765,0.2,7.5,49.9,1.9,4.9,6513
-Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,2017-18,2019-20,9997,10191,7986,2205,2011,1.9,169,268,-1.1,1.6,21.0,0.4,3.0,4120
-Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,2019-20,2024-25,10191,10600,7793,2808,2398,4.0,685,572,1.2,5.7,23.4,1.8,7.5,4747
-Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,2017-18,2024-25,9997,10600,6929,3671,3068,6.0,779,765,0.2,8.3,39.0,2.1,8.5,6080
-Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,2017-18,2019-20,11468,10191,8556,1635,2912,-11.1,169,268,-1.1,2.0,19.1,0.5,5.6,4459
-Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,2019-20,2024-25,10191,11153,8030,3123,2160,9.4,685,572,1.2,5.8,26.4,1.7,6.5,4806
-Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,2017-18,2024-25,11468,11153,7775,3379,3693,-2.7,779,765,0.2,8.9,38.7,2.5,11.9,6406
-Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,2017-18,2019-20,17891,20285,17067,3218,824,13.4,283,128,1.2,1.1,12.0,0.3,2.0,3984
-Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,2019-20,2024-25,20285,22988,19314,3674,971,13.3,334,519,-1.4,0.3,3.6,2.1,4.0,4551
-Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,2017-18,2024-25,17891,22988,17241,5747,650,28.5,564,594,-0.2,1.9,19.7,3.1,3.4,6175
-Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,2017-18,2019-20,18261,20285,17269,3016,992,11.1,283,128,1.2,1.0,10.9,0.3,2.2,3953
-Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,2019-20,2024-25,20285,20975,18753,2223,1532,3.4,334,519,-1.4,0.4,3.0,2.2,6.4,3667
-Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,2017-18,2024-25,18261,20975,17062,3913,1199,14.9,564,594,-0.2,2.5,17.5,3.3,6.7,4903
-Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,2017-18,2019-20,19886,20285,17941,2343,1944,2.0,283,128,1.2,0.9,7.2,0.3,4.5,4240
-Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,2019-20,2024-25,20285,21585,18936,2649,1348,6.4,334,519,-1.4,0.4,3.1,2.2,5.7,3909
-Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,2017-18,2024-25,19886,21585,17933,3652,1952,8.5,564,594,-0.2,2.2,14.1,2.6,8.7,5405
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,2017-18,2019-20,7407,8138,6569,1569,838,9.9,200,616,-7.9,3.5,27.7,3.4,4.7,2224
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,2019-20,2024-25,8138,8525,7685,840,453,4.8,587,153,9.0,7.4,10.6,2.2,6.5,1214
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,2017-18,2024-25,7407,8525,6682,1843,726,15.1,694,676,0.3,11.1,29.5,4.6,5.0,2246
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,2017-18,2019-20,7596,8138,6691,1447,905,7.1,200,616,-7.9,3.6,25.8,3.3,4.9,2179
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,2019-20,2024-25,8138,7838,7330,508,808,-3.7,587,153,9.0,10.4,9.0,2.1,10.9,1236
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,2017-18,2024-25,7596,7838,6480,1357,1116,3.2,694,676,0.3,12.9,25.3,5.8,9.5,2172
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,2017-18,2019-20,6988,8138,6282,1856,707,16.4,200,616,-7.9,3.5,32.2,3.8,4.3,2352
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,2019-20,2024-25,8138,7385,7025,360,1113,-9.2,587,153,9.0,12.8,7.9,2.1,14.9,1388
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,2017-18,2024-25,6988,7385,5899,1487,1090,5.7,694,676,0.3,14.2,30.5,7.0,11.2,2217
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,2017-18,2019-20,20586,18125,13908,4216,6677,-12.0,480,516,-0.2,3.4,30.3,1.3,16.4,10492
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,2019-20,2024-25,18125,22467,17016,5451,1109,24.0,1076,787,1.6,7.0,35.7,5.7,8.0,5852
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,2017-18,2024-25,20586,22467,15804,6663,4782,9.1,1212,959,1.4,8.3,45.8,4.7,23.2,10468
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,2017-18,2019-20,21454,18125,14248,3876,7206,-15.5,480,516,-0.2,3.6,29.1,1.2,17.3,10687
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,2019-20,2024-25,18125,20556,16510,4047,1615,13.4,1076,787,1.6,9.0,34.0,5.7,11.6,4993
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,2017-18,2024-25,21454,20556,15223,5333,6231,-4.2,1212,959,1.4,9.7,42.9,4.9,31.7,10567
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,2017-18,2019-20,18772,18125,13123,5001,5648,-3.4,480,516,-0.2,3.2,33.3,1.3,14.6,10232
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,2019-20,2024-25,18125,19301,16059,3242,2066,6.5,1076,787,1.6,10.8,32.5,5.9,15.4,4649
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,2017-18,2024-25,18772,19301,13493,5808,5279,2.8,1212,959,1.4,9.8,47.1,6.0,32.9,10014
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,2017-18,2019-20,1439,1824,1412,412,27,26.7,33,198,-14.5,1.9,24.3,4.2,0.6,410
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,2019-20,2024-25,1824,1712,1672,41,152,-6.1,129,18,11.4,2.4,0.8,0.4,2.9,190
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,2017-18,2024-25,1439,1712,1349,364,91,19.0,147,201,-4.8,9.9,24.5,16.4,7.4,388
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,2017-18,2019-20,1473,1824,1441,383,32,23.8,33,198,-14.5,2.0,22.7,4.1,0.7,388
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,2019-20,2024-25,1824,1632,1606,25,218,-10.5,129,18,11.4,2.9,0.6,0.4,5.3,238
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,2017-18,2024-25,1473,1632,1330,302,143,10.8,147,201,-4.8,10.5,21.7,20.7,14.7,370
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,2017-18,2019-20,1370,1824,1351,473,19,33.1,33,198,-14.5,1.9,27.5,4.4,0.4,456
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,2019-20,2024-25,1824,1567,1550,17,274,-14.1,129,18,11.4,3.5,0.5,0.5,7.6,285
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,2017-18,2024-25,1370,1567,1224,343,146,14.4,147,201,-4.8,11.4,26.6,26.8,19.4,393
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,2017-18,2019-20,3623,4420,3473,947,150,22.0,143,258,-4.3,4.1,27.0,0.3,0.2,1001
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,2019-20,2024-25,4420,4606,4242,363,178,4.2,484,26,18.1,10.0,7.5,1.3,8.8,499
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,2017-18,2024-25,3623,4606,3428,1177,195,27.1,571,228,12.9,13.5,27.9,5.9,5.0,1155
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,2017-18,2019-20,3726,4420,3536,884,190,18.6,143,258,-4.3,4.2,25.7,0.3,0.2,986
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,2019-20,2024-25,4420,4395,4142,253,279,-0.6,484,26,18.1,11.7,6.1,1.0,11.1,492
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,2017-18,2024-25,3726,4395,3435,960,292,17.9,571,228,12.9,14.6,24.6,5.3,6.8,1053
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,2017-18,2019-20,3424,4420,3329,1092,95,29.1,143,258,-4.3,4.0,30.1,0.4,0.1,1071
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,2019-20,2024-25,4420,4239,4046,194,375,-4.1,484,26,18.1,13.5,5.4,0.9,13.6,527
-Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,2017-18,2024-25,3424,4239,3203,1036,221,23.8,571,228,12.9,15.3,27.8,7.9,7.7,1026
-Ciénaga de Zapata,Total,,28,fixed,2017-18,2019-20,42032,48652,38792,9860,3241,15.7,643,602,0.1,1.5,23.7,0.4,2.2,12822
-Ciénaga de Zapata,Total,,28,fixed,2019-20,2024-25,48652,54878,44358,10520,4294,12.8,1543,1659,-0.3,3.4,23.2,3.7,9.5,13931
-Ciénaga de Zapata,Total,,28,fixed,2017-18,2024-25,42032,54878,38714,16164,3318,30.6,1987,2062,-0.2,4.7,38.0,3.5,5.6,18135
-Ciénaga de Zapata,Total,,28,calibrated,2017-18,2019-20,43225,48652,39451,9201,3774,12.6,643,602,0.1,1.6,22.5,0.4,2.5,12707
-Ciénaga de Zapata,Total,,28,calibrated,2019-20,2024-25,48652,48055,41530,6525,7122,-1.2,1543,1659,-0.3,4.0,16.9,3.4,14.5,12763
-Ciénaga de Zapata,Total,,28,calibrated,2017-18,2024-25,43225,48055,37428,10626,5797,11.2,1987,2062,-0.2,5.5,29.6,3.5,9.8,15197
-Ciénaga de Zapata,Total,,28,regional,2017-18,2019-20,48034,48652,41648,7004,6386,1.3,643,602,0.1,1.7,19.0,0.4,4.7,13151
-Ciénaga de Zapata,Total,,28,regional,2019-20,2024-25,48652,50108,42535,7573,6117,3.0,1543,1659,-0.3,3.8,18.7,3.5,12.7,12811
-Ciénaga de Zapata,Total,,28,regional,2017-18,2024-25,48034,50108,40415,9693,7619,4.3,1987,2062,-0.2,5.7,27.7,3.3,12.3,16098
-Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,2017-18,2019-20,33055,32507,25363,7144,7693,-1.7,856,1589,-2.7,3.5,28.9,1.5,7.2,14127
-Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,2019-20,2024-25,32507,37310,30614,6695,1892,14.8,2277,985,4.8,7.2,21.2,4.0,7.7,7756
-Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,2017-18,2024-25,33055,37310,27263,10047,5793,12.9,2623,2064,2.0,9.5,36.4,4.9,13.7,14258
-Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,2017-18,2019-20,34250,32507,25917,6590,8333,-5.1,856,1589,-2.7,3.6,27.5,1.5,7.6,14240
-Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,2019-20,2024-25,32507,34420,29587,4833,2920,5.9,2277,985,4.8,9.3,19.7,3.8,11.4,6959
-Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,2017-18,2024-25,34250,34420,26468,7952,7782,0.5,2623,2064,2.0,10.9,33.1,5.3,20.0,14162
-Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,2017-18,2019-20,30554,32507,24085,8421,6469,6.4,856,1589,-2.7,3.3,32.3,1.6,6.5,14112
-Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,2019-20,2024-25,32507,32492,28679,3813,3828,-0.0,2277,985,4.8,11.1,18.6,3.9,15.1,6850
-Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,2017-18,2024-25,30554,32492,23819,8674,6735,6.3,2623,2064,2.0,11.3,37.3,6.6,21.7,13650
-,Total,,49,fixed,2017-18,2019-20,75088,81158,64155,17004,10933,8.1,1499,2190,-1.1,2.3,26.6,1.2,5.9,26949
-,Total,,49,fixed,2019-20,2024-25,81158,92188,74973,17215,6186,13.6,3820,2644,1.9,4.9,22.0,3.8,8.8,21687
-,Total,,49,fixed,2017-18,2024-25,75088,92188,65977,26211,9111,22.8,4610,4126,0.8,6.5,37.1,4.4,9.7,32392
-,Total,,49,calibrated,2017-18,2019-20,77475,81158,65368,15791,12107,4.8,1499,2190,-1.1,2.4,25.4,1.1,6.2,26947
-,Total,,49,calibrated,2019-20,2024-25,81158,82475,71117,11358,10041,1.6,3820,2644,1.9,6.3,18.6,3.5,13.3,19721
-,Total,,49,calibrated,2017-18,2024-25,77475,82475,63896,18579,13579,6.5,4610,4126,0.8,7.8,31.6,4.5,14.9,29359
-,Total,,49,regional,2017-18,2019-20,78588,81158,65733,15425,12855,3.3,1499,2190,-1.1,2.6,26.6,1.0,6.0,27262
-,Total,,49,regional,2019-20,2024-25,81158,82600,71214,11386,9945,1.8,3820,2644,1.9,6.2,18.6,3.6,13.6,19661
-,Total,,49,regional,2017-18,2024-25,78588,82600,64234,18366,14354,5.1,4610,4126,0.8,8.3,33.2,4.9,17.0,29748
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,2017-18,2019-20,14589,18227,13958,4269,632,24.9,191,206,-0.1,1.9,42.9,0.6,1.8,4779
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,2019-20,2024-25,18227,19143,16410,2734,1817,5.0,523,568,-0.3,4.1,21.6,6.1,19.5,4274
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,fixed,2017-18,2024-25,14589,19143,13927,5216,662,31.2,644,703,-0.4,4.9,39.6,8.8,8.3,5462
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,2017-18,2019-20,15080,18227,14278,3949,801,20.9,191,206,-0.1,2.0,41.0,0.6,2.2,4633
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,2019-20,2024-25,18227,16527,15033,1494,3194,-9.3,523,568,-0.3,6.0,17.2,5.1,28.8,4352
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,calibrated,2017-18,2024-25,15080,16527,13519,3008,1560,9.6,644,703,-0.4,6.1,28.7,6.3,13.9,4213
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,2017-18,2019-20,16779,18227,15221,3006,1558,8.6,191,206,-0.1,2.3,36.4,0.5,3.7,4461
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,2019-20,2024-25,18227,17544,15689,1856,2538,-3.7,523,568,-0.3,5.3,18.6,5.6,24.8,4085
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,regional,2017-18,2024-25,16779,17544,14836,2708,1943,4.6,644,703,-0.4,6.3,26.5,5.6,15.6,4302
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,2017-18,2019-20,9644,10236,7847,2389,1796,6.1,169,268,-1.1,1.5,21.6,0.4,2.7,4086
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,2019-20,2024-25,10236,12858,8726,4132,1510,25.6,685,572,1.2,5.7,34.1,1.7,4.4,5132
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,fixed,2017-18,2024-25,9644,12858,7632,5226,2012,33.3,779,765,0.2,7.5,50.0,1.9,4.9,6529
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,2017-18,2019-20,10100,10236,8050,2186,2050,1.4,169,268,-1.1,1.6,21.0,0.4,3.0,4139
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,2019-20,2024-25,10236,10630,7823,2807,2413,3.8,685,572,1.2,5.7,23.5,1.8,7.5,4760
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,calibrated,2017-18,2024-25,10100,10630,6984,3646,3116,5.3,779,765,0.2,8.3,39.0,2.1,8.7,6102
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,2017-18,2019-20,11540,10236,8605,1631,2935,-11.3,169,268,-1.1,2.0,19.0,0.5,5.7,4478
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,2019-20,2024-25,10236,11286,8105,3181,2131,10.3,685,572,1.2,5.8,27.0,1.7,6.4,4832
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,regional,2017-18,2024-25,11540,11286,7869,3417,3671,-2.2,779,765,0.2,8.9,39.1,2.5,11.9,6420
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,2017-18,2019-20,17931,20323,17099,3224,833,13.3,283,128,1.2,1.0,11.9,0.3,2.0,3999
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,2019-20,2024-25,20323,23036,19349,3687,973,13.4,334,519,-1.4,0.3,3.5,2.1,4.0,4567
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,fixed,2017-18,2024-25,17931,23036,17276,5760,655,28.5,564,594,-0.2,1.9,19.6,3.0,3.3,6195
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,2017-18,2019-20,18363,20323,17330,2993,1033,10.7,283,128,1.2,1.0,10.6,0.3,2.3,3972
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,2019-20,2024-25,20323,21008,18781,2227,1542,3.4,334,519,-1.4,0.4,2.9,2.2,6.4,3683
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,calibrated,2017-18,2024-25,18363,21008,17118,3890,1244,14.4,564,594,-0.2,2.5,17.2,3.3,6.8,4926
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,2017-18,2019-20,19979,20323,17989,2334,1990,1.7,283,128,1.2,0.9,7.1,0.3,4.7,4276
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,2019-20,2024-25,20323,21713,18993,2720,1330,6.8,334,519,-1.4,0.4,3.1,2.2,5.5,3963
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,regional,2017-18,2024-25,19979,21713,18009,3705,1970,8.7,564,594,-0.2,2.1,14.0,2.6,8.6,5477
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,2017-18,2019-20,7428,8156,6591,1565,837,9.8,200,616,-7.9,3.5,27.6,3.4,4.6,2219
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,2019-20,2024-25,8156,8544,7703,840,452,4.8,587,153,9.0,7.3,10.5,2.2,6.5,1214
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,fixed,2017-18,2024-25,7428,8544,6704,1840,724,15.0,694,676,0.3,11.0,29.3,4.6,4.9,2243
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,2017-18,2019-20,7646,8156,6732,1424,914,6.7,200,616,-7.9,3.6,25.3,3.2,4.8,2168
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,2019-20,2024-25,8156,7848,7343,505,813,-3.8,587,153,9.0,10.3,8.9,2.0,10.8,1238
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,calibrated,2017-18,2024-25,7646,7848,6515,1333,1131,2.6,694,676,0.3,12.9,24.8,5.7,9.6,2167
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,2017-18,2019-20,7011,8156,6306,1850,706,16.3,200,616,-7.9,3.5,32.1,3.7,4.2,2347
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,2019-20,2024-25,8156,7405,7043,362,1113,-9.2,587,153,9.0,12.7,7.8,2.0,14.7,1390
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,regional,2017-18,2024-25,7011,7405,5921,1484,1091,5.6,694,676,0.3,14.2,30.3,6.9,11.2,2217
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,2017-18,2019-20,20680,18176,13976,4200,6704,-12.1,480,516,-0.2,3.5,30.3,1.3,16.3,10504
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,2019-20,2024-25,18176,22513,17061,5451,1115,23.9,1076,787,1.6,7.0,35.5,5.6,8.0,5860
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,fixed,2017-18,2024-25,20680,22513,15873,6640,4807,8.9,1212,959,1.4,8.3,45.6,4.6,23.2,10475
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,2017-18,2019-20,21683,18176,14365,3812,7318,-16.2,480,516,-0.2,3.6,28.8,1.2,17.4,10736
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,2019-20,2024-25,18176,20586,16549,4037,1628,13.3,1076,787,1.6,9.0,33.8,5.6,11.6,4998
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,calibrated,2017-18,2024-25,21683,20586,15328,5258,6354,-5.1,1212,959,1.4,9.8,42.5,4.8,31.9,10618
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,2017-18,2019-20,18869,18176,13193,4983,5676,-3.7,480,516,-0.2,3.2,33.3,1.3,14.6,10243
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,2019-20,2024-25,18176,19358,16105,3252,2071,6.5,1076,787,1.6,10.7,32.4,5.8,15.3,4667
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,regional,2017-18,2024-25,18869,19358,13563,5795,5307,2.6,1212,959,1.4,9.8,46.9,5.9,32.8,10032
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,2017-18,2019-20,1443,1826,1416,410,27,26.6,33,198,-14.5,1.9,24.1,4.0,0.5,409
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,2019-20,2024-25,1826,1714,1674,41,152,-6.1,129,18,11.4,2.4,0.8,0.4,2.9,190
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,fixed,2017-18,2024-25,1443,1714,1352,362,90,18.8,147,201,-4.8,9.9,24.4,16.2,7.3,387
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,2017-18,2019-20,1483,1826,1450,376,33,23.2,33,198,-14.5,2.0,22.5,3.9,0.6,383
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,2019-20,2024-25,1826,1633,1608,25,218,-10.6,129,18,11.4,2.9,0.6,0.4,5.2,238
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,calibrated,2017-18,2024-25,1483,1633,1337,296,145,10.2,147,201,-4.8,10.6,21.3,20.3,14.7,367
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,2017-18,2019-20,1374,1826,1355,471,19,32.9,33,198,-14.5,1.9,27.3,4.2,0.4,455
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,2019-20,2024-25,1826,1570,1553,17,273,-14.0,129,18,11.4,3.6,0.5,0.5,7.4,284
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,regional,2017-18,2024-25,1374,1570,1228,342,146,14.3,147,201,-4.8,11.3,26.4,26.5,19.2,393
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,2017-18,2019-20,3634,4426,3482,944,153,21.8,143,258,-4.3,4.1,26.9,0.3,0.2,1002
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,2019-20,2024-25,4426,4611,4248,363,178,4.2,484,26,18.1,9.9,7.4,1.3,8.8,500
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,fixed,2017-18,2024-25,3634,4611,3436,1174,198,26.9,571,228,12.9,13.5,27.8,5.8,5.0,1156
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,2017-18,2019-20,3754,4426,3554,872,200,17.9,143,258,-4.3,4.2,25.4,0.3,0.2,986
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,2019-20,2024-25,4426,4398,4146,253,280,-0.6,484,26,18.1,11.6,6.1,1.0,11.1,493
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,calibrated,2017-18,2024-25,3754,4398,3450,948,304,17.2,571,228,12.9,14.6,24.3,5.1,6.8,1056
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,2017-18,2019-20,3434,4426,3338,1088,97,28.9,143,258,-4.3,3.9,30.0,0.4,0.1,1070
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,2019-20,2024-25,4426,4247,4053,195,373,-4.0,484,26,18.1,13.3,5.4,0.9,13.5,527
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,regional,2017-18,2024-25,3434,4247,3213,1035,222,23.7,571,228,12.9,15.3,27.7,7.8,7.6,1027
+Ciénaga de Zapata,Total,,28,fixed,2017-18,2019-20,42164,48786,38904,9882,3261,15.7,643,602,0.1,1.5,23.7,0.4,2.3,12864
+Ciénaga de Zapata,Total,,28,fixed,2019-20,2024-25,48786,55038,44486,10552,4300,12.8,1543,1659,-0.3,3.4,23.2,3.6,9.4,13972
+Ciénaga de Zapata,Total,,28,fixed,2017-18,2024-25,42164,55038,38835,16203,3329,30.5,1987,2062,-0.2,4.7,38.0,3.5,5.6,18186
+Ciénaga de Zapata,Total,,28,calibrated,2017-18,2019-20,43542,48786,39658,9128,3884,12.0,643,602,0.1,1.6,22.4,0.4,2.6,12744
+Ciénaga de Zapata,Total,,28,calibrated,2019-20,2024-25,48786,48165,41636,6529,7150,-1.3,1543,1659,-0.3,4.0,16.9,3.4,14.4,12795
+Ciénaga de Zapata,Total,,28,calibrated,2017-18,2024-25,43542,48165,37621,10544,5921,10.6,1987,2062,-0.2,5.6,29.5,3.5,10.0,15240
+Ciénaga de Zapata,Total,,28,regional,2017-18,2019-20,48298,48786,41815,6971,6483,1.0,643,602,0.1,1.7,18.9,0.4,4.8,13215
+Ciénaga de Zapata,Total,,28,regional,2019-20,2024-25,48786,50544,42787,7757,5999,3.6,1543,1659,-0.3,3.8,19.0,3.4,12.4,12879
+Ciénaga de Zapata,Total,,28,regional,2017-18,2024-25,48298,50544,40714,9829,7584,4.6,1987,2062,-0.2,5.6,27.9,3.3,12.2,16199
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,2017-18,2019-20,33185,32584,25464,7119,7721,-1.8,856,1589,-2.7,3.5,28.8,1.5,7.2,14134
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,2019-20,2024-25,32584,37381,30686,6695,1898,14.7,2277,985,4.8,7.2,21.1,4.0,7.7,7764
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,fixed,2017-18,2024-25,33185,37381,27365,10016,5820,12.6,2623,2064,2.0,9.5,36.2,4.8,13.6,14261
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,2017-18,2019-20,34565,32584,26100,6484,8465,-5.7,856,1589,-2.7,3.6,27.2,1.4,7.6,14274
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,2019-20,2024-25,32584,34465,29645,4820,2939,5.8,2277,985,4.8,9.3,19.6,3.8,11.3,6968
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,calibrated,2017-18,2024-25,34565,34465,26631,7835,7934,-0.3,2623,2064,2.0,10.9,32.7,5.2,20.2,14207
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,2017-18,2019-20,30689,32584,24191,8392,6498,6.2,856,1589,-2.7,3.3,32.2,1.6,6.5,14115
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,2019-20,2024-25,32584,32580,28754,3826,3830,-0.0,2277,985,4.8,11.0,18.5,3.9,15.0,6867
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,regional,2017-18,2024-25,30689,32580,23924,8656,6765,6.2,2623,2064,2.0,11.3,37.2,6.6,21.6,13668
+,Total,,49,fixed,2017-18,2019-20,75349,81370,64368,17002,10981,8.0,1499,2190,-1.1,2.3,26.6,1.2,5.8,26998
+,Total,,49,fixed,2019-20,2024-25,81370,92419,75172,17248,6198,13.6,3820,2644,1.9,4.9,22.0,3.7,8.8,21736
+,Total,,49,fixed,2017-18,2024-25,75349,92419,66201,26219,9149,22.7,4610,4126,0.8,6.5,37.0,4.3,9.6,32447
+,Total,,49,calibrated,2017-18,2019-20,78107,81370,65758,15612,12348,4.2,1499,2190,-1.1,2.4,25.1,1.1,6.2,27018
+,Total,,49,calibrated,2019-20,2024-25,81370,82630,71281,11349,10089,1.5,3820,2644,1.9,6.2,18.5,3.5,13.3,19764
+,Total,,49,calibrated,2017-18,2024-25,78107,82630,64252,18378,13855,5.8,4610,4126,0.8,7.9,31.3,4.5,15.1,29448
+,Total,,49,regional,2017-18,2019-20,78987,81370,66007,15363,12980,3.0,1499,2190,-1.1,2.6,26.5,1.0,6.0,27330
+,Total,,49,regional,2019-20,2024-25,81370,83123,71541,11583,9829,2.2,3820,2644,1.9,6.2,18.7,3.6,13.4,19746
+,Total,,49,regional,2017-18,2024-25,78987,83123,64638,18485,14348,5.2,4610,4126,0.8,8.3,33.2,4.9,16.9,29868
