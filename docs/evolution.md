@@ -18,6 +18,8 @@ Steps:
    sides of a change, and an HMM decoded with Viterbi.
 4. **Maps and tables** (`scripts/evolution_maps.py`): the maps of the three moments, the change map, the change
    table by zone with 95 % intervals, mosaics by region, the figures, and a check of when the change happens.
+5. **Sensitivity** (`scripts/evolution_sensitivity.py`): the same table with the neighbouring choices of step 3, to
+   see which conclusions hang on the choice.
 
 ## Run
 
@@ -29,6 +31,7 @@ the comparison of step 1):
     python scripts/evolution_change.py     # seconds
     python scripts/evolution_filters.py    # several minutes
     python scripts/evolution_maps.py       # a minute
+    python scripts/evolution_sensitivity.py  # a few minutes
     python -m unittest discover tests      # tests of mangrove.change
 
 Tables in `reports/tables/evolution_*.csv`, figures in `reports/figures/evolution_*.png`, per-block change files in
@@ -206,11 +209,46 @@ By period (regions):
 Over all zones the filter cuts the change where GMW sees none from 29,868 ha (no filter, regional thresholds) to
 10,748 ha (−64 %), and gain plus loss from ~32,800 ha to ~12,400 ha.
 
+**Groups of few blocks.** The interval resamples blocks, so with 2 or 3 blocks it has almost nothing to resample and
+comes out too narrow or too wide by chance. The table marks them (`few_blocks`, fewer than 4 blocks: the Jardines del
+Rey test zone, 3 blocks, and its buffer, 2) and the figure labels every bar with its number of blocks; their intervals
+are indicative only.
+
+### The north: read 2019-20 → 2024-25
+
+The 2017-18 composite of the north is hazy (next sections), so for the north the period to read is 2019-20 → 2024-25,
+between two clean composites; 2017-18 → 2024-25 stays as a reference. Zapata's composites are clean in all three
+seasons, and both periods hold for it. Net change 2019-20 → 2024-25 against GMW 2020 → 2025:
+
+| Zone | Split | Blocks | Net (95 % interval) | GMW | Ours − GMW (95 %) |
+|---|---|---:|---|---:|---|
+| Zapata: ensenada de la Broa | train | 10 | +0.2 % (−1.9 to +3.0) | −0.3 % | −1.0 to +1.7 |
+| Zapata: oeste de la península | val | 8 | +1.4 % (−7.2 to +7.4) | +1.2 % | −8.3 to +6.3 |
+| Zapata: costa sur y bahía de Cochinos | test | 10 | +0.9 % (−1.0 to +2.5) | −1.4 % | −0.9 to +5.3 |
+| Norte: cayos de Santa María y Caguanes | train | 7 | −1.0 % (−2.3 to 0.0) | +9.0 % | **−16.5 to −5.0** |
+| Norte: Gran Humedal del Norte | train | 9 | +3.0 % (−1.4 to +5.2) | +1.6 % | −5.5 to +6.0 |
+| Norte: Jardines del Rey | test | 3 (few) | +0.3 % (−2.1 to +3.5) | +18.1 % | **−20.5 to −14.6** |
+| Norte: Jardines del Rey | buffer | 2 (few) | −2.1 % (−3.3 to −0.8) | +11.4 % | **−17.9 to −8.5** |
+| **Ciénaga de Zapata** | | 28 | **+0.8 % (−1.4 to +2.7)** | −0.3 % | −1.0 to +2.9 |
+| **Norte** | | 21 | **+1.4 % (−1.3 to +3.3)** | +4.8 % | −9.8 to +1.4 |
+| **All** | | 49 | **+1.0 % (−0.7 to +2.5)** | +1.9 % | −3.5 to +1.4 |
+
+- **Zapata is stable in both, and in agreement**: +0.8 % against −0.3 %, a difference well inside 0.
+- **In the north the U-Net sees no change where GMW sees a gain**: in the cayos (+9.0 % in GMW) and in Jardines del
+  Rey (+18.1 % and +11.4 %) the filtered maps stay between −2.1 % and +0.3 %, and the difference excludes 0 with every combination
+  of the sensitivity check below. The Gran Humedal, where GMW is also nearly stable, agrees. Over the whole north the
+  net change (+1.4 %) is below GMW's (+4.8 %); the difference reaches 0 only at its upper end.
+- These are the zones where the U-Net already mapped much more mangrove than GMW in 2019-20 (step 1; +74 % in
+  Jardines del Rey). Two readings fit: GMW adds by 2025 mangrove the U-Net already saw in 2019-20, or the U-Net
+  overestimates in 2019-20 and misses a real gain. Comparing with GMW cannot tell them apart; only labelled samples of
+  the change (photo-interpretation of the 2019 and 2025 imagery) can.
+
 ### What it means
 
 - **Over 2017-18 → 2024-25 the trend agrees with GMW within its uncertainty in every zone and region** but the 2
   buffer blocks of Jardines del Rey (+9.6 % against GMW's −4.8 %; difference +2.5 to +31.0): no other interval of the
-  difference excludes 0.
+  difference excludes 0. In the north that agreement starts from a hazy composite; over the clean period 2019-20 →
+  2024-25 (previous section) the cayos and Jardines del Rey disagree with GMW.
 - **Zapata, the control, comes out almost stable**: +2.4 % (−1.5 to +6.4 %) against GMW's −0.2 %, and its test zone,
   which no choice saw, +3.7 % (−1.0 to +7.8 %). About 2–4 points of the season drift remain, within the interval.
 - **The resolution is limited**: with these blocks a change smaller than ~±4 % in Zapata, or ~±10 % in the north, is
@@ -272,13 +310,52 @@ Same thresholds (regional), same ε (0.3):
   GMW's comes from the same hazy start, so the lower F1 is not a worse map. The maps and tables of step 4 keep the
   plain HMM; this section is to be read alongside them.
 
+### Sensitivity to the choices of step 3 (`reports/tables/evolution_sensitivity.csv`)
+
+The 95 % intervals cover how the change varies between blocks, not how it would move with another choice. This check
+decodes everything again with the neighbours of the recommended combination: ε one step either side on the grid
+(0.2, 0.4), one threshold per season instead of one per region, and the HMM that ignores haze. Net change by region
+(95 % interval in brackets where it matters):
+
+| Combination | Zapata 17-18 → 24-25 | Norte 17-18 → 24-25 | All 17-18 → 24-25 | Zapata 19-20 → 24-25 | Norte 19-20 → 24-25 | All 19-20 → 24-25 |
+|---|---:|---:|---:|---:|---:|---:|
+| regional, HMM ε 0.2 | +1.1 % | +5.4 % | +2.8 % (+0.1 to +6.0) | −0.5 % | +0.6 % | −0.1 % |
+| **regional, HMM ε 0.3 (chosen)** | **+2.4 %** | **+6.4 %** | **+4.0 %** | **+0.8 %** | **+1.4 %** | **+1.0 %** |
+| regional, HMM ε 0.4 | +3.5 % | +5.9 % | +4.5 % | +2.9 % | +1.8 % | +2.5 % |
+| calibrated (per season), HMM ε 0.3 | **+5.6 % (+2.4 to +9.4)** | +2.5 % | +4.3 % | +0.5 % | +2.1 % | +1.2 % |
+| regional, HMM ignoring haze ε 0.3 | +2.5 % | +3.5 % | +2.9 % | +0.9 % | +1.1 % | +1.0 % |
+| GMW | −0.2 % | +2.0 % | +0.8 % | −0.3 % | +4.8 % | +1.9 % |
+
+What holds whatever the choice:
+
+- **The maps as they are overstate the change by an order of magnitude**; every combination brings it to a few
+  points.
+- **Zapata is stable over 2019-20 → 2024-25** (−0.5 % to +2.9 %, against GMW's −0.3 %), and over the whole period
+  with regional thresholds (+1.1 % to +3.5 %, every interval including GMW's −0.2 %).
+- **The north's cayos and Jardines del Rey disagree with GMW over 2019-20 → 2024-25**: with every combination the
+  U-Net sees between −5.4 % and +0.8 % there, against GMW's +9 % to +18 %, and the difference excludes 0.
+- **The haze inflates the north since 2017-18**: ignoring it lowers the north from +6.4 % to +3.5 %, with the same
+  thresholds and ε.
+
+What does hang on the choice:
+
+- **The size of the change, not its sign or its agreement with GMW**: ε moves the whole-period net change of all
+  zones from +2.8 % to +4.5 %. A smaller ε is more conservative (fewer changes); at ε 0.2 the north's 2019-20 → 2024-25
+  change falls below GMW's beyond the uncertainty (difference −9.5 to −0.3), as does all zones' (−4.0 to −0.1).
+- **The thresholds per region**: with one threshold per season Zapata's whole-period change is +5.6 % and its interval
+  excludes GMW's: the only combination that fails the control, the reason the regional thresholds were chosen
+  (step 3).
+- So the numbers of the change table should be quoted as "a few percent, consistent with GMW in Zapata", not as an
+  exact figure: ±1–2 points come from the choice alone.
+
 ### Figures
 
 - `evolution_regions.png`: the change map of each region, whole (each point the most frequent class of ~60–70 m).
 - `evolution_maps.png`: for one block of each zone, the one with the most change, the filtered mangrove of the three
   moments, our change map and GMW's.
 - `evolution_by_zone.png`: net change by zone, maps as they are, calibrated and filtered with its 95 % interval, and
-  GMW.
+  GMW, in two panels: 2017-18 → 2024-25 and 2019-20 → 2024-25 (the period to read in the north). Each zone shows its
+  number of blocks, and "(pocos)" when it has fewer than 4.
 - `evolution_timing.png`: a 2.6 km window of Jardines del Rey (17QQE_r00_c04, test) where the filtered maps gain most
   between 2017-18 and 2019-20: false colour, NDVI, calibrated probability and GMW, in each season.
 
@@ -290,6 +367,11 @@ against red, which colour-blind readers cannot tell apart.
 - The trend by zone over 2017-18 → 2024-25 follows GMW within its interval (but the 2 buffer blocks of Jardines del
   Rey); its timing within the period does not in the north, and the exact place of each changed pixel does not
   either (change F1 0.12).
+- Over the clean period 2019-20 → 2024-25 the U-Net sees no change in the cayos and Jardines del Rey, where GMW sees
+  +9 % to +18 %. Which one is right needs labelled samples of the change; GMW alone cannot settle it.
+- The exact size of the change moves ±1–2 points with the choices of step 3 (sensitivity check); the conclusions
+  above do not.
+- Groups of fewer than 4 blocks (Jardines del Rey test and buffer) have intervals that are indicative only.
 - The resolution is a few percent in Zapata and ~10 % in the north: smaller changes cannot be told from none.
 - 2–4 points of season drift remain in Zapata, within the interval.
 - The 2017-18 composite of the north is hazy: the change that starts there is uncertain, and is not a measure of the
