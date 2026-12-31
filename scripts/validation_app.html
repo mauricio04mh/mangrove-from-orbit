@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Validación de manglar</title>
+<style>
+  :root { --ink: #1f2328; --ink-2: #59636e; --line: #d1d9e0; --surface: #f6f8fa; --accent: #257de0;
+          --dark: #16181b; --chosen: #1f2328; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink);
+         background: #fff; }
+  header { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; padding: 10px 20px;
+           border-bottom: 1px solid var(--line); background: var(--surface); }
+  header h1 { font-size: 16px; margin: 0; }
+  .who input { width: 120px; }
+  .progress { display: flex; align-items: center; gap: 8px; color: var(--ink-2); }
+  .bar { width: 160px; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .bar div { height: 100%; background: var(--accent); }
+  .nav { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+  .nav input { width: 70px; }
+  button, input, select { font: inherit; }
+  button { padding: 6px 10px; border: 1px solid var(--line); background: #fff; border-radius: 6px; cursor: pointer;
+           color: var(--ink); }
+  button:hover { border-color: var(--ink-2); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  input[type=text] { padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; }
+  main { padding: 14px 20px 30px; max-width: 1240px; margin: 0 auto; }
+  .point { display: flex; align-items: baseline; gap: 14px; margin-bottom: 10px; }
+  .point h2 { margin: 0; font-size: 20px; }
+  .status { color: var(--ink-2); }
+  .status.saved { color: var(--ink); font-weight: 600; }
+  .seasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .season { border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+  .season h3 { margin: 0 0 8px; font-size: 15px; display: flex; justify-content: space-between; }
+  .season h3 span { color: var(--ink-2); font-weight: 400; font-size: 12px; }
+  .view { position: relative; width: 288px; height: 288px; margin: 0 auto 6px; background: var(--dark); }
+  .view img { width: 100%; height: 100%; image-rendering: pixelated; display: block; }
+  .mark { position: absolute; border: 2px solid #fff; outline: 1px solid #000; pointer-events: none; }
+  .near .mark { left: 141px; top: 141px; width: 12px; height: 12px; }
+  .wide .mark { left: 101px; top: 101px; width: 86px; height: 86px; }
+  .hide-marks .mark { display: none; }
+  .caption { text-align: center; color: var(--ink-2); font-size: 12px; margin-bottom: 8px; }
+  .answers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .answers button { padding: 8px 4px; }
+  .answers button kbd { display: block; color: var(--ink-2); font-size: 11px; }
+  .answers button.on { background: var(--chosen); border-color: var(--chosen); color: #fff; }
+  .answers button.on kbd { color: #d1d9e0; }
+  .bottom { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin-top: 16px; }
+  .bottom .note { flex: 1; min-width: 240px; }
+  .bottom .note input { width: 100%; }
+  .links a { color: var(--accent); margin-right: 12px; }
+  details { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 10px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details li { margin: 4px 0; }
+  kbd { font: 12px ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .keys kbd { border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; background: var(--surface); }
+  .toast { position: fixed; bottom: 18px; right: 18px; background: var(--ink); color: #fff; padding: 8px 14px;
+           border-radius: 6px; opacity: 0; transition: opacity .2s; }
+  .toast.show { opacity: 1; }
+  .toast.bad { background: #b3261e; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Validación de manglar</h1>
+  <label class="who">Tu nombre <input id="who" type="text" placeholder="ej. camilo" autocomplete="off"></label>
+  <div class="progress"><div class="bar"><div id="bar" style="width:0"></div></div><span id="count">0 / 0</span></div>
+  <div class="nav">
+    <button id="prev" title="Punto anterior (←)">← Anterior</button>
+    <button id="next" title="Punto siguiente (→)">Siguiente →</button>
+    <button id="todo" title="Primer punto sin etiquetar (N)">Sin etiquetar</button>
+    <input id="goto" type="text" placeholder="P001">
+  </div>
+</header>
+
+<main>
+  <div class="point">
+    <h2 id="pid">—</h2>
+    <span id="status" class="status"></span>
+    <span class="status" id="composition"></span>
+  </div>
+  <div class="seasons" id="seasons"></div>
+
+  <div class="bottom">
+    <label>Confianza
+      <select id="confidence"><option value="high">alta</option><option value="low">baja</option></select>
+    </label>
+    <label class="note">Nota <input id="note" type="text" placeholder="opcional: borde, agua, nube, otra vegetación…"></label>
+    <span class="links">Ver en alta resolución:
+      <a id="gmaps" target="_blank" rel="noopener">Google Maps</a>
+      <a id="wayback" target="_blank" rel="noopener">Esri Wayback (con fechas)</a></span>
+    <button id="save" class="primary">Guardar y siguiente (Enter)</button>
+  </div>
+
+  <details>
+    <summary>Guía para etiquetar y atajos de teclado</summary>
+    <p>Se etiqueta el <b>píxel del centro</b> (10 × 10 m, el cuadrito blanco de la imagen de arriba). La imagen de abajo
+      es el entorno (1,6 km); su recuadro es la zona de arriba. Las tres temporadas son el compuesto de la estación seca
+      de Sentinel-2 con el mismo contraste, así que su brillo se puede comparar.</p>
+    <ul>
+      <li><b>Manglar</b>: en falso color (infrarrojo, rojo, verde) es rosado o rojo intenso, denso y con textura
+        granulada, en la costa, en cayos o a lo largo de canales y lagunas. En color verdadero, verde oscuro.</li>
+      <li><b>No manglar</b>: agua (azul oscuro o negro), arena, sal o suelo (blanco, celeste, beige), ciénaga herbácea
+        o pasto (rosado pálido o grisáceo, liso), bosque de tierra firme lejos del agua, cultivos, caminos.</li>
+      <li><b>No se ve</b>: nube, bruma fuerte o sin datos (gris) en ese píxel, o de verdad no se puede decidir.</li>
+      <li>Si el píxel es un <b>borde</b> (mitad manglar, mitad agua), elige lo que ocupa más de la mitad y marca
+        confianza baja.</li>
+      <li>Decide <b>cada temporada por su imagen</b>. No supongas que no cambió: el objetivo es justamente ver si
+        cambió.</li>
+      <li>Los enlaces de alta resolución ayudan a saber <i>qué</i> es (manglar u otra vegetación), pero su fecha no es la
+        de las temporadas: no los uses para decidir <i>cuándo</i> cambió. En Esri Wayback puedes elegir la fecha.</li>
+      <li>La aplicación nunca muestra nuestro mapa ni el de GMW: así la etiqueta es independiente de los dos.</li>
+    </ul>
+    <p class="keys">Teclado: por temporada, de izquierda a derecha, <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> manglar,
+      <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> no manglar, <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> no se ve.
+      <kbd>Z</kbd> manglar en las tres, <kbd>X</kbd> no manglar en las tres. <kbd>B</kbd> confianza baja/alta.
+      <kbd>F</kbd> falso/verdadero color. <kbd>H</kbd> ocultar la marca. <kbd>Enter</kbd> guardar y siguiente,
+      <kbd>←</kbd> <kbd>→</kbd> moverse, <kbd>N</kbd> siguiente sin etiquetar.</p>
+  </details>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+const SEASONS = ["2017-18", "2019-20", "2024-25"];
+const ANSWERS = [["mangrove", "Manglar", ["1", "2", "3"]], ["no_mangrove", "No manglar", ["q", "w", "e"]],
+                 ["unclear", "No se ve", ["a", "s", "d"]]];
+let points = [], labels = {}, current = 0, composition = "false", draft = null;
+const $ = id => document.getElementById(id);
+
+function toast(text, bad) {
+  const t = $("toast");
+  t.textContent = text;
+  t.className = "toast show" + (bad ? " bad" : "");
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => t.className = "toast", bad ? 4000 : 1200);
+}
+
+function who() { return $("who").value.trim().toLowerCase(); }
+
+async function loadLabels() {
+  labels = {};
+  if (!who()) return;
+  const r = await fetch("/labels?name=" + encodeURIComponent(who()));
+  if (!r.ok) { toast((await r.json()).error, true); return; }
+  labels = await r.json();
+}
+
+function buildSeasons() {
+  $("seasons").innerHTML = SEASONS.map((s, i) => `
+    <section class="season">
+      <h3>${s} <span>estación seca</span></h3>
+      <div class="view near"><img id="near-${i}" alt="${s}, cerca"><div class="mark"></div></div>
+      <div class="caption">480 m alrededor del punto</div>
+      <div class="view wide"><img id="wide-${i}" alt="${s}, entorno"><div class="mark"></div></div>
+      <div class="caption">entorno de 1,6 km</div>
+      <div class="answers">${ANSWERS.map(([value, text, keys]) =>
+        `<button data-season="${s}" data-value="${value}">${text}<kbd>${keys[i].toUpperCase()}</kbd></button>`).join("")}
+      </div>
+    </section>`).join("");
+  document.querySelectorAll(".answers button").forEach(b =>
+    b.addEventListener("click", () => choose(b.dataset.season, b.dataset.value)));
+}
+
+function show() {
+  const p = points[current];
+  if (!p) return;
+  const saved = labels[p.id];
+  draft = {labels: {}, confidence: saved ? saved.confidence : "high", note: saved ? saved.note : ""};
+  SEASONS.forEach(s => draft.labels[s] = saved ? saved["label_" + s] : null);
+  $("pid").textContent = p.id;
+  $("status").textContent = saved ? "guardado" : "sin etiquetar";
+  $("status").className = "status" + (saved ? " saved" : "");
+  $("confidence").value = draft.confidence;
+  $("note").value = draft.note;
+  $("gmaps").href = `https://www.google.com/maps/@${p.lat},${p.lon},400m/data=!3m1!1e3`;
+  $("wayback").href = `https://livingatlas.arcgis.com/wayback/#mapCenter=${p.lon}%2C${p.lat}%2C17`;
+  drawImages();
+  drawAnswers();
+  const done = Object.keys(labels).length;
+  $("count").textContent = `${done} / ${points.length} etiquetados`;
+  $("bar").style.width = (100 * done / points.length) + "%";
+  history.replaceState(null, "", "#" + p.id);
+  [current + 1, current + 2].forEach(k => points[k] && SEASONS.forEach(s => ["near", "wide"].forEach(z => {
+    new Image().src = chip(points[k].id, s, z);  // preload the next points
+  })));
+}
+
+function chip(id, season, zoom) { return `/chips/${id}_${season}_${composition}_${zoom}.png`; }
+
+function drawImages() {
+  const p = points[current];
+  SEASONS.forEach((s, i) => {
+    $("near-" + i).src = chip(p.id, s, "near");
+    $("wide-" + i).src = chip(p.id, s, "wide");
+  });
+  $("composition").textContent = composition === "false"
+    ? "falso color (infrarrojo, rojo, verde) — F para color verdadero" : "color verdadero — F para falso color";
+}
+
+function drawAnswers() {
+  document.querySelectorAll(".answers button").forEach(b =>
+    b.classList.toggle("on", draft.labels[b.dataset.season] === b.dataset.value));
+}
+
+function choose(season, value) { draft.labels[season] = value; drawAnswers(); }
+
+async function save() {
+  if (!who()) { toast("Escribe tu nombre arriba antes de guardar", true); $("who").focus(); return; }
+  const missing = SEASONS.filter(s => !draft.labels[s]);
+  if (missing.length) { toast("Falta la etiqueta de " + missing.join(", "), true); return; }
+  const p = points[current];
+  const body = {name: who(), id: p.id, labels: draft.labels, confidence: $("confidence").value,
+                note: $("note").value};
+  const r = await fetch("/labels", {method: "POST", headers: {"Content-Type": "application/json"},
+                                    body: JSON.stringify(body)});
+  const answer = await r.json();
+  if (!r.ok) { toast(answer.error, true); return; }
+  labels[p.id] = {id: p.id, confidence: body.confidence, note: body.note,
+                  ...Object.fromEntries(SEASONS.map(s => ["label_" + s, body.labels[s]]))};
+  toast("Guardado " + p.id);
+  go(current + 1);
+}
+
+function go(k) { current = Math.max(0, Math.min(points.length - 1, k)); show(); }
+
+function nextTodo() {
+  for (let k = 1; k <= points.length; k++) {
+    const j = (current + k) % points.length;
+    if (!labels[points[j].id]) { go(j); return; }
+  }
+  toast("No queda ningún punto sin etiquetar");
+}
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Enter") {
+    e.preventDefault();
+    if (e.target.id === "who" || e.target.id === "goto") e.target.blur();  // commits the field; no save
+    else save();
+    return;
+  }
+  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.metaKey || e.ctrlKey || e.altKey) return;
+  const key = e.key.toLowerCase();
+  for (const [value, , keys] of ANSWERS) {
+    const i = keys.indexOf(key);
+    if (i >= 0) { choose(SEASONS[i], value); return; }
+  }
+  if (key === "z" || key === "x") { SEASONS.forEach(s => draft.labels[s] = key === "z" ? "mangrove" : "no_mangrove");
+                                    drawAnswers(); }
+  else if (key === "b") $("confidence").value = $("confidence").value === "high" ? "low" : "high";
+  else if (key === "f") { composition = composition === "false" ? "true" : "false"; drawImages(); }
+  else if (key === "h") document.body.classList.toggle("hide-marks");
+  else if (key === "arrowright") go(current + 1);
+  else if (key === "arrowleft") go(current - 1);
+  else if (key === "n") nextTodo();
+});
+
+$("prev").onclick = () => go(current - 1);
+$("next").onclick = () => go(current + 1);
+$("todo").onclick = nextTodo;
+$("save").onclick = save;
+$("goto").addEventListener("change", e => {
+  const k = points.findIndex(p => p.id === e.target.value.trim().toUpperCase());
+  if (k >= 0) go(k); else toast("No existe " + e.target.value, true);
+  e.target.value = "";
+});
+$("who").addEventListener("change", async () => {
+  localStorage.setItem("validation-who", who());
+  await loadLabels();
+  show();
+  toast(who() ? `${Object.keys(labels).length} puntos ya etiquetados por ${who()}` : "Sin nombre");
+});
+
+(async () => {
+  buildSeasons();
+  points = await (await fetch("/points")).json();
+  $("who").value = localStorage.getItem("validation-who") || "";
+  await loadLabels();
+  const fromHash = points.findIndex(p => "#" + p.id === location.hash);
+  current = fromHash >= 0 ? fromHash : 0;
+  if (fromHash < 0 && Object.keys(labels).length) { current = points.length - 1; nextTodo(); } else show();
+})();
+</script>
+</body>
+</html>
