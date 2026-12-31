@@ -30,6 +30,9 @@ Fitted models. They are not in git (`.gitignore`): each script writes its own ag
     (no network when it trained)
   - `val`: scores on val at `threshold` (iou, f1, precision, recall, overall)
   - `seed`: to train it again
+  - `calibration` (once `scripts/unet_calibrate.py` has run): `{"a", "b", "fitted_on"}` of the Platt scaling
+    `p = sigmoid(a z + b)` of the network's logit `z`, fitted on val; `scripts/unet_predict.py` writes band 1 with it.
+    Training writes a bundle without it, so calibrate again after training
 
   ```python
   import torch
