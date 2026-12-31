@@ -1,0 +1,3 @@
+split,pixels,mangrove_pct,log_loss_raw,brier_raw,ece_raw,log_loss_calibrated,brier_calibrated,ece_calibrated,a,b
+val,7405448,11.33,0.1961,0.0581,0.0463,0.1527,0.0439,0.0108,0.6713,-1.1656
+test,13111950,12.64,0.1517,0.0452,0.0622,0.0799,0.023,0.0357,0.6713,-1.1656

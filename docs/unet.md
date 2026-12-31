@@ -12,6 +12,7 @@ Desde la raíz del repositorio, con las etiquetas, los compuestos de 2019-20 y l
 
 ```
 python scripts/unet_train.py     # entrena, ~6-7 minutos en un Apple M5
+python scripts/unet_calibrate.py # calibra sus probabilidades en val (segundos); sin esto la banda 1 queda sin calibrar
 python scripts/unet_predict.py   # mapas 2019-20 de los 49 bloques (minutos)
 python scripts/rf_predict.py     # si aún no existen los mapas del RF con el modelo actual
 python scripts/unet_predict.py --season 2024-25   # el mismo modelo sobre otra temporada, si están sus compuestos
@@ -201,6 +202,28 @@ diferencias entre los compuestos (sus fechas, el estado de la vegetación), no a
 es el mismo que el del Random Forest (más volátil en Zapata, más estable en el norte), lo que sugiere que no es un
 único sesgo compartido por ambos modelos sino algo más específico de cada uno; no se investigó más a fondo, queda
 para la etapa 5 (Evolución) tenerlo en cuenta.
+
+### Calibración de las probabilidades
+
+El mapa (banda 2) solo depende de qué píxeles quedan por encima del umbral, pero la probabilidad (banda 1) también se
+usa como probabilidad: el HMM de la etapa 5 (`docs/evolution.md`) pesa con ella la evidencia de cada temporada. Y la
+U-Net exagera del lado del manglar: entrenada con el manglar pesando ~6 veces (`pos_weight`), cuando dice 95-99 % en
+val, el manglar real es ~77 %; cuando dice 80-95 %, ~47 %. El 77 % de los píxeles queda en 0-1 % o 99-100 %.
+
+`scripts/unet_calibrate.py` ajusta un escalado de Platt en los píxeles etiquetados de val de 2019-20 (los mismos con
+los que se eligió el umbral): `p = sigmoid(a z + b)` sobre el logit `z` de la red. Resultó `a = 0,671`, `b = −1,166`:
+achica los logits demasiado seguros y los corre hacia abajo, deshaciendo el peso del entrenamiento. Es monótono, así
+que no cambia el orden de los píxeles ni el mapa: la banda 2 queda idéntica y el umbral de 0,77 equivale a 0,41 en la
+escala calibrada. Se guarda en `models/unet.pt` y `scripts/unet_predict.py` lo aplica a la banda 1, en precisión
+completa antes de redondear al porcentaje.
+
+| | Log loss (sin → con) | Brier (sin → con) | ECE (sin → con) |
+|---|---|---|---|
+| val (donde se ajusta) | 0,196 → 0,153 | 0,058 → 0,044 | 0,046 → 0,011 |
+| test (solo se puntúa) | 0,152 → 0,080 | 0,045 → 0,023 | 0,062 → 0,036 |
+
+Mejora también en test, que no participó del ajuste. Detalle por rango de probabilidad en
+`reports/tables/unet_calibration.csv`; puntuaciones en `unet_calibration_scores.csv`.
 
 ## Limitaciones conocidas
 
