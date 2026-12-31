@@ -1,0 +1,61 @@
+region,zone,split,blocks,model,season,gmw,iou,iou_low,iou_high,precision,recall,mapped_ha,gmw_ha,area_diff_pct,stable_recall_pct,stable_fp_ha,best_threshold,best_iou
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,unet,2017-18,gmw_2018,0.675,0.5938,0.7765,0.7727,0.8423,14542,13340,9.0,85.1,3041,47,0.6808
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,unet,2019-20,gmw_2020,0.6857,0.616,0.7827,0.705,0.9617,18176,13325,36.4,96.6,4913,56,0.7437
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,unet,2024-25,gmw_2025,0.6322,0.5494,0.7372,0.6568,0.9441,19089,13280,43.7,95.3,6014,52,0.6689
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,rf,2017-18,gmw_2018,0.6051,0.458,0.7559,0.7691,0.7394,12826,13340,-3.9,75.5,2745,35,0.5975
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,rf,2019-20,gmw_2020,0.7102,0.6152,0.8161,0.7849,0.8818,14971,13325,12.4,89.3,2913,53,0.7265
+Ciénaga de Zapata,Zapata: ensenada de la Broa y centro de la Ciénaga,train,10,rf,2024-25,gmw_2025,0.583,0.4398,0.7273,0.6734,0.8128,16029,13280,20.7,82.0,4809,73,0.6407
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,unet,2017-18,gmw_2018,0.5357,0.3256,0.6894,0.6889,0.7067,9599,9358,2.6,73.8,2779,25,0.5364
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,unet,2019-20,gmw_2020,0.5396,0.388,0.6733,0.6689,0.7363,10191,9259,10.1,75.7,3039,44,0.5402
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,unet,2024-25,gmw_2025,0.5795,0.3445,0.7109,0.6355,0.868,12802,9372,36.6,88.9,4169,45,0.583
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,rf,2017-18,gmw_2018,0.5107,0.3513,0.6339,0.7365,0.6249,7940,9358,-15.2,66.0,2015,25,0.5066
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,rf,2019-20,gmw_2020,0.5311,0.4049,0.7689,0.7835,0.6225,7356,9259,-20.6,64.8,1415,25,0.5245
+Ciénaga de Zapata,Zapata: oeste de la península,val,8,rf,2024-25,gmw_2025,0.5739,0.4113,0.7041,0.7113,0.7481,9857,9372,5.2,77.0,2447,47,0.5828
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,unet,2017-18,gmw_2018,0.687,0.628,0.7375,0.7028,0.9684,17891,12984,37.8,97.7,4882,65,0.7526
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,unet,2019-20,gmw_2020,0.6263,0.5614,0.6773,0.6346,0.9797,20285,13139,54.4,98.7,7017,81,0.7608
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,unet,2024-25,gmw_2025,0.5507,0.4996,0.6147,0.5553,0.9853,22988,12955,77.4,98.9,9662,84,0.7687
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,rf,2017-18,gmw_2018,0.5795,0.5207,0.6453,0.5902,0.9698,21335,12984,64.3,97.7,8254,67,0.627
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,rf,2019-20,gmw_2020,0.6202,0.5398,0.6828,0.629,0.9779,20427,13139,55.5,98.5,7213,83,0.7357
+Ciénaga de Zapata,Zapata: costa sur y bahía de Cochinos,test,10,rf,2024-25,gmw_2025,0.5772,0.515,0.6369,0.5847,0.9783,21675,12955,67.3,98.2,8464,81,0.6795
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,unet,2017-18,gmw_2018,0.5658,0.4952,0.6115,0.6182,0.8695,7407,5267,40.6,88.5,2386,50,0.572
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,unet,2019-20,gmw_2020,0.5625,0.5017,0.6088,0.5746,0.964,8138,4850,67.8,96.9,2509,72,0.6718
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,unet,2024-25,gmw_2025,0.5911,0.5455,0.6201,0.6018,0.9708,8525,5284,61.3,97.9,2807,72,0.695
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,rf,2017-18,gmw_2018,0.5477,0.4217,0.6219,0.565,0.9472,8829,5267,67.6,94.8,3249,57,0.5697
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,rf,2019-20,gmw_2020,0.5878,0.5236,0.6413,0.5947,0.9807,7998,4850,64.9,98.4,2184,81,0.6243
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: cayos de Santa María y Caguanes,train,7,rf,2024-25,gmw_2025,0.6288,0.568,0.6749,0.6403,0.9721,8022,5284,51.8,98.0,2246,75,0.6777
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,unet,2017-18,gmw_2018,0.6056,0.4839,0.6938,0.7172,0.7956,20586,18557,10.9,80.7,5172,42,0.6056
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,unet,2019-20,gmw_2020,0.6792,0.627,0.7474,0.8178,0.8003,18125,18521,-2.1,81.7,2544,32,0.68
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,unet,2024-25,gmw_2025,0.7271,0.698,0.772,0.7735,0.9238,22467,18810,19.4,92.2,4406,57,0.7537
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,rf,2017-18,gmw_2018,0.5771,0.4876,0.6403,0.5851,0.9767,30976,18557,66.9,97.8,11687,71,0.6424
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,rf,2019-20,gmw_2020,0.8003,0.741,0.8434,0.8099,0.9854,22532,18521,21.7,99.0,3120,67,0.8323
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Gran Humedal del Norte de Ciego de Ávila,train,9,rf,2024-25,gmw_2025,0.7359,0.6728,0.8078,0.7724,0.9396,22882,18810,21.6,94.0,4404,57,0.7605
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,unet,2017-18,gmw_2018,0.5865,0.5321,0.6303,0.6625,0.8363,1439,1140,26.2,82.7,379,41,0.5865
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,unet,2019-20,gmw_2020,0.5225,0.4883,0.5662,0.5266,0.9851,1824,975,87.0,98.6,559,86,0.683
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,unet,2024-25,gmw_2025,0.6123,0.6055,0.6182,0.6206,0.9786,1712,1086,57.7,98.1,472,81,0.7361
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,rf,2017-18,gmw_2018,0.5991,0.5796,0.6238,0.6142,0.9608,1784,1140,56.4,95.7,555,41,0.5996
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,rf,2019-20,gmw_2020,0.5087,0.4703,0.5591,0.5115,0.9892,1886,975,93.4,99.0,614,87,0.5359
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,buffer,2,rf,2024-25,gmw_2025,0.5839,0.573,0.5971,0.5893,0.9843,1814,1086,67.0,98.7,547,83,0.6216
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,unet,2017-18,gmw_2018,0.561,0.5157,0.6301,0.6223,0.8505,3623,2651,36.7,86.0,1008,56,0.5721
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,unet,2019-20,gmw_2020,0.547,0.5049,0.5992,0.5564,0.9699,4420,2536,74.3,97.6,1352,83,0.6666
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,unet,2024-25,gmw_2025,0.6154,0.5757,0.6315,0.6286,0.9669,4606,2994,53.8,98.1,1498,83,0.727
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,rf,2017-18,gmw_2018,0.4965,0.4088,0.6161,0.5177,0.9238,4730,2651,78.4,92.0,1810,71,0.5382
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,rf,2019-20,gmw_2020,0.4945,0.489,0.4983,0.4987,0.983,4998,2536,97.1,98.7,1866,89,0.5891
+Norte de Sancti Spíritus y Ciego de Ávila,Norte: Jardines del Rey,test,3,rf,2024-25,gmw_2025,0.5822,0.5562,0.5937,0.5901,0.9776,4960,2994,65.7,98.8,1808,89,0.671
+Ciénaga de Zapata,Total,,28,unet,2017-18,gmw_2018,0.6433,0.581,0.7045,0.7238,0.8526,42032,35682,17.8,86.9,10703,50,0.6564
+Ciénaga de Zapata,Total,,28,unet,2019-20,gmw_2020,0.6266,0.5743,0.6793,0.6681,0.9099,48652,35724,36.2,92.0,14969,63,0.672
+Ciénaga de Zapata,Total,,28,unet,2024-25,gmw_2025,0.5861,0.5282,0.646,0.6093,0.9391,54878,35607,54.1,95.0,19845,66,0.6339
+Ciénaga de Zapata,Total,,28,rf,2017-18,gmw_2018,0.572,0.5074,0.6365,0.6723,0.7932,42101,35682,18.0,81.3,13015,41,0.5766
+Ciénaga de Zapata,Total,,28,rf,2019-20,gmw_2020,0.631,0.5675,0.6983,0.7102,0.8499,42754,35724,19.7,86.5,11541,59,0.6568
+Ciénaga de Zapata,Total,,28,rf,2024-25,gmw_2025,0.5785,0.5093,0.6445,0.6408,0.856,47561,35607,33.6,86.7,15720,73,0.6334
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,unet,2017-18,gmw_2018,0.5916,0.5129,0.6534,0.6822,0.8166,33055,27615,19.7,82.7,8945,44,0.5922
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,unet,2019-20,gmw_2020,0.6284,0.5845,0.6745,0.705,0.8525,32507,26882,20.9,86.5,6964,53,0.6351
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,unet,2024-25,gmw_2025,0.6783,0.6453,0.7111,0.7094,0.9393,37310,28174,32.4,94.0,9183,64,0.7186
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,rf,2017-18,gmw_2018,0.5639,0.4951,0.6097,0.5755,0.9653,46319,27615,67.7,96.6,17301,69,0.614
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,rf,2019-20,gmw_2020,0.6995,0.6153,0.7642,0.7073,0.9845,37415,26882,39.2,98.9,7784,73,0.738
+Norte de Sancti Spíritus y Ciego de Ávila,Total,,21,rf,2024-25,gmw_2025,0.6866,0.6424,0.7323,0.7115,0.9515,37679,28174,33.7,95.3,9005,65,0.7182
+,Total,,49,unet,2017-18,gmw_2018,0.6202,0.5688,0.6649,0.7055,0.8369,75088,63297,18.6,85.1,19648,49,0.6262
+,Total,,49,unet,2019-20,gmw_2020,0.6273,0.5925,0.6629,0.6829,0.8852,81158,62606,29.6,89.7,21932,57,0.6541
+,Total,,49,unet,2024-25,gmw_2025,0.6236,0.5794,0.6645,0.6498,0.9392,92188,63781,44.5,94.6,29028,65,0.67
+,Total,,49,rf,2017-18,gmw_2018,0.568,0.5202,0.6074,0.6216,0.8683,88420,63297,39.7,87.8,30316,55,0.5883
+,Total,,49,rf,2019-20,gmw_2020,0.6612,0.6093,0.7138,0.7088,0.9077,80169,62606,28.1,91.8,19325,65,0.6922
+,Total,,49,rf,2024-25,gmw_2025,0.6245,0.5748,0.6698,0.6721,0.8982,85240,63781,33.6,90.4,24725,71,0.6702

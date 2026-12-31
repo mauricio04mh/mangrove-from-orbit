@@ -1,0 +1,10 @@
+version,filter,param,change_f1,region_gap,net_pct,gmw_net_pct,gain_ha,loss_ha,change_on_gmw_stable_ha,recommended
+fixed,margin,0.5,0.112,10.3,10.3,0.5,9578,4190,12230,0
+fixed,hmm,0.3,0.1297,10.3,10.6,0.5,8418,2968,9865,0
+fixed,hmm_haze,0.3,0.1204,9.4,9.6,0.5,7756,2738,9130,0
+calibrated,margin,0.5,0.1125,5.55,2.5,0.5,7063,5686,11303,0
+calibrated,hmm,0.3,0.129,3.05,3.1,0.5,5773,4157,8582,0
+calibrated,hmm_haze,0.3,0.1185,3.5,2.6,0.5,5244,3861,7908,0
+regional,margin,0.25,0.1167,2.55,3.0,0.5,9937,8324,16326,0
+regional,hmm,0.3,0.1305,2.85,3.2,0.5,5853,4188,8656,1
+regional,hmm_haze,0.3,0.1202,2.05,2.5,0.5,5306,3987,8054,0

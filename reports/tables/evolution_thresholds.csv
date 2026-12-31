@@ -1,0 +1,13 @@
+version,region,season,threshold,calibration_ha
+fixed,,2017-18,41,48556
+fixed,,2019-20,41,50300
+fixed,,2024-25,41,57541
+calibrated,,2017-18,38,50573
+calibrated,,2019-20,41,50300
+calibrated,,2024-25,51,50595
+regional,Ciénaga de Zapata,2017-18,27,26755
+regional,Ciénaga de Zapata,2019-20,41,26678
+regional,Ciénaga de Zapata,2024-25,48,26923
+regional,Norte de Sancti Spíritus y Ciego de Ávila,2017-18,46,23572
+regional,Norte de Sancti Spíritus y Ciego de Ávila,2019-20,41,23622
+regional,Norte de Sancti Spíritus y Ciego de Ávila,2024-25,57,23712
